@@ -1,5 +1,6 @@
 const navItems = [
   { id: "home", label: "首页", icon: "⌂" },
+  { id: "cet46", label: "蒙蒙学习库", icon: "Aa", href: "/cet46/" },
   { id: "oral-math", label: "口算出题器", icon: "✎", href: "./oral-math.html" },
   { id: "library", label: "资料库", icon: "★" },
   { id: "sentence", label: "好句查询", icon: "⌕" },
