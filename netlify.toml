@@ -20,3 +20,13 @@
   from = "/app"
   to = "/learning.html"
   status = 200
+
+[[redirects]]
+  from = "/cet46"
+  to = "/cet46/"
+  status = 301
+
+[[redirects]]
+  from = "/cet46/*"
+  to = "/cet46/index.html"
+  status = 200
