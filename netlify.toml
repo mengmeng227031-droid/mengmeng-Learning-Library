@@ -12,9 +12,14 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[redirects]]
-  from = "/"
-  to = "/index.html"
-  status = 200
+  from = "/cet46"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/cet46/*"
+  to = "/:splat"
+  status = 301
 
 [[redirects]]
   from = "/app"
@@ -22,11 +27,6 @@
   status = 200
 
 [[redirects]]
-  from = "/cet46"
-  to = "/cet46/"
-  status = 301
-
-[[redirects]]
-  from = "/cet46/*"
-  to = "/cet46/index.html"
+  from = "/*"
+  to = "/index.html"
   status = 200
