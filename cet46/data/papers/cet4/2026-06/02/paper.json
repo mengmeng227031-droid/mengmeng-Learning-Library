@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2026-06/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2026年6月大学英语四级真题（第2套）",
+  "source": "CET4 · 2026-06 · 第02套",
+  "sessionLabel": "2026年6月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose you are invited to put forward a proposal to the university on how to make students' campus life easier. You are now to write an ess",
+  "readingPreview": "Exercise and De me ntia",
+  "sections": [
+    {
+      "id": "cet4-2026-06-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose you are invited to put forward a proposal to the university on how to make students' campus life easier. You are now to write an essay to make your proposal. You will have 30 m in ules to write the essay. You should write a 1 least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose you are invited to put forward a proposal to the university on how to make students' campus life easier. You are now to write an essay to make your proposal. You will have 30 m in ules to write the essay. You should write a 1 least 120 words but no more than 180 words.",
+      "questions": [],
+      "writingSample": "How to Make Students' Campus Life Easier\n\nWith regard to how to make students’ campus life easier, viewpoints may vary, yet my s tan ce can be outlined\n\nTo begin with, it is worth mentioning that the university ought to extend the opening hours of libraries and\n\nself-study rooms, which, I deem, can help students find a quiet place to review what they have learned or prepare\n\nfor exams. Simply put, more study time means less stress. In addition, I would also like to note that the university\n\nshould adopt a more convenient campus App that integrates various services, such as dining, laundry, and facility\n\nbooking, and unifies the release of important information, so that students can access everything with just a few\n\nclicks. Equally important, we should not overlook that improving dormitory management is essential, for the\n\nFrom what I have discussed above, I firmly believe that the university can do a lot to make campus life easier.\n\nOnly by ta king these practical measures can we head towards a more comfortable and efficient campus"
+    },
+    {
+      "id": "cet4-2026-06-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear tuo or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She was born months after the end of W or ld War I."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She has been living in her house throughout her life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She suffered a great deal during the Second W or ld War."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She is a 102-year-old wo man living in Somer set Villa ge."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She has been persuaded by the estate agent."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She needs the money badly for her health."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She is leaving G last on bury Villa ge."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She is moving to a nursing homc."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The navy's timely arrival."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "His rich sailing experience."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The word HELP wr it ten on the boat."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His use of a mirror to send a signal."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He lost all consciousness."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He was in good condition."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He was too distressed to pick himself up."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He entirely abandoned himself to despair."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their efforts to provide social services have been ignored."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have been criticized by the Denver school board."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They have taken various steps to get more funding."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Their enrollment has been on a noticeable decline."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Approve criteria for closing schools with decreased funding."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Enroll 3,000 fewer elementary and middle school students."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Decide which elementary and middle schools to close."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Alter its per-pupil funding policy on a rational basis."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To enable the district to remain competitive."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To avoid a negative impact on its economy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To keep the district free of debt."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To obtain the expected funding. 2026年6月大学英语四级考试真题（第2套）10"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "C"
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2026-06-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you vill hear two long conversations. At the end of each conversation, you will hear four questions. Both the c on rers at ion and the questions will be spoken only once. After you hear g question, you must choose the best answer fro rn the four choices marked A).B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To book tickets for a musical."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To enquire about the price of cats."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To pay for her afternoon flight to London."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To have her personal computer repaired."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He frequents the Lion Theatre."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He knows how to sell things well."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He is a computer science expert."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He is away on a business trip."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They ares old ata discount."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are in low demand."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are no longer available."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are not too expensive."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Heights."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Circus."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Wild animals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Dark nights."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He finds it bother some to reply."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He has switched off his phone."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has n't got the time to text back."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He doesn't know how to respond."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Hi slack of sufficient sleep at night."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "His addiction to mobile phone games."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "His excessive use of the mobile phone."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His high frequency of surfing the net."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Shop ping online and paying for his purchases."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Communicating with friends on social media."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Exploring whatever content to his liking."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Sharing and posting pictures and videos."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She prefers chat ting with others online to meeting them."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "There are few physical stores near where she lives."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Ordering meals online is a great convenience to her."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She needs to talk with her friends and family far away."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questionsv ill be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is now narrowing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It keeps increasing."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has remained huge."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It will soon disappear."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is fluctuating between 5-7%."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is slowing down for everyone."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is faster for those who stay in their jobs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is inadequate for dealing with inflation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Booming."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Stabilizing."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Struggling."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Cooling."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They have smaller amounts of nut rients than un processed diets."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Their contribution to calorie consumption is hard to deteri mine."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They account for nearly half of the average American diet."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Their low price and convenience negatively impact health."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "As tr ong desire to over eat."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A lack of nut rients like fi ber."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A higher risk of cancer and obesity."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A greater intake of sugar ands a lt. 2026年6月大学英语四级考试真题（第2套）11"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Eat more quickly."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Feel full sooner."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Chew thoroughly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Swallow bit by bit."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By attributing them to current cultural influences."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By attributing them to conservative thinking."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "In terms of new genetic findings."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "In terms of personal preferences."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Sharing with wo men the ch ores they see necessary."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Dividing housework that is demanding for wo men."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Performing household tasks that they enjoy."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Doing tasks that are physically challenging."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The large within-group differences."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The great similarities across groups."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The researchers' subjective biases."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The noticeable over generalizations"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They seem to be universal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They impact people 'sw hole life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They shape one's role in so ciety."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They appear at an early age."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each ite in on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "paragraphs": [
+            "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.",
+            "This sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.",
+            "“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"",
+            "Put another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le all bitter flavors may seem the same, we ___32___ the bitterness of Br us sels spr outs(抱子甘 蓝), qui nine(奎宁)and caffe ine_33, ”Ong told Live Science.“The degree to which we find these flavors bitter is, in part, determined by your genes.\"",
+            "People with the genes to taste the bitterness of green ve get ables are more likely to prefer tea to coffee. In  ___34___ , people who were more sensitive to qui nine 's bitter flavors and those found in green ve get ables tended to ___35___ coffee.",
+            "2026年6月大学英语四级考试真题（第2套）12"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "addition"
+        },
+        {
+          "label": "B",
+          "word": "approximately"
+        },
+        {
+          "label": "C",
+          "word": "avoid"
+        },
+        {
+          "label": "D",
+          "word": "consumption"
+        },
+        {
+          "label": "E",
+          "word": "converted"
+        },
+        {
+          "label": "F",
+          "word": "convince"
+        },
+        {
+          "label": "G",
+          "word": "heightened"
+        },
+        {
+          "label": "H",
+          "word": "o"
+        },
+        {
+          "label": "I",
+          "word": "opposite"
+        },
+        {
+          "label": "J",
+          "word": "perceive"
+        },
+        {
+          "label": "K",
+          "word": "prospect"
+        },
+        {
+          "label": "L",
+          "word": "rein"
+        },
+        {
+          "label": "M",
+          "word": "separately"
+        },
+        {
+          "label": "N",
+          "word": "simply"
+        },
+        {
+          "label": "O",
+          "word": "targeted"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "N"
+        },
+        {
+          "id": "cet4-2026-06-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "I"
+        },
+        {
+          "id": "cet4-2026-06-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "L"
+        },
+        {
+          "id": "cet4-2026-06-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "G"
+        },
+        {
+          "id": "cet4-2026-06-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "F"
+        },
+        {
+          "id": "cet4-2026-06-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "J"
+        },
+        {
+          "id": "cet4-2026-06-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "M"
+        },
+        {
+          "id": "cet4-2026-06-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the u or ds in the bank more than once. It may sound surpri sing, but people who are su per sensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't _26a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n“ You'd expect that people who are particularly sensitive to the bitter taste of caffe ine would drink less coffee,\" said study senior rese archer Marilyn Corn el is. “The ___27___ results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffe inc due to the learned positive ___28___ br ought out by caffe ine.\"\n\nPut another way, people who have a29 ability to taste the bitterness of coffee learn to associate \" good things with it,\" Corn el is said. This finding is surpri sing, given that bitterness often serves as a warning mechanism to ___30___ people to spit out harmful substances, scientists said. Researchers conducted the study to unders tand how genetics influences people's  ___31___ of tea, coffee and alcohol which tend to taste bitter, said lead study rese archer Jue She ng Ong. “W hi le al",
+          "collectible": true,
+          "answer": "D"
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2026-06-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going lo read a passage with ten sta ten ents attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Exercise and De me ntia",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "If this doesn't encourage you to squeeze in a w ork out today, nothing will: a new study from S we den s hows that wo men who were highly fit in mid-life were nearly 90% less likely to get de me ntia (失智) decades later."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "After initial exercise tests in middle age, researchers followed the wo men for 44 y ears. Both groups lived just as long, but those who could ride an exercise bike at a fast rate for 6 minutes in the initial test had a much lower risk of de me ntia later on than those who couldn't complete thew ork out."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "The study, published We dnes day in the journal Neuro logy. couldn't prove that exercise prevented de me ntia, and the findings aren't a surpr ise—it's long been known there's a corel at ion between exercise and decreased de me ntia risk—but the results were particularly dramatic. About 5% of the wo men with the highest peak workload—those who were able to bike the hardest over those 6 minutes—developed de me ntia, compared to 25%of those with medium fitness and 45%who weren't fit enough to finish the test, thes tudy found. Overall, wo men who were highly fit compared to those who were moderately fit decreased their risk of de me ntia by 88%. The few highly fit wo men who did develop de me ntia became symptom at ic at age 90 on average, 11 y ears later than the moderately fit."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "“I'm very surpr is ed that the finding was so str ong,\"said In gmar Skoog, the paper's senior author and a psyc hi at ry(精神病学)professor at The University of Go then burg in S we den.“It really s hows the importance of exercise.\""
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "De me ntia, as defined in medical dictionaries, is a broad term that describes a loss of thinking ability, memory, attention, logical reasoning, and other mental abilities. These changes are severe enough to interfere with social or occupation al functioning. De me ntia isn't a disease. Instead, it's a group of symptoms caused by other conditions. It happens when the parts of your brain used for learning, memory. decision making. and language are damaged or diseased. About 5%-8% of adults over age 65 have some form of de me ntia. This percentage doubles every 5 y ears after 65. As many as half of people in their 80 shave somede me ntia."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "De me ntia is not temporary confusion or forget fulness that might result from an infect ion that heals 2026年6月大学英语四级考试真题（第2套）13 without treatment. It canal so come from an underlying(潜在的)illness or side effects of medications. De me ntia typically gets w or se over time. People with de me ntia have problems with thinking and remembering that affect their ability to manage their daily life."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "De me ntia is typically associated with declines in cognitive function. Yet researchers have found an association between de me ntia and declines in hearing and other basic sensory functions. which means it's hard to maintain statistical significance w hi le breaking the group down intos ubcategories of more or less fit), it does give us hope that de me ntia can be prevented or delayed through exercise in one's middle age."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "A lz he im er's(阿尔茨海默症)and other de me nti as are believed to begin 15-20 y ears before symptoms even appear, so it makes sen set hat exercising in mid-life would affect the risk, Skoogs aid. Exercise alone is not likely to prevent A lz he im er's, but the study s hows people are not helpless in the face of one of the most feared, costlies tand common diseases of old age, he added. And thes a me activities that help prevent A lz he im er's—including avoiding smo king, get ting adequate exercise and sleep and cating a healthy dict—also prevcnt h cart disease, he said, making thcm even more worthw hi lc.\"You can do some thing yours elf to decrease your odds,\"Skoog said. Maintaining a healthy lifes tyle in mid-life, decades before disease sets in, makes sense, said David K nop man, a fellow of the American Academy of Neuro logy, who was not involved in thes tudy.“I suspect it's a dosc,\"said K nop man, also associate director of the A lz he im er's D is case Resc arch Ccnter at Mayo Clinic in Ro chester, M innes ota. “Starting in late life is better than not starting at all, but starting in mid-life see ms to off era larger benefit.\""
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Although it is not entirely clear why exercise helps put off or prevent A lz he im cr's, K nop man said it's likely that exercise maintains good blood flow to the brain.“When the brain is healthier from a v as cular(血管的)point of view, it can absorb more A lz he im er's path ogen(病原体)before people become symptom at ic,\"hes aid. lifes tyle pays off."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "This type of study can't say exactly what kind of exercise is best, or how much is needed—only a study that has a place bo(安慰剂)group and tracks people going forward can do that, said Ke ith Far go, director of scientific programs and out reach at the non-profit A lz he im er's Association.\"The literature has not yet settled on an amount or type of exercise that is going to be key, although the bulk of l itc rat ure has suggcsted that ae rob ic(有氧的)cxcrc ise is what you nccd tobe doing,\"he said. good idea, Far go said."
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "S ever al lifes tyle stu dies are get ting under way soon, including one backed by the A lz he im er's Association called the US POINTER study, which will offer at-risk adults, ages 60-79, a series of lifes tyle interventions(干预)to see if they impact A lz he im er's risk. That and other A lz he im er'srelated stu dies are always looking for volunteers to participate, he said."
+          ]
+        },
+        {
+          "label": "O",
+          "paragraphs": [
+            "In the next three to five y ears, these stu dies should allow researchers to provide clearer recommendations for exercise and other lifes tyle modifications that might reduce A lz he im er's risk, such as sleep, diet and social activities, Far go said. But it's already quite clear that exercising at any point in life is better for your brain than not exercising at all, Far go added. 2026年6月大学英语四级考试真题（第2套）14"
+          ]
+        },
+        {
+          "label": "P",
+          "paragraphs": [
+            "“If you don't want to have de me ntia when you're 80, the time to start get ting fit is now,\"he said.“It may not necessarily give you a longer life, but there's a compelling body of work that it will give you more good y ears.'"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Itis typical fer de me ntia to worsen with the passage of time.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. According to K nop man, the study gives the message that a healthy lifes tyle is beneficial, but not that all the middle-aged need heavy exercise.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. The results of a new study will encourage middle-aged wo men to find time exercising however busy they are.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. In a few y ears, researchers should be able to offer clearer advice on exercise and other lifes tyle changes for reducing the incidence of A lz he im er's.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. De me ntia refers to a loss of multiple mental abilities such as memory and logical reasoning.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. One rese archer believes that exercise may keep the brain well supplied with blood.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Medical literature has not concluded as to what exercise or how much exercise is crucial, although it generally agrees that people should do ae rob ic exercise.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. It has long been common knowledge that exercise correlates with reduced risk of de me ntia.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2026-06-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Activities helpful in the prevention of A lz he im er's also prevent heart disease.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "I",
+            "K",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "I"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or un finished statements. For each of therm there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.",
+            "Psychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.",
+            "The study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.",
+            "A permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What do we learn from the passage about people who suffer from the so-called Im post or Phenomenon?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They systematically underestimate their chance of success."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They tend to attribute their achievements to good fortune."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They seem to live in constant fear of being deceived."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They generally rely on luck and chance for success."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.\n\nPsychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.\n\nThe study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.\n\nA permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What do people with a healthy amount of reflection ands elf-doubt tend to do?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Credit all theirs uccesses to hardw ork."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Strive hard to perfect their skills."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Refrain from acting on impulse."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Deliver a better performance."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.\n\nPsychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.\n\nThe study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.\n\nA permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What do Im post or Phenomenon sufferer soften do according to psychologists from M art in Lu ther University Halle-Wit ten be rg?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Attribute their accomplishments to others."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Deny their actual measured intelligence."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Claim to have confidence in their own abilities."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Mark down their objectively rated performance."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.\n\nPsychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.\n\nThe study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.\n\nA permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression."
+        },
+        {
+          "id": "cet4-2026-06-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What happens when a person permanently underestimates their own abilities?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They will focus their attention on external factors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They will be fearful of potential consequences."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will count on good fortune for success."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They will keep improving their own skills."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.\n\nPsychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.\n\nThe study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.\n\nA permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What did US psychologists Pau line Clan ce and Suz an ne Im essay about Im post or Phenomenon sufferers?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are more liable to have depression."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They seldom real ise their potential fully."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will develop mental illnesses."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They will pay higher prices one day."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People who systematically underestimate themselves and their own performance suffer from the socalled Im post or Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their “deception\" will be exposed. It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their s kill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internal is ed as the result of their own shortcomings.\n\nPsychologists from M art in Lu ther University Halle-Wit ten be rg examined the topic for the first time under real-life conditions. Seven ty-six participants completed a range of intelligence tests and received they dids owe ll.\n\nThe study s howed two things: First, the self-reported degree of Im post or Phenomenon is not related with a tendency to exhibit the Im post or Phenomenon de value their objectively measured performance and 2026年6月大学英语四级考试真题（第2套）15 attribute positive results toe xtermal causes suc has luck and chance, but not to thcir own abilities. These results are also completely un related to age and gender.\n\nA permanent underest im at ion of one 's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The #共 Im post or Phenomenon was first described in 1978 by US psychologists Pau line Clan ce and Suz an ne Imes. They observed that there is a particularly high number of successful wo men who do not think they are very intelligent. The Im post or Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulner ability to depression."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.",
+            "One common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.",
+            "Music is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).",
+            "There is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. In what way is music important?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is able to create novel and extraordinary emotions."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has the power to unite people throughout the w or ld."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It allows different cultural groups to sing in harmony."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is the only language favored by all peoples of the w or ld."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.\n\nOne common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.\n\nMusic is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).\n\nThere is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. Why does the author like to see musicians from different cultures perform together?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their musical experience can be compared."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A novel language can be created."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Their unique skills can be displayed."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Fantastic results can be achieved."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.\n\nOne common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.\n\nMusic is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).\n\nThere is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What does the passage say about the pent at on ic scale?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is present in music all around the w or ld."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is helpful to understanding music."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is the basis for musicians' creation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is a medium for ordinary people to relate."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.\n\nOne common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.\n\nMusic is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).\n\nThere is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What is the fundamental role of music in people 's life?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To bring them together."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To show their identity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To express their emotions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To keep them entertained."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.\n\nOne common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.\n\nMusic is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).\n\nThere is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. In what aspect is music similar throughout the w or ld?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The way people respond to it."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The role it plays in so ciety."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The joy it brings to people."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The way it is made use of."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favor ite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.\n\nOne common musical thread between cultures is known as the pent at on ic scale. It is astonishing how many cultures share this tool in approaching music. The pent at on ic scale consists of five notes; \"penta-\" 2026年6月大学英语四级考试真题（第2套）16 meaning 5, and“to nic”meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Us ing this five-note scale, musicians from around the globe have a medium through which they can relate, ## communicate, perform, and ultimately unders tand each other.\n\nMusic is tied to specific per ceptual (感知的), mental, and emotional faculties, including language (all so cieties put words to their so ngs), motor control (people in all so cieties dance), sound analysis(all musical systems have a distinct pitch and quality), and aesthetics (美感)(their tunes and rhythms are balanced between repetitive ness and chaos).\n\nThere is no known so ciety that existed without music. Although each culture has their own specific board. Music essentially serves to express or change emotions. It can cheer you up, sad den you, anger you or excite you. Music is often cerem on i al: used in religion, ceremony, and celeb rat ion. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music , it is almost certain that every other culture has used music in the very same way. And that is some thing that bonds all of us. We all share a deep love for music and it has the power to unite us.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "餐桌礼仪（diningetiquette）是中华传统文化的重要组成部分，蕴含着热情有礼的待客之道。为了招待客人，主人会根据客人的口味和喜好准备丰富精致的菜肴。就餐座位的安排非常讲究，主人坐在正对大门的位置，在主人身边就座的是最重要的客人。进餐时，主人会不时地为客人添酒加菜。这种独特的餐桌礼仪已延续了数千年，对促进和谐的人际交往起到了重要作用。2026年6月大学英语四级考试真题（第2套）17",
+      "questions": [],
+      "translationSample": "Dining etiquette is an important part of traditional Chinese culture, embodying the hospitality and courtesy when Chinese people treat guests. To entertain guests, the host will prepare a ric hand exquisites election of dishes hosts its directly facing the door, and the most honored guest s its next to the host. During the meal, the host will from ti me to ti mere fill the guests 'w ine glasses and serve more food to them. This distinctived in in get i quette has"
+    }
+  ],
+  "answerKey": {
+    "1": "A",
+    "2": "D",
+    "3": "C",
+    "4": "B",
+    "5": "D",
+    "6": "B",
+    "7": "C",
+    "8": "A",
+    "9": "D",
+    "10": "C",
+    "11": "A",
+    "12": "B",
+    "13": "C",
+    "14": "B",
+    "15": "D",
+    "16": "A",
+    "17": "B",
+    "18": "D",
+    "19": "D",
+    "20": "C",
+    "21": "A",
+    "22": "B",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "N",
+    "27": "I",
+    "28": "L",
+    "29": "G",
+    "30": "F",
+    "31": "D",
+    "32": "J",
+    "33": "M",
+    "34": "C",
+    "35": "D",
+    "45": "I",
+    "46": "B",
+    "47": "C",
+    "49": "B",
+    "51": "B",
+    "52": "D",
+    "53": "A",
+    "54": "C",
+    "55": "D"
+  },
+  "answerSummary": "1. A　2. D　3. C　4. B　5. D　6. B　7. C　8. A　9. D　10. C　11. A　12. B　13. C　14. B　15. D　16. A　17. B　18. D　19. D　20. C　21. A　22. B　23. C　24. A　25. D　26. N　27. I　28. L　29. G　30. F　31. D　32. J　33. M　34. C　35. D　45. I　46. B　47. C　49. B　51. B　52. D　53. A　54. C　55. D",
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    },
+    {
+      "page": 19,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p19.jpg",
+      "label": "解析第 19 页"
+    },
+    {
+      "page": 20,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p20.jpg",
+      "label": "解析第 20 页"
+    },
+    {
+      "page": 21,
+      "image": "/data/papers/cet4/2026-06/02/assets/ans-p21.jpg",
+      "label": "解析第 21 页"
+    }
+  ]
+}

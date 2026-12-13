@@ -1,0 +1,2033 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2025-12/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2025年12月大学英语四级真题（第2套）",
+  "source": "CET4 · 2025-12 · 第02套",
+  "sessionLabel": "2025年12月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose it is proposed that all university students should be required to learn academic writing. You are now to write a response by stating",
+  "readingPreview": "Can playing video games help you get a better job?",
+  "sections": [
+    {
+      "id": "cet4-2025-12-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose it is proposed that all university students should be required to learn academic writing. You are now to write a response by stating what you think of the proposal. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose it is proposed that all university students should be required to learn academic writing. You are now to write a response by stating what you think of the proposal. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": [],
+      "writingSample": "Should All University Students Be Required to Learn Academic Writing?\n\nI fully support the proposal that all university students should take academic writing courses. Academic writing is fundamental to critical thinking, structured communication, and intellectual development.¹\n\nFirstly, it trains students to organize complex ideas logically and support arguments with evidence to express themselves clearly. These abilities are essential not only in research but also in the future workplace. Secondly, learning academic norms—— such as proper citation—— helps foster academic integrity and respect for intellectual property.²\n\nWhile some may argue that mandatory courses reduce flexibility, written communication is universally beneficial. Even STEM students must write reports or papers. A well-designed course can adapt to different disciplines, focusing on practical writing skills relevant to various fields.³\n\nIn conclusion, equipping students with academic writing skills prepares them for academic and professional success. It is an investment in their ability to think critically and contribute meaningfully to their fields.⁴\n\nfundamental 基础的, 基本的\tproper citation规范引用\tflexibility 灵活性\n\ncritical thinking 批判性思维\tacademic integrity 学术诚信\tinvestment 投资\n\nstructured communication 结构化表达\tintellectual property 知识产权\n\nintellectual development 心智成长\tmandatory course 必修课",
+      "writingSampleTranslation": "我完全支持所有大学生都应必修学术写作课程这一提议。学术写作是培养批判性思维、结构化表达与心智成长的基础工具。\n\n首先，它训练学生有逻辑地组织复杂观点、用证据支撑论点，从而清晰地表达自我。这些能力不仅在学术研究中至关重要，在未来职场中同样备受重视。其次，学习诸如规范引用等学术准则，有助于培养学术诚信和对知识产权的尊重。\n\n尽管有人可能认为必修课程会降低选课灵活性，但书面沟通具有广泛价值。即使是理工科学生也必须撰写报告或论文。一门精心设计的课程可以适配不同学科，侧重培养与各领域相关的实用写作技能。\n\n总之，为学生配备学术写作能力，可以让他们为学业和职业上的成功做好准备。这是对他们批判性思维能力和在本领域做出有意义的贡献的一种投资。"
+    },
+    {
+      "id": "cet4-2025-12-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has gone up sharply."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has been fluctuating."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has risen because of bird flu."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has been consumers' concern."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "1. What do we learn from the news report about the egg price in the U. S.?\n关于美国的鸡蛋价格，我们从这则新闻报道中了解到什么?\nA)它已急剧上涨。 C)它因禽流感而上涨。\nB)它一直在波动。 D)它一直是消费者关心的问题。\n新闻开头提到，美国一打大号鸡蛋的平均价格已达到4.25美元，这一价格是2023年12月价格(1.78美元)的两倍多。这直接表明美国的鸡蛋价格急剧上涨，因此选项A为正确答案。虽然新闻中提及从2012年起美国因禽流感风险而禁止从墨西哥进口鸡蛋，但并未明确指出禽流感是美国鸡蛋价格上涨的直接原因，故C项不准确。B项和D项新闻中未提及，可排除。解析解析\n解析\n解析\n1. 第一句: 句子的谓语“在中国的年轻人中悄然兴起”翻译为 has quietly emerged among young people in China;“已成为一种旅游新潮流”表示伴随情况或结果,翻译成现在分词短语,即 becoming a new travel trend。"
+        },
+        {
+          "id": "cet4-2025-12-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They don't want to abandon their eggs."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They don't know they will be heavily fined."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They don't know they are forbidden to bring eggs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They don't declare their eggs during the inspection."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "2. What does the news report say about most people arriving at American borders with eggs?\n关于大多数携带鸡蛋抵达美国边境的人，新闻报道说了什么?\nA)他们不想丢弃自己的鸡蛋。 C)他们不知道携带鸡蛋是被禁止的。\nB)他们不知道自己会被重罚。 D)他们在检查中没有申报鸡蛋。\n20 四级2025.12 第二套\n新闻中间部分明确指出：官员称，大多数携带鸡蛋抵达国际边境口岸的人会如实申报购买的物品，他们只是不知道携带鸡蛋是不被允许的。这与选项C完全吻合。A项(不想放弃)和D项(没有申报)与新闻中“通常会在首次检查时被申报”“可以丢弃鸡蛋而无需承担后果”的描述不符。B项新闻中未提及，可排除。解析解析\n解析\n解析\n2.第二句：“不追求在短时间内游览尽可能多的景点”是句子的谓语和宾语部分，翻译为 does not aim to visit as\n36 四级 2025.12 第二套\nmany attractions as possible in a short period;“而是随意行走或按照主题路线漫步在城市的大街小巷”翻译为单独的句子，即Instead, it involves strolling casually or following themed routes through the streets and alleys of a city。"
+        },
+        {
+          "id": "cet4-2025-12-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is no longer critical of younger customers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has banned kids under 10 from dining there."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is no longer as noisy and crowded as before."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has implemented a decision to expand business."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "3. What do we learn from the news report about the restaurant Net Ease House?\n关于“网易居”餐厅，我们从这则新闻报道中了解到什么？\nA)它不再批评年轻顾客。 C)它不再像以前那样嘈杂拥挤。\nB)它已禁止10岁以下儿童在此用餐。 D)它实施了一项旨在扩展业务的决定。\n新闻开头部分指出，美国“网易居”餐厅在其网站上宣布不再接待10岁以下儿童就餐，此举受到了诸多批评。这与选项B完全吻合。其余三项新闻中并未提及，可排除。解析解析\n解析\n解析\n3.第三句：句子的谓语和宾语部分由三个并列短语构成，即“品尝地道小吃”“欣赏特色建筑”和“了解当地生活方式”，翻译为sample local snacks, admire distinctive architecture, and learn about the local way of life。"
+        },
+        {
+          "id": "cet4-2025-12-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is fully aware of frequent customers' feelings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It caters to the tastes of different customers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is entitled to adopt any rules it wants."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It should announce its decisions online."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "4. What do supporters say in response to the restaurant's new policy?支持者对该餐厅的新政策有何回应？\nA)它充分顾及常客的感受。 C)它有权采用任何它想要的规定。\nB)它迎合了不同顾客的口味。 D)它应该在网上公布其决定。\n新闻末尾提到，也有一些人支持该餐厅的决定，他们称餐厅有权实施其想要的任何规定。这与选项C的意思完全一致。D项是利用新闻开头“餐厅在其网站上宣布这一新规”这一细节信息设置的干扰项，与题干所问无关。其余两项新闻中并未提及，可排除。解析解析\n解析\n解析\n4.第四句：“记录”翻译成capture (意为“拍摄；捕获”)，比record更贴切，更生动，能体现“捕捉瞬间”的感觉。"
+        },
+        {
+          "id": "cet4-2025-12-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A missing pet."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A grown-up snake."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A huge animal skin."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A snake specialist."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "5. What does the report say security officers were searching for?新闻报道称，安保人员正在搜寻什么？\nA)一只失踪的宠物。 C)一张巨大的动物皮。\nB)一条成年蛇。 D)一位蛇类专家。\n解析新闻开头明确指出，安保人员正在澳大利亚一处郊区展开搜查，此前在当地发现一张巨大且刚蜕下的蛇皮，人们据此推测有一条成年蛇在附近出没。因此，搜寻目标是一条成年蛇，选项B正确。C项“动物皮”是线索，而不是搜寻的最终目标。A、D两项新闻未提及，可排除。\n5.第五句：“这种旅游方式”是句子主语，翻译为This form of travel;“能让城市漫步者更深入了解城市的历史与文化”是句子的谓语和宾语部分，翻译为allows city walkers to gain a deeper understanding of the city'shistory and culture,使用了allow sb. to do sth.(允许某人做某事)的结构。"
+        },
+        {
+          "id": "cet4-2025-12-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "In a government office."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "In a deserted house."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "At a local zoo."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "At a construction site."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "6. Where does the report say the discovery was made?新闻报道称这一发现是在哪里发生的？\nA)在一个政府办公室里。 C)在当地一家动物园。\nB)在一所废弃的房子里。 D)在一处建筑工地。\n解析新闻中明确指出，这张蛇皮是在一处建筑工地被发现的。由此可知，选项D与新闻内容相符，为正确答案。解答本题需弄清楚题干关键词 discovery was made，指的就是发现蛇皮。其余三项新闻未提及，可排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Figuring out where it came from."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Curing it of any possible diseases."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Protecting its babies against harm."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Determining how to catch it safely."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "7. What did the government say would be done if security officers found what they were searching for?\n政府表示，如果安保人员找到了他们正在搜寻的目标，政府人员将做什么？\nA)查明它来自哪里。 C)保护它的幼崽免受伤害。\nB)治愈它可能患有的任何疾病。 D)确定如何安全捕获它。\n解析新闻结尾部分指出，若成功捕获，会对该蛇进行检查，以确定其来源、在该区域活动的时长、进食情况、是否携带需重点关注的疾病，以及是否已产下幼蛇。选项A正是有关部门捕获到蛇之后要做的事情之一。新闻中只提到，捕获蛇后对其进行检查，确定一系列事情，其中包括该蛇是否已产下幼蛇，而没有提到要保护蛇的幼崽免受伤害，故排除C项。D项是抓捕前的工作，不是抓获后要做的事。新闻未提及要治疗该蛇的疾病，故排除B。"
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2025-12-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. ·2025年12月四级真题(第二套)· 10",
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The man doesn't agree Hannah is poor."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The man doesn't believe what she says."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The man doesn't think she can be a millionaire."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The man doesn't consider her to be trustworthy."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "8. Why does the woman say she swears it?女士为什么说她发誓那是真的？\nA)男士不认同汉娜很可怜。 C)男士认为她不可能是百万富翁。\nB)男士不相信她所说的话。 D)男士认为她不可信。\n在对话中，当女士告知男士汉娜赢了一个电视比赛，一夜之间成了百万富翁，男士接连表示怀疑和难以置信，并询问女士是否在开玩笑，女士回应说自己没有开玩笑，她发誓这是真的，所以答案是B项。对话开头，女士感叹“可怜的汉娜”后，男士追问女士这么感叹的原因，从而引出了话题，他并没有同意或者反驳“汉娜很可怜”这个说法，排除A项。C项张冠李戴，男士对汉娜成为百万富翁表示怀疑和难以置信，并未提及他认为发誓的女士不可能是百万富翁，故排除；D项在对话中未体现，男士只是不相信女士关于汉娜的消息，并非否定女士的人品，故也排除。析析解解\n析\n析\n解\n解"
+        },
+        {
+          "id": "cet4-2025-12-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She no longer has any money left."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She has been betrayed by her family."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She can no longer hold on to her job."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She has been robbed of 5 million Euros."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "9. What do we learn about Hannah from the conversation?从对话中我们了解到汉娜的什么情况？\nA)她已经一分钱都不剩了。 C)她再也保不住自己的工作了。\nB)她被家人背叛了。 D)她被抢走了500万欧元。\n对话中女士解释了感叹“可怜的汉娜”的原因，指出汉娜虽然赢得了巨额奖金，但已经把钱全花完了，导致她无法辞掉自己讨厌的那份工作，所以答案是A项。对话中女士说汉娜本来打算辞掉那份讨厌的工作，早点退休的，C项“她再也保不住自己的工作了”与汉娜希望辞职的意愿不相符，故排除；B、D两项的内容在对话中均没有涉及，故排除。解解析析\n解\n解\n析\n析"
+        },
+        {
+          "id": "cet4-2025-12-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Fortune."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Family."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Harmony."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Happiness."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "10. What does the man think really matters to people?男士认为对人们来说真正重要的是什么？\nA)财富。 C)和睦。\nB)家庭。 D)快乐。\n当女士告知男士汉娜为全家人都购买了房子后，男士询问大家是否因此都感到快乐，并紧接着强调“开心才是重要的，不是吗？”，这表明他认为快乐才是最重要的，所以答案是D项。据此排除其他三项。析析解解\n析\n析\n解\n解"
+        },
+        {
+          "id": "cet4-2025-12-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Divorce her."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Leave home."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Buy her a more expensive model."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Let the best thing happen to them."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "11. What does Hannah's husband say he' ll do if she sells the new car?\n汉娜的丈夫说，如果她把新车卖掉，他会怎么做？\nA)和她离婚。 C)给她买一辆更贵的车。\nB)离家出走。 D)让最好的事情发生在他们身上。\n对话结尾部分，女士说，汉娜的丈夫表示那辆跑车是他这辈子遇到的最好的东西，并威胁说如果汉娜卖掉这辆车，他就会和她离婚，所以答案是A项。B、C两项对话中没有相关内容，都排除；D项是利用对话中的字句拼凑的干扰项，故也排除。析析解解\n析\n析\n解\n解"
+        },
+        {
+          "id": "cet4-2025-12-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is not outstanding in Science and Math."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He does not have a strong academic record."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He is not yet mature enough to live on his own."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He does not like Westwood Elementary School."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "12. What does the man say about Jake?男士是怎么评价杰克的?\nA)他在科学和数学方面并不出色。 C)他还不够成熟，无法独立生活。\nB)他的学习成绩并不突出。 D)他不喜欢韦斯特伍德小学。\n在对话中，当女士提出想把杰克送到韦斯特伍德小学时，男士回复那是所寄宿学校，杰克现在还不够成熟，没法独立生活，所以答案是C项。A项和B项张冠李戴，在对话中，女士和男士谈论韦斯特伍德小学时，提到了“科学和数学”和“学习成绩”，这些并非杰克的特点，故均排除；D项在对话中并未提及，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is too far away."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is newly opened."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It lacks outdoor sports facilities."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has too few first-class teachers."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "13. Why does the woman feel uncomfortable about sending Jake to Lakeview School?\n为什么女士对送杰克去湖景学校感到不自在?\nA)学校太远了。 C)学校缺少户外运动设施。\nB)学校是刚开办的。 D)学校的一流教师太少了。\n对于男士建议的湖景学校，女士先是肯定了其优点，随后话锋一转说这所学校才刚刚开办，让他们儿子去一所全新学校的第一届班级就读，她总觉得不太放心，所以答案是B项。A项在对话中并未提及，故排除；C项与对话提到的“那所学校有很棒的户外校园”的表述矛盾，故排除；D项未在对话中提及，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has a beautiful campus."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is within walking distance."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has a wonderful arts program."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is helpful to Jake's breathing problems."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "14. What does the man say about their local school?男士是怎么评价当地学校的?\nA)学校有个漂亮的校园。 C)学校有很棒的艺术课程。\nB)学校步行就能到。 D)学校对杰克的呼吸问题有帮助。\n男士在建议让孩子去当地学校就读时提到了他们有很棒的艺术课程，能真正锻炼杰克的创造力和想象力，所以答案是C项。A项中“漂亮的校园”是湖景学校的特点，故排除；B项中“步行就能到”这个描述不准确，对话中强调的是方便在上班前顺路送杰克上学，故排除；D项中“对杰克的呼吸问题有帮助”也是湖景学校可能带来的好处，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Asking Jake which school he himself prefers to enroll in."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Thinking twice about what is best for Jake's education next year."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Consulting her mother about which school Jake is to attend."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Sending Jake to the school near the home of the man's mother."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "15. What does the woman suggest at the end of the conversation?女士在对话结尾提出了什么建议?\nA)询问杰克他自己更愿意就读哪所学校。 C)咨询她的母亲杰克该上哪所学校。\nB)慎重考虑什么对杰克明年的教育最有利。 D)将杰克送到男士母亲家附近的学校。\n在对话结尾，女士提出了一个新的建议：把杰克送到男士母亲家附近的学校，所以答案是D项。A项和C项均未在对话中明确体现，故排除。B项“慎重考虑什么对杰克明年的教育最有利”也不是女士最后提出的建议，故排除。解析解析\n解析\n解析\n24 四级2025.12 第二套\nSection"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter onAnswer Sheet I with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is time consuming."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is unfit for crucial issues."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It relies too much on solid data."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It dulls a leader's sense of urgency."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "16. What does the passage say is a major flaw of analytical decision- making?\n文章称分析型决策的一个主要缺陷是什么？\nA)它耗时过长。 C)它过于依赖确凿数据。\nB)它不适用于关键问题。 D)它会削弱领导者的紧迫感。\n文章开头部分明确提到，分析型决策的一个关键缺陷在于耗时。选项A与文章表述一致，因此为正确答案。其他三项均不符合原文对该决策方式缺陷的描述，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Depend on digital technology."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make assumptions and guesses."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Ignore others' thoughts and ideas."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Lay emphasis on thinking flexibly."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "17. What does a leader tend to do when they' re committed to analytical decision- making?\n执着于分析型决策的领导者往往会做什么？\nA)依赖数字技术。 C)忽视他人的想法和观点。\nB)进行假设和猜测。 D)强调灵活思考。\n文章中间部分提到，执着于分析型决策的领导者会因对一种正确的思维或行事方式的坚持而缺乏灵活性，进而忽视或拒绝听取他人的想法与观点。选项C与文章内容一致，因此为正确答案。选项B与原文“决策者通过使用分析型决策的方式可以摆脱主观猜测”相悖；选项D与原文“抑制灵活性”矛盾；选项A并非领导者的核心行为特征，故均可排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Maximizing the advantage of available resources."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Minimizing the possibility of a wrong decision."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Discovering new potential markets."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Perfecting promotional strategies."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "18. What is a key strength of analytical decision- making?分析型决策的核心优势是什么？\nA)最大化可用资源的优势。 C)发掘新的潜在市场。\nB)将做出错误决策的可能性降到最低。 D)完善推广策略。\n文章结尾部分明确指出，分析型决策通过依靠事实和数据，能最大限度降低做出错误决策的可能。选项B与文章内容一致，因此为正确答案。其他三个选项文章未提及，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She is one of the world's best- known pianists."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She celebrated her 110th birthday this April."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She moved to the U. S. at a young age."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She is the world's oldest individual."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "19. What do we learn about Branyas Morera?关于布兰亚斯·莫雷拉, 我们了解到什么信息?\nA)她是世界上最知名的钢琴家之一。 C)她年幼时移居美国。\nB)她今年4月刚庆祝了110岁生日。 D)她是目前世界上最长寿的人。\n文章开篇明确说明，布兰亚斯·莫雷拉如今115岁零320天，是目前在世的最长寿者。选项D与文章内容一致，因此为正确答案。原文只提及她有弹钢琴的习惯，但并未说她是知名钢琴家，故排除A；选项B与时间线矛盾，故排除；选项C混淆了“出生于美国”和“移居美国”的信息，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Being always active on social media."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Doing regular and vigorous exercise."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Playing the piano from a young age."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Following a specific diet every day."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "20. What is one of Branyas Morera's secrets to living a long life?布兰亚斯·莫雷拉的长寿秘诀之一是什么?\nA)始终活跃于社交媒体。 C)从小弹钢琴。\nB)定期进行剧烈运动。 D)每天遵循特定的饮食方案。\n文章中间部分提到，布兰亚斯·莫雷拉分享的长寿秘诀包括从小弹钢琴。选项C与文章内容一致，因此为正确答案。选项A是她的生活状态而非长寿秘诀；选项B原文未提及；选项D与“从未遵循特定饮食方案”矛盾，故均可排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Eating as little as one can possibly manage."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Having the ability to forget things selectively."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Figuring out the positive properties of each food item."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Knowing how to remember major events in one's life."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "21. What does Branyas Morera think also contributes to a long life?\n布兰亚斯·莫雷拉认为还有什么因素有助于长寿?\nA)尽可能少吃东西。 C)弄清每种食物的积极属性。\nB)拥有选择性遗忘的能力。 D)知道如何记住人生中的重大事件。\n文章结尾部分提到，布兰亚斯·莫雷拉说过，长寿的秘诀在于知道如何选择该忘记什么。选项B与文章内容一致，因此为正确答案。选项A与原文“吃得很少，但什么都吃”不符；选项C、D原文未提及，均可排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The ability to learn."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The first day of school."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "How teachers perceive them."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Where they sit in the classroom."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "22. What is of great importance to students according to the speaker?说话者认为对学生而言什么至关重要？\nA)学习能力。 C)老师对他们的看法。\nB)开学第一天。 D)他们在教室里的座位。\n解析文章开篇通过设问强调座位选择至关重要，随后补充说明座位会影响学习能力、老师的看法和成绩，故选项D是正确答案。选项A、C是座位会影响的方面；选项B是引出话题的时间背景，均可排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They often received close attention from the instructors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They obtained the highest grade average in their class."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They actually wanted a clear vision of the blackboard."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They scored higher than students sitting behind them."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "23. What did one study find about students seated in the middle of the classroom?\n关于坐在教室中间位置的学生，一项研究发现了什么？\nA)他们经常受到老师的密切关注。 C)他们其实希望能看清黑板。\nB)他们的平均成绩在班级里是最高的。 D)他们的分数高于坐在他们后面的学生。\n解析文章中间部分明确指出，研究发现，坐在教室中间位置的学生，分数高于坐在他们后面的学生。选项D与文章内容一致，为正确答案。选项A是前排学生的特点；选项B文章未提及；选项C混淆了“能清晰看到黑板”和“希望看清黑板”的表述，均可排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A higher grade average among all students of a class."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A better connection between instructors and students."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A stronger support for a student-centered teaching approach."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A more favorable atmosphere for effective classroom learning."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "24. What can eye contact, visibility and more interaction probably bring about?\n眼神交流、明显性和更多互动可能会带来什么结果？\nA)班级所有学生的平均成绩提高。 C)对以学生为中心的教学方法更有力的支持。\nB)老师与学生之间的联系更紧密。 D)更有利于有效课堂学习的氛围。\n解析文章中间部分提到，老师们反馈与前排学生建立了更紧密的联系————这可能是因为双方有眼神交流，学生在课堂上显眼，以及互动更频繁。选项B与文章内容一致，因此为正确答案。其他三个选项的说法在文中无依据，均可排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They may experience some unwanted stress."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They may try hard to show their preparedness."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They may receive extra attention from the instructor."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They may feel helpless when called on by the instructor."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "25. What do we learn about extremely shy students sitting in the front row of the classroom?\n关于坐在前排的极度害羞的学生，我们能了解到什么？\nA)他们可能会承受一些不必要的压力。 C)他们可能会受到老师的额外关注。\nB)他们可能会努力表现出自己有准备。 D)当被老师点名时，他们可能会感到无助。\n解析文章结尾部分提到，对于极度害羞的学生来说，这种关注可能会带来一些不必要的压力。选项A与文章内容相符，因此为正确答案。选项C是产生压力的原因而非结果；选项B、D原文未提及，故均可排除。"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passages": [
+        {
+          "paragraphs": [
+            "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!",
+            "This phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our society, the diagnoses of dementia are ___33___ resources to the maximum. No one says playing music will be a cure for Alzheimer’ s disease, but it might make the symptoms more ___34___ , decrease the cost of care and improve a patient’ s ___35___ of life.”"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "actually"
+        },
+        {
+          "label": "B",
+          "word": "consequently"
+        },
+        {
+          "label": "C",
+          "word": "contributing"
+        },
+        {
+          "label": "D",
+          "word": "fair"
+        },
+        {
+          "label": "E",
+          "word": "feels"
+        },
+        {
+          "label": "F",
+          "word": "manageable"
+        },
+        {
+          "label": "G",
+          "word": "mends"
+        },
+        {
+          "label": "H",
+          "word": "observed"
+        },
+        {
+          "label": "I",
+          "word": "phase"
+        },
+        {
+          "label": "J",
+          "word": "plotting"
+        },
+        {
+          "label": "K",
+          "word": "quality"
+        },
+        {
+          "label": "L",
+          "word": "recently"
+        },
+        {
+          "label": "M",
+          "word": "taxing"
+        },
+        {
+          "label": "N",
+          "word": "tends"
+        },
+        {
+          "label": "O",
+          "word": "yielded"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "D",
+          "analysis": "26. D) fair (adj.合理的)\n语法判断空格前面为it's，后面为不定式to say，故空格处应填形容词，构成“it's+形容词+to do”结构。\n语义判断前文列举了音乐给人们带来的不同影响，此处是总结性表述“无论如何，说音乐能以独特的方式触动人心，是 ”。代入选项可知，fair可以自然衔接前文的例子与后文的总结，符合语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "E",
+          "analysis": "27. E) feels (v.使人感觉)\n语法判断空格前面是关系代词which(指代ASMR)，后面是to you like…，能直接接like的动词以感官动词为主，故空格处应填感官动词。全文用一般现在时，故此处填动词的第三人称单数。\n语义判断句意为“如果你特别喜欢某段音乐，你的大脑会产生一种叫作‘自发性知觉经络反应(ASMR)’的现象，这对你来说， 就像大脑被刺了一下”。此处描述ASMR给人的感觉“就像大脑被刺了一下”，代入选项可知，feel to sb. like(对某人来说感觉像)这一结构符合语境，故选E。"
+        },
+        {
+          "id": "cet4-2025-12-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "L",
+          "analysis": "28. L) recently (adv.最近，近期)\n语法判断空格前面为不定冠词a，后面为published study，故此处填副词。\n语义判断句意为“根据《阿尔茨海默病预防杂志》 发表的一项研究，大脑中负责ASMR的区域，并不会因阿尔茨海默病而受损”。代入选项可知，recently符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "N",
+          "analysis": "29. N) tends (v.往往会，倾向于)\n语法判断空格前面是主语 Alzheimer's(Alzheimer's disease的简称)，后面是to put，故此处应填动词，作谓语。根据全文时态可知，此处应填动词的第三人称单数。\n语义判断此处描述阿尔茨海默病的普遍影响“ 让患者陷入层层困惑”。代入选项可知，tends符合此处语境，能客观描述该病的常见症状，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "A",
+          "analysis": "30. A) actually (adv.实际上；事实上)\n语法判断空格前面为can sometimes，后面为动词lift，故空格处应填副词。\n语义判断前文提到“大脑中负责ASMR的区域，并不会因阿尔茨海默病而受损”，后文说“音乐能有时 能将患者从阿尔茨海默病的混沌状态中唤醒”。代入选项可知，actually符合此处语境，既能衔接研究结论，又能突出音乐起改善作用的真实性，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "H",
+          "analysis": "31. H) observed (v.观察；注意到)\n语法判断空格前是 has been，后面是several times，故空格处应填过去分词或形容词，构成现在完成时的被动语态或系表结构。\n语义判断句意为“这一现象已被多次 ，但很少得到正式严谨的研究”。代入选项可知，observed“观察；注意到”与“先观察现象再深入研究”的科研流程相符，也与本文对ASMR研究现状的描述相符，故答案为H。\n28 四级2025.12(第二套)"
+        },
+        {
+          "id": "cet4-2025-12-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "C",
+          "analysis": "32. C) contributing (v.贡献)\n语法判断空格前面为associate professor…和连词and，后面为名词author，故空格处需填形容词或现在分词，作定语修饰后面的名词，与associate professor构成并列关系。\n语义判断句子介绍杰夫·安德森的身份“犹他大学放射学副教授、该研究的 作者”， contributingauthor(合著者)是学术文本中的固定术语，故答案为C。"
+        },
+        {
+          "id": "cet4-2025-12-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "M",
+          "analysis": "33. M) taxing(v.耗费力量或资源，使负重担)\n语法判断空格前面是系动词are，后面是名词resources和介词短语to the maximum(最大限度地)，空格处应填形容词或现在分词，描述diagnoses与resources的关系。\n语义判断句意为“在我们的社会中，痴呆症的诊断正最大限度地 医疗资源”。结合医疗资源紧张的社会现实，又根据后文提到的“降低照护成本”的诉求，可知此处选M。"
+        },
+        {
+          "id": "cet4-2025-12-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "F",
+          "analysis": "34. F) manageable (adj.可控制的)\n语法判断空格前面是make the symptoms more，后面为逗号，故空格处应填形容词，构成比较级。\n语义判断句意为“没人说播放音乐能治愈阿尔茨海默病，但它或许能让症状变得更 ，降低照护成本，同时提升患者的生活 ”。句子中的but提示语义转折，前文铺垫“音乐不是治愈方法”，此处需体现“音乐能改善症状”。代入选项可知， manageable符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Some music inspires you to move your feet, some inspires you to get out there and change the world. In any case, it's ___26___ to say that music moves people in special ways. If you' re especially into a piece of music, your brain does something called Autonomous Sensory MeridianResponse (ASMR), which ___27___ to you like a sting in your brain. It turns out that ASMR is pretty special. According to a ___28___ published study in The Journal of Prevention of Alzheimer's Disease, the part of your brain responsible for ASMR doesn't get lost to Alzheimer's.Alzheimer's ___29___ to put people into layers of confusion, and the study confirms that music can sometimes ___30___ lift people out of the Alzheimer's haze and bring them back to (at least a likeness of) normality... if only for a short ·2025年12月四级真题(第二套)· 12 while. ASMR is powerful stuff!\n\nThis phenomenon has been ___31___ several times but rarely studied properly. One of the most famous examples of this is the story of 92-year-old Henry Dryer, who comes out of dementia (痴呆) while listening to songs from his youth. Jeff Anderson, associate professor in Radiology at the University of Utah and ___32___ author on the study,says“In our",
+          "collectible": true,
+          "answer": "K",
+          "analysis": "35. K) quality (n.质量；品质)\n语法判断空格前面是 patient's，后面是介词短语of life，故空格处需填名词。\n语义判断句意为“但它或许能让症状变得更可控，降低照护成本，同时提升患者的生活 ”， qualityof life(生活质量)是固定短语，且与此处描述音乐的积极意义相符，故答案为K。"
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2025-12-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Can playing video games help you get a better job?",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "The gaming industry is larger than films and music combined, yet few of us are likely to list our achievements in playing computer games as work experience in our résumé. But why not? Businesses are waking up to the skills games can bring to the workplace."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "One start-up is convinced that the skills learned by playing games—— hard-won through years of training and battle—— can be applied to real-life work situations. And Game Academy reckons its belief is backed up by hard data. Do you enjoy unusual puzzle games like Portal, or tower defence games like Defense Grid?The team has found that IT workers play those more than average. But if you prefer Civilization, Total War,or X-Com, where strategy and resource management are key, then you might have more in common with managers."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Game Academy's idea is simple: analyse games’ habits from their online gaming profile, and offer courses in valuable skills that reflect their aptitudes—— skills they can practise and refine in-game. And there is already a growing acceptance that gaming skills are transferable."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Even the military is hiring games. “The ability to absorb information, react swiftly and coordinate actions whilst remaining calm under pressure are often attributes of people that are good at gaming,” according to aRoyal Air Force spokesperson. Those skills are part of what the Royal Air Force is looking for“in a variety of roles”.“Skills acquired through gaming can be very relevant to certain areas.”"
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "“There are plenty of soft skills that games can utilise in a professional setting, such as teamwork, problem solving and strategic planning,” says Ryan Gardner, a regional director with Hays recruitment. But does that really mean your top 100 ranking in Overwatch should go down in your résumé?“It's about how you either make it relevant to the job you are applying for, or how it makes you more interesting as a potential employee,” Mr. Gardner says."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Two years ago, a Glasgow University study made headlines for suggesting gaming could make students more successful. But“the research hasn't really changed minds, at least not yet,” says one of the authors of the study, Dr. Matthew Barr. He's now writing a book on the topic.“For now, I think the negative reputation around games means that telling someone you' re a determined game is more likely to harm your chances of getting a job. But if someone can explain how they' ve led a team in an online game, for example, they may be able to persuade an employer that this is useful,” says Dr Barr."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Playing games casually is unlikely to help your career prospects. But part of Game Academy's suggestion is to transform casual games into“conscious” ones, applying critical thinking to developing their skills.“We see gameplay as a resource of talent,” says co-founder David Barrie.“Why can't we put in our résumé our gaming victories and achievements?” he asks.“If they say they want leadership—— why can't I point to my years of leading World of Warcraft raids?”"
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "There are already plenty of games out there who know that their hobby has made them who they are. Earlier this year, Matthew Ricci told gaming site Kotaku:“If you' re playing EV E Online you basically already have an MBA.” Often made fun of in gaming circles as a“spreadsheet simulator(电子表格模拟器)”,the economy of the fictional EV E universe is driven by real market principles. If you want to build a new spaceship, the raw material has to be mined by another player. Manufacturing costs come into effect, and commodities fluctuate in price based on demand and the distance to haul the commodity."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Mr. Ricci, who had always dreamed of being the boss of his own company, ran an in-game corporation comprising hundreds of players. Eventually, he realised he could transfer his skills to real-life business—instead of doing it for free. He restructured Zentech, once a taxation vehicle for his father's business, and it is now in its fourth year helping international brands enter the Canadian market. EV E teaches skills like creativity, leadership, organisation, and conflict resolution, he maintains. He credits his success to his family,his strong desire to run his own business—— and“a damn good company in Iceland that made a damn good game”."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Digital entrepreneur and business consultant Mia Bennett says:“In more traditional settings, gaming is still imagined to be the pursuit of teenage boys——a waste of time.” But there are some links to skills like“decision-making, the ability to anticipate and future planning,” she says.“It also helps with meta-skills—learning how to learn, experimentation, and creative thinking.”"
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Twelve years into his career, Mark Long, a radiotherapy physicist with the NHS in Surrey, doesn't get as much gaming time as he used to.“I would love to say that my gaming skills allow me to destroy cancer ·2025年12月四级真题(第二套)· 14 using linear accelerators like photon (光子) blasters, but that's not quite the reality.” Instead, he credits old-school games like Palace of Magic with exposing him to computers. Every new gaming upgrade improved his knowledge of how they worked. Gaming also encouraged a competitive spirit—— and that, he believes,translates.“When creating treatment plans, the aim is to optimise the radiation dose to the tumour and restrict it as much as possible to healthy surrounding tissues and organs,” he says. It's about“repeating the process,but each time doing something slightly different to improve the result”. Not unlike achieving a high score or a perfect run.“Most videogames are essentially puzzles to solve,” he says.“And problem-solving is a big part of my job.”"
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Over at Game Academy, Mr. Barrie is aware they still have a mountain to climb.“The employer community will need the science,” he says, but confesses he only became a true believer when he started asking players about their biggest in-game achievements.“The scale and scope of their answers were amazing,” he says.“But ask them the same about their work, and they don't know.”“The engagement and powerful skills that people get playing a game—— why can't work be like that?” he asks."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Certain gaming skills meet the requirements of the armed forces in Britain.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "D",
+          "analysis": "36.题干译文某些游戏技能符合英国军队的要求。\n答案解析 D。由题干关键信息 Certain gaming skills、 requirements of the armed forces和 Britain定位到D段。D段通过一位英国皇家空军发言人的话指出：“能够吸收信息，迅速做出反应并协调行动，同时在压力下保持冷静，这些通常是擅长玩游戏的人所具备的特质。”紧接着下一句指出，这些技能都是英国皇家空军在“各种岗位”中所寻求的素质之一。由此可知题干是对这两句的概括，其中 Certain gaming skills对应原文中的 Those skills; meet the requirements of the armed forces in Britain对应原文中的 are part of what the RoyalAir Force is looking for“in a variety of roles”,故答案为D。"
+        },
+        {
+          "id": "cet4-2025-12-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. One veteran player has applied his gaming skills to his real-world business and owes his success partly to a game company.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "I",
+          "analysis": "37.题干译文一位资深玩家将自己的游戏技能运用到了现实商业活动中，并将其成功部分归功于一家游戏公司。\n答案解析 I。由题干关键信息 One veteran player、 gaming skills、 real-world business和 owes his success partly toa game company定位到I段。I段开头提到，里奇先生曾在游戏里运营一家由数百名玩家组成的公司。接着第二句指出，他意识到自己可以把技能运用到现实商业中。最后两句提到，里奇先生认为，《星战前夜》能教授诸如创造力、领导力、组织能力和冲突解决能力等技能。他将自己的成功归功于他的家庭、他强烈的自主创业愿望，以及“冰岛那家超牛的公司开发出了一款超赞的游戏”，由此可知题干是对这些内容的概括，其中 One veteran player对应原文中的 Mr Ricci; has applied his gaming skills to his real-world business对应原文中的 could transfer his skills to real-life business,这里的 skills指的就是该段倒数第二句提到的 skills likecreativity, leadership, organisation, and conflict resolution;而 owes his success partly to对应原文中的 credits hissuccess to; a game company对应原文中的a damn good company in Iceland that made a damn good game,故答案为I。"
+        },
+        {
+          "id": "cet4-2025-12-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. According to a researcher, bad reputation about games will probably limit a gamer's chances of landing a job.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "F",
+          "analysis": "38.题干译文据一位研究人员称，游戏的负面名声将很可能限制玩家获得工作的几率。\n答案解析 F。由题干关键信息a researcher、 bad reputation about games和 chances of landing a job定位到F段。F段倒数第二句通过引用巴尔博士的话指出：“从目前来看，我认为游戏背负的负面名声意味着，告诉别人你是位坚定的游戏玩家更有可能会损害你获得工作的机会。”故题干是对该句的同义转述。其中aresearcher对应原文中的 one of the authors of the study, Dr. Matthew Barr; bad reputation about games与原文中的 the negative reputation around games同义; will probably limit a gamer's chances of landing a job与原文中的is more likely to harm your chances of getting a job同义，故答案为F。"
+        },
+        {
+          "id": "cet4-2025-12-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Businesses are beginning to realise gaming skills are applicable to their employees' work.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "A",
+          "analysis": "39.题干译文企业开始意识到，游戏技能能够应用于员工的工作当中。\n答案解析 A。由题干关键信息 Businesses、 gaming skills、 applicable和 employees' work定位到A段。A段最后一句提到，企业正开始意识到游戏玩家能够为职场带来的技能，故题干与该句属于同义转述，其中Businesses are beginning to realise对应原文中的 Businesses are waking up to;而 gaming skills are applicable totheir employees' work与原文中的 the skills gamers can bring to the workplace同义，故答案为A。"
+        },
+        {
+          "id": "cet4-2025-12-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. A physicist admits gaming has contributed to his computer knowledge and skills of solving problems.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "K",
+          "analysis": "40.题干译文一位物理师承认，玩游戏帮助他积累了计算机方面的知识以及解决问题的能力。\n答案解析 K。由题干关键信息A physicist、 computer knowledge和 skills of solving problems定位到K段。K段第三句提到，他(一位放射治疗物理师)将自己能接触电脑归功于像《魔法宫殿》那样的老式游戏。每一次游戏版本更新都提高了他对电脑运作原理的了解。最后一句引用马克·朗的话提到：“大多数电子游戏本质上都是需要解决的谜题，而解决问题是我工作中非常重要的一部分。”题干是对这两句内容的概括。其中A physicist是原词重现; admits gaming has contributed to his computer knowledge是对原文中 credits old-school games like Palace of Magic with exposing him to computers以及 Every new gaming upgrade improved hisknowledge of how they worked的概括；而 skills of solving problem与原文中的 problem-solving同义，故答案为K。"
+        },
+        {
+          "id": "cet4-2025-12-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Game Academy proposes to help games develop their skills using critical thinking.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "G",
+          "analysis": "41.题干译文游戏学院建议，借助批判性思维帮助玩家培养自身技能。\n答案解析 G。由题干关键信息 Game Academy、 proposes to help games、 develop their skills和 critical thinking定位到G段。G段第二句提到，游戏学院建议将休闲玩家转变为“有意识”的玩家，运用批判性思维来发展自己的技能。题干是对该句的同义转述，其中 Game Academy proposes对应原文中的 part of Game Academy's\nsuggestion is; to help games develop their skills using critical thinking是对原文中 to transform casual games into“conscious” ones, applying critical thinking to developing their skills的概括总结, 故答案为G。"
+        },
+        {
+          "id": "cet4-2025-12-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. One who enjoys playing games that require management skills to win might possess more qualities of a manager.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "B",
+          "analysis": "42.题干译文 喜欢玩那些需要靠管理技能才能取胜的游戏的人，可能拥有更多管理者的特质。\n答案解析 B。由题干关键信息 games that require management skills to win和 possess more qualities of a manager定位到B段。B段最后一句提到，如果你喜欢《文明》《全面战争》或《幽浮》这类核心在于策略和资源管理的游戏，那么你可能与管理者们有更多的共同之处。故题干是对这句的同义转述，其中 One whoenjoysplaying games that require management skills to win对应原文中的 if you prefer... where strategy and resourcemanagement are key; 而 might possess more qualities of a manager对应原文中的 might have more in commonwith managers, 故答案为B。"
+        },
+        {
+          "id": "cet4-2025-12-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. In more conventional views, gaming is a time- wasting activity pursued by young boys.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "J",
+          "analysis": "43.题干译文 在更为传统的观念中，玩游戏是年轻男孩们参与的一项浪费时间的活动。\n答案解析 J。由题干关键信息 more conventional views、a time-wasting activity和 pursued by young boys定位到J段。J段第一句提到，数字创业家兼商业顾问米娅·贝内特表示：“在更为传统的观念中，游戏仍被想象为青少年男孩的消遣————一种浪费时间的行为。”题干是对这句话的同义转述，其中 In more conventionalviews对应原文中的 In more traditional settings; gaming is a time-wasting activity pursued by young boys与原文中的 gaming is still imagined to be the pursuit of teenage boys——a waste of time同义, 故答案为J。"
+        },
+        {
+          "id": "cet4-2025-12-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. It is suggested that gaming skills be included in a résumé if they enhance a job applicant's appeal.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "E",
+          "analysis": "44.题干译文 有人建议，如果游戏技能能够提升求职者的吸引力，那么就应将其填入简历当中。\n答案解析 E。由题干关键信息 gaming skills、résumé和 enhance a job applicant's appeal定位到E段。E段第二、三句提到，但这是否真的意味着你在《守望先锋》中的百强排名应该写进你的简历里呢?加德纳先生说：“关键在于你如何能让其与你所申请的工作岗位相关联，或者如何让其使你作为一名潜在员工更具吸引力。”换言之，加德纳先生建议，如果游戏技能能够提升求职者的吸引力，那么就应将其填入简历当中。题干是对这两句内容的概括, 其中 It is suggested对应原文中的 Mr. Gardner says; gaming skills指的是原文中提到的 plenty of soft skills... such as teamwork, problem solving and strategic planning; be included in a résumé对应原文中的 should go down in your résumé; enhance a job applicant’ s appeal对应原文中的 makes you moreinteresting as a potential employee, 故答案为E。"
+        },
+        {
+          "id": "cet4-2025-12-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Many games know their passion for playing games has shaped their identity.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "H",
+          "analysis": "45.题干译文许多玩家都清楚，他们对游戏的热爱塑造了如今的自己。\n答案解析 H。由题干关键信息 Many games、 passion、 playing games和 shaped their identity定位到H段。H段第一句提到，如今已经有不少玩家意识到，正是他们的爱好造就了如今的自己。题干是对这句话的同义转述, 其中 Many games对应原文中的 plenty of games; know属于原词重现; their passion for playing games对应原文中的 their hobby; has shaped their identity对应原文中 has made them who they are, 故答案为H。\nSection℃"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What do we learn about advertising campaigns from the snack food companies?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They convey the idea that their products are ok if consumers exercise more."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They send the message that bad diets are responsible for Americans’ obesity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They usually feature sports stars to emphasize the benefits of their snack foods."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They claim that lack of exercise is to blame for the increasing obesity rates."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity.",
+          "answer": "A",
+          "analysis": "46.关于零食公司的广告宣传活动，我们了解到什么?\nA)这些广告传递的理念是，只要消费者加强锻炼，食用它们的产品就没有问题。\nB)这些广告传递的信息是，不良饮食习惯是造成美国人肥胖的原因。\nC)这些广告通常邀请体育明星代言，以此强调其零食产品的益处。\nD)这些广告声称，缺乏运动是肥胖率上升的罪魁祸首。\n根据题干关键词 advertising campaigns from the snack food companies定位到第一段第二句。定位解析定位解析\n定位解析\n定位解析\n第一段第二句指出，零食公司推出的广告宣传活动常常邀请体育明星代言，传递出的理念是：只要加强体育锻炼，就能抵消食用这些产品带来的任何负面影响。也就是说，只要消费者加强锻炼，食用它们的产品就没有问题，A项与原文意思一致，故选A。B项原文中未提及，故排除。C项偷换概念，用体育明星代言是为了传递“运动抵消危害”的观点，而不是强调零食本身的好处，故排除。D项与原文不符，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What does the passage say about health education?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has shed light on teens’ instinct for rebellion and autonomy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has placed much more emphasis on cure than on prevention."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has contributed little to the campaigns against obesity."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has largely failed to turn teens away from junk food."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity.",
+          "answer": "A",
+          "analysis": "47.文章对健康教育有何论述?\nA)它揭示了青少年叛逆和追求自主的天性。 C)它在对抗肥胖的相关行动中几乎没有发挥作用。\nB)它更注重治疗而非预防。 D)它在很大程度上未能引导青少年远离垃圾食品。\n根据题干关键词 health education定位到第二段最后一句。定位解析定位解析\n定位解析\n定位解析\n第二段最后一句提到，尽管健康教育在低龄儿童群体中取得了一定成效，却很难影响到青少年。这说明健康教育在引导青少年远离垃圾食品方面基本没有效果，D项与原文相符，故选D。选项A是利用新研究中提及的青少年叛逆和追求自主的天性设置的干扰项；选项B文中未提及，故排除。第二段最后一句提到健康教育在低龄儿童群体中取得了一定成效，并不是几乎没有发挥作用，故排除C。"
+        },
+        {
+          "id": "cet4-2025-12-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What is a major flaw in previous interventions to help reduce junk food consumption?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They motivated teens to stay away from junk food only temporarily."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They focused on the benefits young people would reap in the future."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were based on the assumption that motivation was the only key."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were incapable of appealing to teens’ instinct for rebelliousness."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity.",
+          "answer": "A",
+          "analysis": "48.以往旨帮助在减少垃圾食品摄入的干预措施存在的一个重大缺陷是什么?\nA)它们只能暂时激励青少年远离垃圾食品。\nB)它们将重点放在了年轻人未来能获得的益处上。\nC)它们的出发点是“动力是唯一的关键因素”这一假设。\nD)它们无法迎合青少年叛逆的天性。\n根据题干关键词a major flaw定位到第三段第二句。定位解析定位解析\n定位解析\n定位解析\n第三段第二句指出，以往的干预措施之所以多半失败，是因为存在一个重大缺陷：这些措施将重点放在“未来拥有更健康的身体”上，并假定这一点足以成为激励青少年的动力，B项与原文相符，故选B。A项文中未提及，故排除。第二句是假设未来的健康足以成为动力，而不是认为“动力是唯一的关键因素”，故排除C。原文虽提到新干预措施利用了青少年叛逆的天性，但并未提到以往干预措施的重大缺陷是无法迎合青少年叛逆的天性，故排除D。"
+        },
+        {
+          "id": "cet4-2025-12-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. In what way is the new intervention innovative?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It emphasizes people’s sense of social responsibility."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It cleverly exploits teenagers’ personal weaknesses."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It takes advantage of teenagers’ natural inclination."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It promises immediate rather than future benefits. ·2025年12月四级真题(第二套)· 16"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity.",
+          "answer": "A",
+          "analysis": "49.这项新的干预措施在哪些方面具有创新性?\nA)它强调人们的社会责任感。 C)它利用了青少年的天性倾向。\nB)它巧妙地利用了青少年的个人弱点。 D)它承诺能带来即时益处，而非未来的益处。\n根据题干关键词 the new intervention innovative定位到第三段最后一句。定位解析定位解析\n定位解析\n定位解析\n第三段最后一句指出，新的干预措施巧妙地利用了青少年叛逆、追求自主的天性，以及他们对社会公平的重视，C项与原文内容相符，故选C。A项所说的“社会责任感”在文中并未提及，故排除。青少年叛逆、追求自主的天性不等同于弱点，B项表述错误，故排除。文中提及新干预措施时并未指出它承诺带来即时益处，故排除D。"
+        },
+        {
+          "id": "cet4-2025-12-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What conclusion can be drawn from the new research?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A totally different approach could be adopted to combat advertising campaigns for snack food."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "An effective intervention has to be found to persuade teenagers to switch to a healthier lifestyle."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Obesity can be hopefully prevented by building links between teenagers' values and healthy eating."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "An innovative way to beat obesity is to expose food companies' manipulative and deceptive practices."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Junk food is now a staple of many Americans' diets. Advertising campaigns from the snack food companies,often featuring sports stars, send the message that we can neutralize any negative effects of consuming their products simply by getting more physical exercise. But recent studies show a lack of exercise is not to blame for rising obesity rates. Bad diets are. Interventions (干预) to help reduce junk food consumption are especially important for children and teenagers. Prevention is better than cure because obesity is so difficult to treat. Unfortunately, while health education has shown some success among young children, teens have been harder to reach. Now a large- scale study has tried an innovative approach to change teenagers' attitudes towards healthy eating, and the results are promising. The researchers argued that previous interventions have probably been unsuccessful because of a major flaw: they focused on a future, healthier you and assumed that this would be enough motivation for teenagers. In contrast, the new intervention cleverly exploits teenagers' instinct for rebelliousness and autonomy, and the value they place on social justice. To do this, researchers had students read an article on the food industry. It revealed a secret about the manipulative and deceptive strategies used to make junk food more addictive and characterize the products as healthy. The article also explained how advertising campaigns specifically target very young and poor people,causing harm for these vulnerable groups. Afterwards, the participants read a fictional survey of teens who wanted to“fight back against the companies by buying and eating less processed food”. After the intervention, participants associated healthy eating with autonomy and social justice. The teenagers also rated healthy eating as being more appealing. Importantly, there were also some promising effects of the new intervention on actual behavior. A day later the students were offered a choice of snacks and drinks in a seemingly unrelated context. The teens chose healthy snacks and drinks (such as fruit or water) more often over unhealthy options (like biscuits and soda). Apparently associating a healthy diet with teenagers’ own values seems to be a promising avenue to prevent obesity.",
+          "answer": "A",
+          "analysis": "50.从这项新研究中可以得出什么结论?\nA)可以采用一种截然不同的方法来抵制零食的广告宣传活动。\nB)必须找到一种有效的干预措施，说服青少年转向更健康的生活方式。\nC)通过建立青少年价值观与健康饮食之间的关联，肥胖问题有望得到预防。\nD)揭露食品公司的操控性、欺骗性手段，是一种对抗肥胖的创新方法。\n定位根据题干关键词 conclusion定位到文章最后一句。\n最后一句提到，将健康饮食与青少年自身的价值观相结合，似乎是预防肥胖的有效途径，C项与原文内容相符，故选C。A项与新研究的结论无关，新研究的重点是改变青少年的饮食态度，而非对抗零食广告，故排除A。B项是笼统的呼吁，不是研究得出的具体结论，故排除。揭露食品公司的操纵性、欺骗性手段是研究过程中所采用的具体做法，而非研究的最终结论，故排除D项。解析解析\n解析\n解析"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What do scientists think of REM?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is a sign of dreaming in adults and infants alike."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is essential to human beings' language learning."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It determines the formation of connections in the brain."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It performs a different function in babies than in adults."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play.",
+          "answer": "A",
+          "analysis": "51.科学家如何看待快速眼动睡眠?\nA)它既是成人也是婴儿做梦的标志。 C)它决定了大脑中神经元连接的形成。\nB)它对人类的语言学习至关重要。 D)它在婴儿和成人身上发挥的作用不同。\n定位根据题干关键词 scientists think of REM定位到第二段第一句。\n文章首段提到，成年人在快速眼动睡眠期间会做梦，而婴儿的快速眼动睡眠次数极多。因此，我们或许可以合理推测，婴儿也会做大量的梦。第二段第一句话锋一转指出，但科学家认为，快速眼动睡眠对新生儿和婴儿的作用与做梦完全不同，而由后文可知，婴儿不会做梦。由此可知，快速眼动睡眠对成人和婴儿的作用完全不同，D项与原文相符，故选D。第三段明确提到，婴儿不会做梦，A项与此相悖，故排除。第二段第二句提到，当婴儿处于快速眼动睡眠状态时，这有助于他们的大脑构建神经通路和连接，最终促进语言学习，并不是说快速眼动睡眠对所有人的语言学习都至关重要，也不是说快速眼动睡眠决定了大脑中神经元连接的形成，故排除B、C两项。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What can we infer about nightmare s from the passage?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They occur often in people with an active imagination."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They occur in people suffering from emotional stress."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They vary in different stages of brain development."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They appear in the sleep of both adults and infants."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play.",
+          "answer": "A",
+          "analysis": "52.从文章中我们可以推断出关于噩梦的什么信息?\nA)想象力活跃的人经常做噩梦。 C)噩梦在大脑发育的不同阶段有所不同。\nB)遭受情绪压力的人会做噩梦。 D)成年人和婴儿在睡眠中都会做噩梦。\n定位根据题干关键词 nightmares定位到第三段第二句。\n第三段第二句指出，噩梦源于创伤经历、过于活跃的想象力以及日常生活中的正常压力，由此可以推断遭受情绪压力的人可能会做噩梦，故选B。A项错在原文使用的是 overactive(过于活跃的)一词，而非 active(活跃的)，二者意思有别，故排除。C项文中未提及，故排除。第三段第一句明确指出婴儿不会做梦，故排除D。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What is the aim of psychologist David Foulkes’ study?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To reveal the secrets of children's dreams."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To see if children start dreaming at age two."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To solve the mystery of dreaming and brain growth."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To confirm the general consensus on when kids dream."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play.",
+          "answer": "A",
+          "analysis": "53.心理学家大卫·福尔克斯的研究目的是什么?\nA)揭示儿童梦境的秘密。 C)解开做梦与大脑发育之间的谜团。\nB)验证儿童是否在两岁时开始做梦。 D)确认关于儿童何时开始做梦的普遍共识。\n根据题干关键词 psychologist David Foulkes定位到第五段第三句。定位解析定位解析\n定位解析\n定位解析\n第五段第三句提到，心理学家大卫·福尔克斯致力于研究儿童(从婴幼儿到青少年)，旨在揭示他们梦境中的秘密, A项表述正确, reveal the secrets of children's dreams与原文 bring the secrets of their dreams to the\nlight of day属于同义转述关系，故选A。原文虽然提到儿童大约在两岁左右开始做梦是一种普遍的共识，但该共识并不是大卫·福尔克斯的主要研究方向，故排除B项和D项。原文中提到研究聚焦于揭示儿童梦境中的秘密，而非解开做梦与大脑发育之间的谜团，故排除C项。"
+        },
+        {
+          "id": "cet4-2025-12-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What are Foulkes' findings about kids' dreams?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They feature strange animals."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are unsurprising to adults."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They grow and evolve with age."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They reflect kids' waking life."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play.",
+          "answer": "A",
+          "analysis": "54.福尔克斯关于儿童梦境的发现是什么?\nA)它们以奇特的动物为主要元素。 C)它们随着年龄的增长而发展演变。\nB)它们对成年人来说并不意外。 D)它们反映了儿童清醒时的生活。\n根据题干关键词 findings about kids' dreams定位到第六段第三、四句。定位解析定位解析\n定位解析\n定位解析\n第六段第三、四句提到，孩子们在梦中具体看到的内容取决于他们的年龄。随着儿童的成长发育，他们的梦境也会随之发展，故选C项。原文中提到儿童梦境是以熟悉的动物和场景为主，而非奇特的动物，A项错误。原文中提到的是研究结果不令人意外，而不是儿童梦境内容对成年人来说并不意外，B项错误。题干问的是福尔克斯关于儿童梦境的核心发现，D项不属于核心发现，只是儿童梦境的局部特征，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What can we assume about babies who appear upset upon waking?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They have been roused against their will."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have been disturbed by a nightmare."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They have trouble recollecting the images of their dreams."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have been affected by something other than dreaming."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Adults dream during REM (rapid eye movement) sleep and infants have loads of REM. So, it might be fair to assume that babies have tons of dreams. But scientists believe REM serves a completely different purpose for newborns and infants than dreaming.When babies are in REM, it allows their brain to develop pathways, connections, and eventually, learn languages. Since your baby doesn't dream at this stage of brain development, it's safe to assume babies do not have nightmares, either. Nightmares stem from exposure to trauma(创伤), an overactive imagination, and the normal stresses of everyday life. Are you wondering, what do babies dream about? Good question, but the answer is nothing！ So, when do babies start dreaming? The general consensus is that they start dreaming around the age of two.Psychologist David Foulkes studies children (from very small kids to teens) to bring the secrets of their dreams to the light of day. In his lab, he lets kids fall asleep and then wakes them 3 times a night and asks them to describe what they recall. Foulkes' findings are unsurprising. Basically, little kids have little dreams. But exactly what kids see while dreaming depends on their age. As children develop and grow, their dreams do too. Dreams of very small kids are usually just shots(快照), looking much more like a slideshow than a movie, when compared to the dreams of adults. They heavily feature animals and other familiar sights, like images of people eating. According to Foulkes,“Children's dream life… seems to be similar to their waking imagination and narration.” Kids ages 5——9 begin seeing moving images and characters in action. Dreams now include multiple events strung together, one after the other. They also start developing greater ability to remember dreams. Still, that's not always the case: When roused during REM sleep, 25% of the kids in Foulkes'studies had no recollection of dreaming, a trend that continues through age 9. So, if your baby seems to be in a stressful state while sleeping or is upset upon waking, there may be other factors at play.",
+          "answer": "A",
+          "analysis": "55.对于醒来后显得烦躁不安的婴儿，我们可以做出什么推测?\nA)他们是被强行叫醒的。 C)他们难以回忆起梦中的影像。\nB)他们受到了噩梦的惊扰。 D)他们受到了做梦之外其他因素的影响。\n根据题干关键词 babies who appear upset upon waking定位到最后一段。定位解析定位解析\n定位解析\n定位解析\n最后一段提到，如果你的宝宝在睡觉时看起来处于紧张状态，或者醒来后情绪烦躁，可能是其他因素在起作用。结合前文中提到的婴儿不会做梦的结论可知，婴儿醒来后烦躁不安并非源于做梦，而是其他因素，故选D项。文中未提及婴儿被强行叫醒，故排除A项。原文明确提到婴儿不会做梦，所以他们不会做噩梦，也不可能有梦境可回忆，B项和C项表述错误，故均排除。"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "近年来，“城市漫步(citywalk)”在中国的年轻人中悄然兴起，已成为一种旅游新潮流。与传统旅游不同，城市漫步不追求在短时间内游览尽可能多的景点，而是随意行走或按照主题路线漫步在城市的大街小巷。漫步者品尝地道小吃，欣赏特色建筑，了解当地生活方式。他们还用相机或手机记录城市的风景和人物。这种旅游方式能让城市漫步者更深入了解城市的历史与文化。·2025年12月四级真题(第二套)· 18",
+      "questions": []
+    }
+  ],
+  "answerKey": {
+    "1": "A",
+    "2": "A",
+    "3": "A",
+    "4": "A",
+    "5": "A",
+    "6": "A",
+    "7": "A",
+    "8": "A",
+    "9": "A",
+    "10": "A",
+    "11": "A",
+    "12": "A",
+    "13": "A",
+    "14": "A",
+    "15": "A",
+    "16": "A",
+    "17": "A",
+    "18": "A",
+    "19": "A",
+    "20": "A",
+    "21": "A",
+    "22": "A",
+    "23": "A",
+    "24": "A",
+    "25": "A",
+    "26": "D",
+    "27": "E",
+    "28": "L",
+    "29": "N",
+    "30": "A",
+    "31": "H",
+    "32": "C",
+    "33": "M",
+    "34": "F",
+    "35": "K",
+    "36": "D",
+    "37": "I",
+    "38": "F",
+    "39": "A",
+    "40": "K",
+    "41": "G",
+    "42": "B",
+    "43": "J",
+    "44": "E",
+    "45": "H",
+    "46": "A",
+    "47": "A",
+    "48": "A",
+    "49": "A",
+    "50": "A",
+    "51": "A",
+    "52": "A",
+    "53": "A",
+    "54": "A",
+    "55": "A"
+  },
+  "answerSummary": "1. A　2. A　3. A　4. A　5. A　6. A　7. A　8. A　9. A　10. A　11. A　12. A　13. A　14. A　15. A　16. A　17. A　18. A　19. A　20. A　21. A　22. A　23. A　24. A　25. A　26. D　27. E　28. L　29. N　30. A　31. H　32. C　33. M　34. F　35. K　36. D　37. I　38. F　39. A　40. K　41. G　42. B　43. J　44. E　45. H　46. A　47. A　48. A　49. A　50. A　51. A　52. A　53. A　54. A　55. A",
+  "audio": {
+    "duration": "25:00",
+    "transcriptSections": [
+      {
+        "title": "News Report One",
+        "text": "Customs and Border Protection officials are seeing a rise in people illegally bringing eggs from Mexico into border states such as Texas.[1] The U. S. average price for a dozen large eggs last month hit $4.25. That's more than double their $1.78 price in December 2023. Meanwhile,30 eggs in Mexico sell for just $3.40. Those bringing eggs into the U. S. risk fines of up to $10,000. But officials say they usually seize and destroy the eggs. They also impose a $300penalty.\nThe Department of Agriculture banned eggs from Mexico in 2012. This was due to the risk of bird flu. Officials said most people arriving at international borders with eggs are truthful about their purchases. [2] They simply don't know bringing eggs is not allowed. “Generally, the items are declared during the first inspection. Then the person can abandon the eggs without consequence,” a Customs and Border Protection spokesperson said. Even so, there have been a very small number of cases recently when authorities discovered eggs during further inspections."
+      },
+      {
+        "title": "News Report Two",
+        "text": "[3] Net Ease House, a restaurant in America, has been hit with criticism after announcing on their website that children under the age of ten are no longer welcome. Among the reasons given for the decision, the restaurant cited noise levels, lack of space for highchairs, cleaning up crazy messes, and the liability of kids running around the restaurant. They decided that it was time to take control.\nThe decision wasn't made lightly, but some recent events pushed them to implement this new policy. Responding to the post, one person commented that it is messed up beyond another level. Children are children. Moms are tired and don't have time to cook. Not welcoming children under ten is a complete slap in the face to families. He felt so disappointed in the establishment. There are others, however, who showed support for the restaurant's decision.[4] They said it has the right to implement any rules it wants."
+      },
+      {
+        "title": "News Report Three",
+        "text": "[5] Security officers were searching a suburb in Australia where an adult snake was believed to be wandering after the discovery of a huge, freshly shed snakeskin.[6] The skin was found at a construction site, and the government wrote to residents to warn them. They were told to observe and, if possible, photograph the animal. If it was moving,watch where it went. It was recommended not to make contact with the animal.\nThe type of snake was determined to be one of the world's largest snake species. It is not poisonous but can still attack and kill its victims. This type of snake is classified as a threat to humans, especially small children as well as pets. They may carry viruses that are fatal to native snakes, which do not have resistance.\nIf officers found the snake, they would employ a licensed snake catcher to catch it and transport it to a specialist animal doctor, the government said.[7] If caught, the snake could be examined to determine where it came from, how long it had been in the area, what it had been eating, whether it was carrying any diseases of concern, and whether it had produced babies."
+      },
+      {
+        "title": "Conversation One",
+        "text": "M: Why? What happened?\nW: Didn't you hear?[8] She won a TV competition and became a millionaire overnight.\nM:[8] No way！ That's incredible！ Are you kidding?\nW:[8] No, I'm serious. I swear it！ She went on a TV show where they quiz on general knowledge and she won first prize.\nM: Wow！ That's so lucky of her. How much did she win?\nW: I'm not sure of the exact figure, but it's a few million Euros, maybe five million Euros after tax.\nM: I can't believe it. You are really not joking, are you?\nW: Honestly, look at my face. Our friend Hannah won a ton of money.\nM: Unbelievable. Then why were you saying“poor Hannah”?\nW:[9] Well, it turns out that she's spent it all already.\nM: Five million Euros—— how is that even possible?\nW: She bought a house for herself and her husband, a house for her parents, and then a house for each of her four brothers and sisters. And then she bought her husband a ridiculously expensive sports car.\nM: Wow！[10] Are they all happy? Because that's what matters, isn't it?\nW: I know for a fact Hannah isn't. You see, she was planning to quit the job she hates and retire early. But now that she\nran out of money, she can't. Basically, she miscalculated how fast she was burning through the money, and she's now full of regret.\nM: Why don't they sell that flashy new car?\nW: She wants to, but her husband refuses to get rid of it. He says the car is the best thing that has ever happened to him, and [11] if she sells it, he will divorce her."
+      },
+      {
+        "title": "Conversation Two",
+        "text": "W: If you have time right now, I think we need to sit down and discuss what exactly we are going to do for Jake's education next year. I' ve been thinking it over, and I'd like to send him to Westwood Elementary.\nM: You mean that boarding school? I thought we agreed that we would not be sending him away at such a young age.I admit that their academic record is very strong, with many outstanding awards for achievements in Science andMath.[12] But he is just not mature enough to live on his own at this point. What about enrolling him in LakeviewSchool?\nW: They do have a great outdoor campus where he could finally learn all those outdoor sports you have been wanting him to try. With so much greenery and fresh air, I think his current breathing problems would probably disappear.[13] They did just open though, so I don't think I feel comfortable having our son in the first class of a brand new school.\nM: Yeah, the classrooms would probably smell like paint, making the air in the school all stuffy. What about our local school then?[14] They have a wonderful arts program that would really challenge Jake in terms of creativity and imagination. Being practically next door, one of us could take him to school every day before going to work.\nW: I don't know. They have a reputation of being overly strict with the students. Not to mention the overwhelming amount of homework they assign, which would lead to a lot of pressure for Jake and me.[15] What if we send him to the place near your mother's house?"
+      },
+      {
+        "title": "Passage One",
+        "text": "Analytical decision- making is a decision- making approach where a manager makes important business decisions only with solid data. This style contrasts with more instinctive leadership styles where managers make many decisions using instinct or opinion. While analytical decision- makers benefit from a deliberate, thoughtful approach, this style also has some shortcomings.\n[16]A key flaw with analytical decision- making is that it takes time. While this approach is beneficial when you have the time and the decision is important, it is problematic when time is crucial. Analytical decision- makers struggle with deadlines and a sense of urgency with decisions. In situations where you need more timely action, decisions based on some information and instinct may work better.\nThe desire to be right is a major driver of analytical decision- making. Leaders who use this style don't want to make mistakes.[17]This commitment to one right way of thinking or doing things hinders the manager's flexibility.Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others. You only want to utilize hard data or facts.\nDespite its restrictions, analytical decision- making does have several key strengths.[18]By relying on facts and data, you minimize your potential for a wrong decision. You also get away from the habit of making guesses or following instincts. Database technology enables business leaders to look to hard evidence in analyzing target markets and promotional strategies rather than making assumptions or guesses on what works."
+      },
+      {
+        "title": "Passage Two",
+        "text": "What is the secret to living past 100? Playing the piano is among the things the world's oldest person believes\nhas contributed to her long life. [19] Branyas Morera is now 115 years and 320 days old. That means she's been alive longer than any other living individual. Branyas was born in the United States on April 4,1907, but her family moved to Spain, where they were originally from when she was a young child. She has lived there ever since. The 115-year-old is active on social media, regularly sharing aspects of her life. [20] She also shares some of her secrets to living so long. These include playing the piano from a young age. Unfortunately, she had to give up the practice seven years ago at 108. Her other secrets for living a long life? She led an active lifestyle until her later years but has never followed a specific diet.\n“Many people ask me what diet I follow to live so many years,” Branyas wrote. “I have always eaten little, but everything, and I have never followed any plan.” But she does eat yogurt every day, which she said has“an infinite number of positive properties” for the body. [21] She has also said that the secret to a long life is“knowing how to choose” what to forget. “Life would be impossible if we remembered everything,” she said."
+      },
+      {
+        "title": "Passage Three",
+        "text": "It's the first day of school, and your teacher tells you to find a seat in the classroom. Where do you sit? Does it matter? Yes! [22] It does matter where you sit in your classroom, so choose and choose carefully! Studies report that where you sit in the classroom can impact your ability to learn and the way your teacher perceives you . Guess what else? Your grade!\nThen, what is the best seat in the classroom? In one study, students who sat in the front and center of the classroom received a higher grade average and scored higher on tests than those sitting towards the back of the classroom. Get this![23] Students sitting in the middle of the classroom also outscored students sitting behind them.This study gathered that students had a clearer vision of the blackboard, and were able to focus more attention on the instructor. By sitting front and center, students were able to hear better too. [24] The instructors said that they also formed a better connection with the students who sat in front. Perhaps the connection is made because of eye contact\nand visibility and more interaction. But when you sit in the front row, you may be called on more by your teacher,mainly due to the fact that you are easier to see.[25] So, for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress."
+      }
+    ],
+    "transcript": "### News Report One\nCustoms and Border Protection officials are seeing a rise in people illegally bringing eggs from Mexico into border states such as Texas.[1] The U. S. average price for a dozen large eggs last month hit $4.25. That's more than double their $1.78 price in December 2023. Meanwhile,30 eggs in Mexico sell for just $3.40. Those bringing eggs into the U. S. risk fines of up to $10,000. But officials say they usually seize and destroy the eggs. They also impose a $300penalty.\nThe Department of Agriculture banned eggs from Mexico in 2012. This was due to the risk of bird flu. Officials said most people arriving at international borders with eggs are truthful about their purchases. [2] They simply don't know bringing eggs is not allowed. “Generally, the items are declared during the first inspection. Then the person can abandon the eggs without consequence,” a Customs and Border Protection spokesperson said. Even so, there have been a very small number of cases recently when authorities discovered eggs during further inspections.\n\n### News Report Two\n[3] Net Ease House, a restaurant in America, has been hit with criticism after announcing on their website that children under the age of ten are no longer welcome. Among the reasons given for the decision, the restaurant cited noise levels, lack of space for highchairs, cleaning up crazy messes, and the liability of kids running around the restaurant. They decided that it was time to take control.\nThe decision wasn't made lightly, but some recent events pushed them to implement this new policy. Responding to the post, one person commented that it is messed up beyond another level. Children are children. Moms are tired and don't have time to cook. Not welcoming children under ten is a complete slap in the face to families. He felt so disappointed in the establishment. There are others, however, who showed support for the restaurant's decision.[4] They said it has the right to implement any rules it wants.\n\n### News Report Three\n[5] Security officers were searching a suburb in Australia where an adult snake was believed to be wandering after the discovery of a huge, freshly shed snakeskin.[6] The skin was found at a construction site, and the government wrote to residents to warn them. They were told to observe and, if possible, photograph the animal. If it was moving,watch where it went. It was recommended not to make contact with the animal.\nThe type of snake was determined to be one of the world's largest snake species. It is not poisonous but can still attack and kill its victims. This type of snake is classified as a threat to humans, especially small children as well as pets. They may carry viruses that are fatal to native snakes, which do not have resistance.\nIf officers found the snake, they would employ a licensed snake catcher to catch it and transport it to a specialist animal doctor, the government said.[7] If caught, the snake could be examined to determine where it came from, how long it had been in the area, what it had been eating, whether it was carrying any diseases of concern, and whether it had produced babies.\n\n### Conversation One\nM: Why? What happened?\nW: Didn't you hear?[8] She won a TV competition and became a millionaire overnight.\nM:[8] No way！ That's incredible！ Are you kidding?\nW:[8] No, I'm serious. I swear it！ She went on a TV show where they quiz on general knowledge and she won first prize.\nM: Wow！ That's so lucky of her. How much did she win?\nW: I'm not sure of the exact figure, but it's a few million Euros, maybe five million Euros after tax.\nM: I can't believe it. You are really not joking, are you?\nW: Honestly, look at my face. Our friend Hannah won a ton of money.\nM: Unbelievable. Then why were you saying“poor Hannah”?\nW:[9] Well, it turns out that she's spent it all already.\nM: Five million Euros—— how is that even possible?\nW: She bought a house for herself and her husband, a house for her parents, and then a house for each of her four brothers and sisters. And then she bought her husband a ridiculously expensive sports car.\nM: Wow！[10] Are they all happy? Because that's what matters, isn't it?\nW: I know for a fact Hannah isn't. You see, she was planning to quit the job she hates and retire early. But now that she\nran out of money, she can't. Basically, she miscalculated how fast she was burning through the money, and she's now full of regret.\nM: Why don't they sell that flashy new car?\nW: She wants to, but her husband refuses to get rid of it. He says the car is the best thing that has ever happened to him, and [11] if she sells it, he will divorce her.\n\n### Conversation Two\nW: If you have time right now, I think we need to sit down and discuss what exactly we are going to do for Jake's education next year. I' ve been thinking it over, and I'd like to send him to Westwood Elementary.\nM: You mean that boarding school? I thought we agreed that we would not be sending him away at such a young age.I admit that their academic record is very strong, with many outstanding awards for achievements in Science andMath.[12] But he is just not mature enough to live on his own at this point. What about enrolling him in LakeviewSchool?\nW: They do have a great outdoor campus where he could finally learn all those outdoor sports you have been wanting him to try. With so much greenery and fresh air, I think his current breathing problems would probably disappear.[13] They did just open though, so I don't think I feel comfortable having our son in the first class of a brand new school.\nM: Yeah, the classrooms would probably smell like paint, making the air in the school all stuffy. What about our local school then?[14] They have a wonderful arts program that would really challenge Jake in terms of creativity and imagination. Being practically next door, one of us could take him to school every day before going to work.\nW: I don't know. They have a reputation of being overly strict with the students. Not to mention the overwhelming amount of homework they assign, which would lead to a lot of pressure for Jake and me.[15] What if we send him to the place near your mother's house?\n\n### Passage One\nAnalytical decision- making is a decision- making approach where a manager makes important business decisions only with solid data. This style contrasts with more instinctive leadership styles where managers make many decisions using instinct or opinion. While analytical decision- makers benefit from a deliberate, thoughtful approach, this style also has some shortcomings.\n[16]A key flaw with analytical decision- making is that it takes time. While this approach is beneficial when you have the time and the decision is important, it is problematic when time is crucial. Analytical decision- makers struggle with deadlines and a sense of urgency with decisions. In situations where you need more timely action, decisions based on some information and instinct may work better.\nThe desire to be right is a major driver of analytical decision- making. Leaders who use this style don't want to make mistakes.[17]This commitment to one right way of thinking or doing things hinders the manager's flexibility.Inflexibility causes you to ignore or avoid listening to the thoughts and ideas of others. You only want to utilize hard data or facts.\nDespite its restrictions, analytical decision- making does have several key strengths.[18]By relying on facts and data, you minimize your potential for a wrong decision. You also get away from the habit of making guesses or following instincts. Database technology enables business leaders to look to hard evidence in analyzing target markets and promotional strategies rather than making assumptions or guesses on what works.\n\n### Passage Two\nWhat is the secret to living past 100? Playing the piano is among the things the world's oldest person believes\nhas contributed to her long life. [19] Branyas Morera is now 115 years and 320 days old. That means she's been alive longer than any other living individual. Branyas was born in the United States on April 4,1907, but her family moved to Spain, where they were originally from when she was a young child. She has lived there ever since. The 115-year-old is active on social media, regularly sharing aspects of her life. [20] She also shares some of her secrets to living so long. These include playing the piano from a young age. Unfortunately, she had to give up the practice seven years ago at 108. Her other secrets for living a long life? She led an active lifestyle until her later years but has never followed a specific diet.\n“Many people ask me what diet I follow to live so many years,” Branyas wrote. “I have always eaten little, but everything, and I have never followed any plan.” But she does eat yogurt every day, which she said has“an infinite number of positive properties” for the body. [21] She has also said that the secret to a long life is“knowing how to choose” what to forget. “Life would be impossible if we remembered everything,” she said.\n\n### Passage Three\nIt's the first day of school, and your teacher tells you to find a seat in the classroom. Where do you sit? Does it matter? Yes! [22] It does matter where you sit in your classroom, so choose and choose carefully! Studies report that where you sit in the classroom can impact your ability to learn and the way your teacher perceives you . Guess what else? Your grade!\nThen, what is the best seat in the classroom? In one study, students who sat in the front and center of the classroom received a higher grade average and scored higher on tests than those sitting towards the back of the classroom. Get this![23] Students sitting in the middle of the classroom also outscored students sitting behind them.This study gathered that students had a clearer vision of the blackboard, and were able to focus more attention on the instructor. By sitting front and center, students were able to hear better too. [24] The instructors said that they also formed a better connection with the students who sat in front. Perhaps the connection is made because of eye contact\nand visibility and more interaction. But when you sit in the front row, you may be called on more by your teacher,mainly due to the fact that you are easier to see.[25] So, for students who are not prepared and for those who are extremely shy, the attention could cause some unwanted stress."
+  }
+}

@@ -1,0 +1,1920 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2024-12/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2024年12月大学英语四级真题（第2套）",
+  "source": "CET4 · 2024-12 · 第02套",
+  "sessionLabel": "2024年12月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose the university newspaper is inviting submissions from the students for its coming edition on how to enrich students' knowledge of tr",
+  "readingPreview": "If we care about plastic waste, why won't we stop drinking bottled water? We have all seen the damage plastic waste is doing around the world, but sales of bottled water have continued to grow.",
+  "sections": [
+    {
+      "id": "cet4-2024-12-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose the university newspaper is inviting submissions from the students for its coming edition on how to enrich students' knowledge of traditional Chinese culture. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose the university newspaper is inviting submissions from the students for its coming edition on how to enrich students' knowledge of traditional Chinese culture. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2024-12-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They will see a 27% higher price to buy natural gas."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They will have insufficient heating oil to keep warm."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will have a costly bill to pay to heat their homes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They will experience the coldest winter in four decades."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Provided additional funding to Low Income Home Energy Assistance Program."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Assured U.S. citizens of an increase in energy supplies by the end of this year."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Predicted a 10% jump in heating bills for most U.S. households this winter."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Decided on this year's energy assistance package of $8 billion in total."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They care less about their diet now than before."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They may lack adequate knowledge of healthy food."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They may hold too optimistic a view about their diet."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They pay insufficient attention to their choice of food."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Those who finished 24-hour food questionnaires."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Those who fully understood the rating scale."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Those who cared about food quality."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Those who rated their diet as poor."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They experienced a heartbreaking moment."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They gathered together to rescue an elephant."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They heard a noise from the bottom of a well."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They found an elephant wandering around a well."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To borrow their crane."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To ask them for help."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To report the strange noise."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To get food for the elephant."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The elephant was able to return to the jungle."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The army officers were examined for injuries. ・2024年12月四级真题（第二套）• 10 G) The army officers were rewarded for their rescue efforts."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The elephant was given medical treatment for many days."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2024-12-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He found it had caused him much inconvenience."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It led him to spend more money than necessary."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was much less secure than paying with cash."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He wanted to be less dependent on his phone."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Living beyond her means."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Lack of budgeting strategies."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Fashion addiction."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Impulse purchasing."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Eat healthier food with less money."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Order food like burgers and chips."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Avoid getting addicted to junk food"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Pay either in cash or with his phone."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Making a shopping list."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Sticking to his budget."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Withdrawing cash only once a month."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Thinking twice before buying something."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He does not enjoy any ball games."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He has to prepare for the future."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has breathing problems."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He is not up to anything challenging."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Soccer."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Badminton."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Volleyball."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Basketball."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The possibilities of joining the school sports team."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The opportunities of winning some championships."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The chances of getting an athletic scholarship later on."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The odds of becoming a professional sportsman someday."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It differs entirely from indoor volleyball."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It appeals to both schoolgirls and schoolboys."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is less popular than indoor sports in the country."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is completely different from other outdoor games."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-12-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. 11 ・2024年12月四级真题（第二套）・",
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It usually requires years of preparations."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It does a lot of harm to the environment."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It often bums over three hundred tonnes of refined fuel."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It proves to be the most complicated stage of space missions."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are burnt up in outer space."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are guided back to Earth."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are reused up to 100 times."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are treated as expendable."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "New technologies for bringing back space vehicles for recycling."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The technology for meeting the needs of commercial space travel."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Many of the technologies to limit the impact of space travel on Earth."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The technology for effectively protecting ozone from being destroyed."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It can help unskilled readers feel more secure."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It can encourage reluctant readers to read aloud."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It can strengthen children's confidence in others."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It can boost children's interest in communication."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By motivating children to find out about their favourite pets."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By taking children to the library to borrow books on animals."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By allowing children to surf the internet about pets by themselves."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By showing children how to acquire knowledge about healthy pets."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By learning that raising pets can do much good."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By watching how healthy pets are brought up."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By hearing about their peers' passion for pets."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By visiting friends who have household pets."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Send would-be students a packet of information."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Update regularly all information on their websites."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Inform prospective students of their yearly enrollment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Answer questions raised by applicants and their parents."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Oversee private institutions directly."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Follow other states' example."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Supervise all schools consistently."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Regulate public institutions by law."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are resourceful."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are competitive."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They provide the best opportunity to realize one's dream."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They appeal most to students from other states in the U.S."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-12-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Some students waste much time surfing the net."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Students may need to visit too many websites. ・2024年12月四级真题（第二套）•"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Students have to search for the information."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Some students may lack adequate access. 12"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-12-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "Scientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.",
+            "“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.",
+            "It was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.",
+            "Young brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on what they are used to hearing. The researchers found that, in adult mice, a week in the dark also changed the ___34___ of space to different frequencies. “We don't know why we are seeing these patterns,“ Kanold said. \"We ___35___ that it may have to do with what the mice are paying attention to while they are in the dark.”"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "adaptable"
+        },
+        {
+          "label": "B",
+          "word": "closed"
+        },
+        {
+          "label": "C",
+          "word": "distribution"
+        },
+        {
+          "label": "D",
+          "word": "interact"
+        },
+        {
+          "label": "E",
+          "word": "narration"
+        },
+        {
+          "label": "F",
+          "word": "neutral"
+        },
+        {
+          "label": "G",
+          "word": "permanently"
+        },
+        {
+          "label": "H",
+          "word": "prescribes"
+        },
+        {
+          "label": "I",
+          "word": "readily"
+        },
+        {
+          "label": "J",
+          "word": "registered"
+        },
+        {
+          "label": "K",
+          "word": "reinforces"
+        },
+        {
+          "label": "L",
+          "word": "revealed"
+        },
+        {
+          "label": "M",
+          "word": "significant"
+        },
+        {
+          "label": "N",
+          "word": "specific"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nScientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n“This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have ___30___ J said Patrick Kanold, senior author of the study.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. This is why children learn languages much more ___32___ than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质),which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on w",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2024-12-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "If we care about plastic waste, why won't we stop drinking bottled water? We have all seen the damage plastic waste is doing around the world, but sales of bottled water have continued to grow.",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "For all the innovation and choice that define the food and drink industries, if you want to make money, you could do a lot worse than fill a bottle with water and sell it. A litre of tap water, the stuff we have cleverly piped into our homes, costs less than half a penny. A litre of bottled water can cost well over a pound, especially for something fancy that has been sucked through a mountain."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "Yet the bottled water market is livelier than ever. It defies our increasing awareness of the harm plastics do to the environment and a broader, growing sense that something has to change. Sales in the UK were worth a record £558.4 million this past year, an increase of 7%, according to the latest figures from the market analyst Kantar. Separate data from other analysts show that last year the British consumed more than 2.2 billion litres of bottled water, including “take-home\" and “on-the-go\" products. Thafs an annual rise in volume of 8.5%."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Environmental campaigners are struggling to understand why nations blessed with clean tap water grow only fonder of the bottle. \"It's very surprising to me,“ says Sam Chetan-Walsh, a political adviser at Greenpeace and campaigner against ocean plastic. <cPublic awareness has never been higher, but the message is not quite reaching all the people it needs to.\" Where it is heard, the message is causing concern. Plastic water bottles require oceans of fossil fuels to make and ship. Additionally, single-use plastics of all types are polluting our cities and seas. Numerous documentaries have shown how plastic is ultimately killing wildlife."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Moves against various plastics have gathered pace, from shopping bags to straws and plastic-lined coffee cups. Chetan-Walsh argues that bottled water is different because the alternatives are so obvious. uIf a product that is so nakedly unnecessary can exist, then the whole system is failing,he says."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Hope is not entirely out of reach. The rate of growth has begun to ease (sales were up 7% in the year, compared with 8% the previous year)."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "But even if large numbers of people are quitting bottled water because of care for the environment, others are taking it up. The introduction of the \"sugar tax“ on juices and soda drinks has pushed more people to bottled water, while health awareness has boosted its desirability. Tap water consumption is growing at roughly the same pace (UK consumers still drink almost three times as much tap water as bottled water)."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "So the plastic tide only creeps higher. The industry is quick to point out that all its bottles are recyclable. “But collection rates are, at the most generous estimates, 56%, so the actual recycling rate will be lower than that,“ Chetan-Walsh says. And while bottles may be recyclable, very few are made of recycled plastic. One water bottle company launched recycled half-litre \"eco\" bottles alongside its standard bottles. Another has pledged to use only recycled plastic across its range by 2025. Chetan-Walsh believes in a ban on single-use bottles. Bans do exist in some places. Organisers of a famous music festival announced that water bottles will not be sold this summer. San Francisco has banned them from city property and events. Last year, the UK government set out plans to ban single-use plastic from its estate."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Water bottlers, unsurprisingly, don't support bans. But they raise concerns about health rather than profit margins. Last month one chief executive of a water bottling company said that bans would “result in greater ・2024年12月四级真题（第二套）• 14 consumption of sugary drinks, adding to all the health dangers of obesity, diabetes and tooth decay”. Kinvara Carey, general manager of an association of the biggest bottled water manufacturers, cites a survey in which people were asked what they would do if bottled water were not available. ^Forty-four per cent would buy another drink, which is not great, 14% would go without and 4.5% said they would find a fountain,she says. “The choice is important.”"
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "What if fountains were more numerous, and tap water more clearly available in cafes, restaurants and elsewhere? Dozens of fountains are being installed in London. There are similar initiatives elsewhere. Before plastic and the marketing that made people think they needed bottled water in the first place, fountains were an urban fixture. Greenpeace, among others, is also pushing for a “deposit return“ scheme. This would mean tax on bottled water would be refunded to customers who returned the plastic for recycling."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Even if bottled water sales are growing slightly more slowly, the industry is racing to adapt to changing concerns and tastes. Flavoured water is booming: sales of the sparkling variety shot up by 20%, according to the latest analyst data. Meanwhile, international water brands, as well as a range of new companies, are selling high-end reusable bottles. And if you must fill them with tap water, why not add flavouring?"
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "As the owner of multiple sugary drink brands and bottled water, PepsiCo is facing challenges on health and environmental fronts. Last year, the company bought SodaStream (a drinks company that sells machines for making tap water bubbly and then consumers add flavours) for $3.2 billion. It also launched a range of fancy bottles that work with tap water and flavour packets. The bottle is reusable. The packets? Not so much, and, yes, they are made of plastic, although the company invites users to post them back for recycling."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "As is so often the case, clever marketing can beat reason; awareness is rarely enough. uThere is always this kind of slip between concern, intent and changed behaviour,says Giles Quick, an analyst of bottled water. “The best example is five a day, the recommendation to have at least five portions of fruit and vegetables every day. Almost everyone is aware of this, but something like 15% of us achieve it.\" Unless a farreaching bottle ban does come into force, it will be up to consumers to not only demand change- but to act themselves."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Judging from the slowing rate of sales growth, there is still hope to combat bottled water.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Bottled water manufacturers base their arguments against bans of plastic bottles on health concerns rather than on profits.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Sales of bottled water in Britain hit a record high last year even though people are increasingly aware that plastics are environmentally unfriendly.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. It often happens that people can lack reason when faced with skillful marketing.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. One city on the west coast of America has banned single-use bottles from its property and events.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Manufacturing and shipping of plastic water bottles consume a tremendous amount of fossil fuels.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. One large beverage company has adapted its operations when confronted with challenges from health and environmental advocates.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Bottled water is considerably more expensive than tap water.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Fountains could be seen in cities before bottled water became popular.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-12-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. More people have taken to bottled water because of their health awareness.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-12-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.",
+            "Diving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.",
+            "There are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.",
+            "Lefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.",
+            "A financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What has the author come to realise since entering university?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He needs a crash course on financial terms."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is very much lacking in financial literacy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It requires consistent education to be financially independent."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is unrealistic to give all Australian youth a financial education."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nDiving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.\n\nThere are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.\n\nLefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.\n\nA financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        },
+        {
+          "id": "cet4-2024-12-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. How did the author feel in today's money world?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Badly equipped to survive."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Ignorant of financial literature. ・2024年12月四级真题（第二套）•"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Barely capable of moving ahead."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Overwhelmed by the resources online. 16"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nDiving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.\n\nThere are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.\n\nLefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.\n\nA financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        },
+        {
+          "id": "cet4-2024-12-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What did the author realise after talking to his friends?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They were as keen as he was on financial matters."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The schooling system was to blame for his trouble."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "High schoolers knew nothing about the modem financial world."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Financial courses were as unpopular as compulsory English classes."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nDiving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.\n\nThere are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.\n\nLefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.\n\nA financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        },
+        {
+          "id": "cet4-2024-12-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What is the author's idea of a financial education course?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It should foresee students' needs after graduation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It should provide students with some basic knowledge."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It should be taught the same way as English is taught."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It should be integrated into high school education."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nDiving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.\n\nThere are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.\n\nLefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.\n\nA financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        },
+        {
+          "id": "cet4-2024-12-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What would financial literacy do to young people?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Allow them to enter adulthood with financial security."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Enable them to look after themselves without worrying about money."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Render them confident and secure in terms of money management."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Help them become familiar with the world of money."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nDiving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances. Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.\n\nThere are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket! However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.\n\nLefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.\n\nA financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation. In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge. Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-12-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!",
+            "Recently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.",
+            "Now, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.",
+            "Unfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.",
+            "Scientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.",
+            "According to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-12-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What do people believe chocolates can do?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Cheer them up instantly."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Create happy calories."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Conceal emotional distress."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Relieve them of heart trouble."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!\n\nRecently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.\n\nNow, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.\n\nUnfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.\n\nScientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.\n\nAccording to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        },
+        {
+          "id": "cet4-2024-12-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What was scientists5 recent assertion about chocolates?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They could become a rare treat in the near future."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They could calm people down a bit in times of crisis."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They could prevent people from getting heartbroken."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They could become unavailable in less than 30 years."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!\n\nRecently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.\n\nNow, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.\n\nUnfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.\n\nScientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.\n\nAccording to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        },
+        {
+          "id": "cet4-2024-12-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What would happen if the cacao farms were shifted to cooler mountainous areas?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The natural habitat of wildlife there would be ruined."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The cacao farmers would have a tough time to adapt."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The rainforests would be shrinking dramatically."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The quality of cocoa beans would suffer greatly."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!\n\nRecently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.\n\nNow, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.\n\nUnfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.\n\nScientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.\n\nAccording to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        },
+        {
+          "id": "cet4-2024-12-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What do we learn about the cacao farms in the crisis of global warming?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They try to seek help from gene-editing scientists."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They decide to move to cooler mountainous areas."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They have suffered a lot due to a decrease in produce."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have benefited by raising prices of cocoa beans."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!\n\nRecently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.\n\nNow, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.\n\nUnfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.\n\nScientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.\n\nAccording to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        },
+        {
+          "id": "cet4-2024-12-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What are scientists trying to do in the University of Califbmia5s new bio-sciences building?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Build rows of refrigerated greenhouses for research on cacao seedlings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Gene-edit cacao seedlings for them to withstand a drier, warmer climate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Produce chocolates with the latest gene-editing technology."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Transplant the genes of tougher plants to cacao seedlings."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!\n\nRecently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.\n\nNow, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.\n\nUnfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.\n\nScientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.\n\nAccording to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-12-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "近年来，中国新能源汽车产业发展迅速。目前，中国新能源汽车年产量已高达近千万辆，占全球市场份额超过6 0 % ,出口量不断创出新高。中国政府通过加大资金投入和政策引导，鼓励新能源汽车企业进行技术创新，不断提高产品在市场上的竞争力。中国新能源汽车产业的发展不仅有力推动了国内经济发展，也为全球新能源利用和环境保护做出了积极贡献。・2024年12月四级真题（第二套）• 18",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2024-12-02.mp3",
+    "duration": "22:32",
+    "note": ""
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    },
+    {
+      "page": 19,
+      "image": "/data/papers/cet4/2024-12/02/assets/ans-p19.jpg",
+      "label": "解析第 19 页"
+    }
+  ]
+}

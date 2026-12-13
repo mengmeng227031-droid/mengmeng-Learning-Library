@@ -1,0 +1,1950 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2025-06/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2025年6月大学英语四级真题（第1套）",
+  "source": "CET4 · 2025-06 · 第01套",
+  "sessionLabel": "2025年6月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is seeking students' opinions on the necessity of making College Chinese a compulsory course. You are now to write a",
+  "readingPreview": "Getting young minds into design",
+  "sections": [
+    {
+      "id": "cet4-2025-06-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is seeking students' opinions on the necessity of making College Chinese a compulsory course. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is seeking students' opinions on the necessity of making College Chinese a compulsory course. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2025-06-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By slapping some butter on it."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By enhancing its nourishment."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By growing it in South Dakota."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By cooking it in vegetable oil."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To introduce their com to tourists."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To attend an honorary ceremony."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To share experience with other com growers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To exhibit their com at the state's Com Palace."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Stole mail several times."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Forged postal keys illegally."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Attacked postmen on multiple occasions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Broke a number of postal collection boxes."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A sentence for life."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Loss of all their possessions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Twenty-three years' hard labor."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Up to fifteen years in prison."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It escapes regulation and misleads consumers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It ignores economically feasible recycling options."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It creates waste and severely impacts the environment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It produces clothes affordable only to a tiny minority."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To cut consumers? expenses in buying quality clothes."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To enable the whole fast-fashion industry to be sustainable."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To incentivize manufacturers to be more consumer-friendly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To urge manufacturers and consumers to reduce waste."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Recognizing the impact on consumers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Identifying the source of the problem. 1"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Abandoning the current business model."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Establishing powerful regulatory bodies. ・2025年6 月四级真题（第一套）・"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2025-06-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The city's rush-hour traffic is intolerable."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She cannot avoid rush-hour traffic."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The local government is inefficient."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The city is too big to move around easily."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Upgrading subway carriages."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Increasing the number of bus routes."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Air conditioning the city's subway."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Learning from other big cities."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He suffers from rush-hour crowding too."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is fortunate to live very near to work."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He takes a half-hour bus ride to work."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He is going to move closer to his office."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Recommend to her a good house near his office."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Send her his housing agent's telephone number."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Tell her exactly what kind of property to look for."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Make sure the agent finds something good for her."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He was remembered for the scar on his cheek."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He received a heart operation a few days ago."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He used to wear a sad face in school."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He had some plastic surgery done."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The man's deep sympathy for Johnny."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The man's use of the expression 'fixed'."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The man's covering up of what happened."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The man's good memory of his childhood."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It gave him a noticeable smartness."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It made him appear even more manly."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It seemed to give him a certain uniqueness."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It seemed to make up for his physical defects."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Liberal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Hostile."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Indifferent."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Critical."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Through deliberation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Through evolution."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Through invention."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Through collaboration."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "With people imitating sounds around them."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "With people interacting with animals close by."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "With people showing each other things nearby."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "With people trying to string sounds together."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Making sounds can free one's hands for doing other things."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Making sounds proves markedly easier than sign languages. •2025年6 月四级真题（第一套）・ 2"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Making sounds enables one to express their ideas more explicitly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Making sounds helps one communicate with people they can't see."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Well disciplined."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Quite confident."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Somewhat selfish."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Highly intelligent."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "When they wanted to have a competitive team member."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "When they were looking for a cooperative workmate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "When they found collaboration essential to them."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "When they were seeking someone to help them."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Avoid frightening competitors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make clear their social goal."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Adopt persuasive strategies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Consider the consequences."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Much evidence of humans capturing animals."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "More images of animals than humans."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Fewer images of buildings than animals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Little proof of human fascination with animals."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They were open to the public."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They were primarily native."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were kept by royalty."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were hardly injured."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To enable the public to watch animals close by."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To introduce to Egyptians animals from Punt."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To protect the endangered animals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To show off her riches and power."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was part of the royal estate."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It was a shelter for wild animals."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was the kingdom's best-equipped zoo."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was the first public exhibit of animals."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "Psychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.",
+            "3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to further consider where in this process children succeed in controlling their reputation and where they ___34___ . A question to think about is, “What happens even earlier than age five?” Children don't just show up to the first day of kindergarten and have the idea of reputation pop ___35___ into existence. The logical question to ask is, “What happens even earlier?”"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "accepted"
+        },
+        {
+          "label": "B",
+          "word": "audiences"
+        },
+        {
+          "label": "C",
+          "word": "building"
+        },
+        {
+          "label": "D",
+          "word": "complex"
+        },
+        {
+          "label": "E",
+          "word": "constitutes"
+        },
+        {
+          "label": "F",
+          "word": "deputies"
+        },
+        {
+          "label": "G",
+          "word": "previously"
+        },
+        {
+          "label": "H",
+          "word": "revolving"
+        },
+        {
+          "label": "I",
+          "word": "samples"
+        },
+        {
+          "label": "J",
+          "word": "selected"
+        },
+        {
+          "label": "K",
+          "word": "solemn"
+        },
+        {
+          "label": "L",
+          "word": "struggle"
+        },
+        {
+          "label": "M",
+          "word": "suddenly"
+        },
+        {
+          "label": "N",
+          "word": "understand"
+        },
+        {
+          "label": "O",
+          "word": "vary"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nPsychologists have long been interested in how we construct our identities and the sorts of strategies that we use to present ourselves in society. New findings suggest that the kinds of ___26___ and strategic self presentation behaviour we see in adults appear at a much younger age than ___27___ known. Research shows that a child's awareness of social standing comes from adults. Like grown-ups, kids want to be ___28___ by those they admire. Interactive experiences may provide opportunities for children to learn about what ___29___ a desirable reputation and the kinds of strategies that are effective for ___30___ a good reputation in their social environment.\n\n3 • 2025年6 月四级真题（第一套）・ Five-year-olds aren't just aware of their reputations, they also behave strategically to alter their outward image. They will ___31___ their behaviour in order to appear moral or socially good in the eyes of key observers. While we know that adults use a large variety of attributes to manage and create impressions, we don't yet know whether children ___32___ and use the fact that different attributes are valuable at different times to different ___33___ . It's important for us to furthe",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2025-06-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Getting young minds into design",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Recently, a leading design federation in the UK warned that the UK could face a creative skills shortage, after the latest figures revealed a drop of almost 10 percent in students studying Design and Technology. These figures showed that the number of pupils that sat exams in Design and Technology fell 10 percent from 204,788 to 185,279 last year."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "Chief executive John Kampfher of the Creative Industries Federation thinks that this drop in figures has worrying implications for the skills pipeline in Britain's hugely successful arts and creative industries. He said, “We already have skills shortages in many jobs such as animation (动画制作)and special effects.\" He added: ''Engineering, which requires a similar mix of creative and technical skills, also has recruitment problems.”"
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Many other designers and architects have expressed concern over the future supply of home-grown talent for UK firms, and industry bodies have pointed out that there has been a lack of roots-level support. However, if these designers had visited the Design Museum shop in London earlier this year their fears may have been eased. With £10 to spend, they could have bought a fascinating children's toy called •2025年6 月四级真题（第一套）・ 4 “Dazzle Racer”. An automotive cylinder ( ®] it included a wind-up, elastic (有弹， 性的)-band-powered mechanism, minimal parts, all 100 percent recycled, and lots of stickers. It was good fun, simple, eye catching and very original."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Well, you'd expect the Design Museum to commission and make some interesting items, but this one was different. Designed by a group of six Year 9 and Year 10 boys from Finchley Catholic High School, the toy was the winning entry in the museum's 2015 Design Ventura competition, which brings the business of design to life for students aged 13 to 16 by challenging them to develop a new creative, sustainable and commercially feasible product for the Design Museum shop and attracts hundreds of entries nationwide."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "“We did Design Ventura in my previous school,says Liam Hourican, Finchley Catholic High School's design technology curriculum leader. uThen when I changed schools four years ago, I introduced it here because it helps to develop so many skills.”"
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "The theme for last year's competition was “Move\"，and Hourican began with three groups working in lunch breaks and after school before selecting the group with the most innovative idea. Each participating school may submit just one proposal. t4Ifs the taking part and doing the work which is im portant,he says. \"And I never dreamt we'd win.”"
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Catherine Ritman Smith, head of learning at the Design Museum, is expecting around 10,000 participants aged 13 to 16 to take part this year and says that the project- funded by Deutsche Bank as part of its youth engagement programme Bom To Be—is the biggest event in the museum's calendar. uWe started Design Ventura with around 800 young people in 2010 and it has grown steadily since,“ she says. \"Teachers like it because the skills are all transferable and it helps to validate the value of design as a subject/5 she explains, telling me that nearly 600 schools have taken part so far."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "So how does the competition work? A single-word theme is announced in the summer. This year it is “Change”. Schools work with groups to produce imaginative design ideas for a product in simple materials that could sell for £10 in the Design Museum shop. Participating schools then register by November and eventually submit their design idea. Along the way there is training and support for teachers and tutoring for students from designers. An additional bonus is when the winners see their design on sale in the spring of the following year."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Hourican and his pupils have happy memories of spending a whole day at the museum, having been selected as one of 10 shortlisted schools to present their idea to a panel of judges, including designer Jasper Conran. Then they worked with the Kin Design Studio in Shoreditch, met designers at their school and attended a lunch with Deutsche Bank employees. The students helped to make decisions and there were plenty of discussions- they changed the producfs name, for example."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "“One of the really useful things about this competition,n says Hourican, uis that there 5s a commercial element because the product is going on sale for real and the boys had to learn about budgeting and marketing, as well as designing their game.” Profits go to charity. \"The winning team chooses where it wants the profits to go,\" says Ritman Smith. uThe Finchley Catholic High School product raised about £1,000 for Great Ormond Street Hospital? Winning entries in past years have included a make-your-own cloth kit called Dove Bunting and a threefold, wallet-sized travel game with goals at each end, called Badoiiing. 5 ・2025年6 月四级真题（第一套）。"
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "It costs the schools nothing to participate in Design Ventura; the professional designers provide their services for free. Among them are architect Asif Khan, a Design Museum trustee who has worked as designer-inresidence at the museum, helping emerging architects. He has recently been commissioned to design the new Museum of London building in Smithfield."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Another is television presenter and interior designer Naomi Cleaver, who is one of the competition's judges. 'T m very keen to encourage young people/5 she says, observing that design brings together other subjects such as literature, art, history, geography and science. uNow that design education is limited in the curriculum, I'm all in favour of competitions such as Design Ventura, which helps to bring the standard curriculum to life,“ says Cleaver. \"And the judging day is terrific fun. Some of these students are very imaginative. One group presented their idea in the form of a puppet show and we see some marvelous demonstration models. I'm always impressed by the levels of confidence and the support the students get from their teachers.,,"
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "Ritman Smith adds: \"Design technology has become a tricky subject to make a case for, and we've heard of departments closing in some schools. We find that if pupils take part in Design Ventura in Year Nine it can be the trigger which leads them to opt for it at General Certificate of Secondary Education, so we are helping to keep alive something which is crucial to industry and entrepreneurship.”"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. During the course of preparing for Design Ventura, teachers receive training and support while students get tutoring from designers.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. A visit to the Design Museum shop in London can reduce the designers5 fears about the future supply of talents educated in Britain.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. One of Design Ventura^ judges says the competition adds vigour to the standard curriculum in schools.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Enrollment in Design and Technology decreased by nearly ten percent last year in the UK.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Participation of ninth graders in Design Ventura can motivate them to choose design technology as their subject.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Design Ventura is welcomed by teachers because it helps to prove the worth of design as a school subject.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. The schools don't have to pay anything to take part in the Design Ventura competition.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Participants in Design Ventura are challenged to create sustainable and marketable products.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Students benefit from Design Ventura because they can learn about budgeting and marketing in addition to game design.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. According to an officer of the Creative Industries Federation, there is difficulty now in recruiting engineers in the UK.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. •2025年6 月四级真题（第一套）・ 6",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.",
+            "For their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.",
+            "Their conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.",
+            "“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”",
+            "The most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What do we learn from new research about pandas?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are losing habitat due to the building of roads and houses."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have stopped seeking new mates for reproduction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They may not adapt to the fragmentation of their habitat."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They may cease to exist as a result of enjoying too good a life."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.\n\nFor their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.\n\nTheir conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.\n\n“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”\n\nThe most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+        },
+        {
+          "id": "cet4-2025-06-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What can we conclude from the new research by scientists at Michigan State University?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Environmentalists, long-time belief regarding panda conservation may be misleading."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Housing development near pandas, homes may threaten their survival."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Pandas' natural habitats are becoming less suitable for reproduction."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The increased panda population is attributed to the fragmentation of their habitat. 7 ,2025年6 月四级真题（第一套）・"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.\n\nFor their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.\n\nTheir conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.\n\n“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”\n\nThe most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+        },
+        {
+          "id": "cet4-2025-06-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What is the experts9 conclusion regarding pandas?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is urgent to provide an ideal habitat for them to thrive."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is very important to preserve their genetic diversity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Their chances of finding new mates have a lot to do with their habitat."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Their environment for survival has been continuously worsening."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.\n\nFor their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.\n\nTheir conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.\n\n“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”\n\nThe most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+        },
+        {
+          "id": "cet4-2025-06-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What can we infer from the passage about the Goldilocks principle?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It needs to be confirmed by more studies on pandas."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It applies to the preservation of pandas too."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has implications for future panda research."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It can be used to locate the right spot for pandas."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.\n\nFor their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.\n\nTheir conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.\n\n“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”\n\nThe most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+        },
+        {
+          "id": "cet4-2025-06-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What can the new findings do according to Professor Sillero?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Help discover new ways for the conservation of pandas."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Help remove pandas from the list of endangered species."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Shed light on the conservation of most large meat-eating animals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Show the complexity of interactions between humans and animals."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New research suggests that pandas may be at risk of dying out because they are too comfortable. Experts say too much happiness can stop the bears from searching for new mates. Environmentalists have long believed that building roads or homes near the bears may threaten their survival by \"\"reducing or fragmenting their natural: habitats”, The Times reported. But the new research suggests that a “modest degree of discomfort and fragmentation” may actually help preserve panda populations. The research was conducted by scientists from Michigan State University. It concluded that pandas fail to wander off in search of new mates if they find their habitat too comfortable, resulting in a lack of vital genetic diversity.\n\nFor their study—outlined in a paper in the journal Conservation Biology—the team looked at genetic diversity and spread among a Chinese panda population. The ideal level of perfectly livable habitat was found to be only 80% of an area, with the remainder either too harsh or too affected by human activity. The experts concluded that pandas should ideally “be happy enough to thrive, but not so content that they don't want to move around and find new mates”.\n\nTheir conclusions about what The Guardian described as this “sweet spot“ are in line with the so-called Goldilocks principle: that there can be just the right amount of something. The concept has been applied to a wide range of disciplines, from developmental psychology to economics and engineering. Claudio Sillero, a professor of conservation biology at Oxford University, told the newspaper that the new findings could have implications beyond panda conservation.\n\n“Most large animals that eat meat live in increasingly fragmented landscapes,said Sillero, who was not involved in the research, <4It may well be that the messy nature of their relationship with human efforts induces more animals to scatter or travel further, and might result in greater genetic connectivity and enhanced population persistence.”\n\nThe most recent count of pandas found that there were more than 1,800 left in the wild, putting them on the list of vulnerable, but not endangered, species."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?",
+            "The real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.",
+            "・2025年6 月四级真题（第一套）・ 8"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the passage say about people bom with natural talents?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They seem to outdo others without hard work."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They appear to know all the secrets to success."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They feel it only too logical to succeed."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are bound to excel effortlessly."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?\n\nThe real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.\n\n・2025年6 月四级真题（第一套）・ 8"
+        },
+        {
+          "id": "cet4-2025-06-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What does Duckworth say about talent?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is a new concept much too overrated."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It proves necessary for big achievements."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It plays a lesser role in one's success."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is a guarantee for real success in life."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?\n\nThe real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.\n\n・2025年6 月四级真题（第一套）・ 8"
+        },
+        {
+          "id": "cet4-2025-06-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What does the passage say about people thinking of attaining success?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are puzzled how to present their best to the employer."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are burdened by their expectation of perfection."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will try hard to land a job that fits their skills best."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They will find themselves lacking in all the skills they need."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?\n\nThe real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.\n\n・2025年6 月四级真题（第一套）・ 8"
+        },
+        {
+          "id": "cet4-2025-06-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. How does the author think grit can be helpful to us?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It allows us to know what we are good at."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It opens our eyes to new opportunities."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It focuses our attention on what we do."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It lets us reconsider the goals to achieve."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?\n\nThe real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.\n\n・2025年6 月四级真题（第一套）・ 8"
+        },
+        {
+          "id": "cet4-2025-06-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What message does Duckworth try to convey in her book Grit?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "We should perfect ourselves to ensure success."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "We should stay persistent even in face of failures."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "We can never master a skill without constant practice."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "We can never expect to reach our goals without passion."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With those bom with natural talents, it feels as if they excel without really trying. But what about those of us who don't have a natural talent? We've been told all our lives that if you work hard, you too can succeed. But with the release of Angela Duckworth's Grit, we are given a new key to success. “As much as talent counts, effort counts twice,“ says Duckworth in Grit. She introduces a new concept that talent may be overrated, and if you want real success, what you need is grit, the perfect combination of passion and persistence. Even if you have natural talent, ifs nothing without grit. Duckworth says grit is the difference between success and failure. A person who has grit is more likely to succeed than a person who does not. When we think about attaining success—whether it's landing that job or learning that new skill- our thoughts are immediately burdened by all the things we must first learn. If you want that new job, you have to learn the job skills, then the interview skills, then the dress part- and you must be perfect at all of them. Grit is different because it tells us that perfection isn't the goal. Grit lifts the unreasonable expectations off our shoulders. Grit tells us that the door is open wider than we first thought possible. Grit allows us to redefine our goals. Think about it: whafs something you've always wanted to do, but gave up because you \"don't have the skills for it\"? Whafs something you love but aren't good at?\n\nThe real workings of grit are to have sustainable passion and continue to try. Effort means more than your natural ability. Even if you haven,t mastered a skill, grit tells you that you can still succeed if you can transform your passion into action. In a way, Duckworth is giving new hope to people who have shut the doors on their dreams. She is saying it is possible that you can accomplish anything. If at first you fail, then try one more time with grit.\n\n・2025年6 月四级真题（第一套）・ 8"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "被誉为“杂交水稻(hybrid ric e )之父”的袁隆平和他的科研团队克服重重困难，研发出了一种超级杂交水稻。这项技术获得了举世公认的巨大成功。通过这项技术的应用，水稻抗旱抗病能力更强，能适应不同的气候和土壤条件，产量可提高20-30%。超级杂交水稻营养丰富，口感更佳。目前，这项技术已经在许多国家得到广泛应用，为全球粮食安全做出了重大贡献。9 ・2025年6 月四级真题(第一套)・",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2025-06-01.mp3",
+    "duration": "15:54",
+    "note": ""
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    },
+    {
+      "page": 19,
+      "image": "/data/papers/cet4/2025-06/01/assets/ans-p19.jpg",
+      "label": "解析第 19 页"
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "schemaVersion": "1.0",
+  "moduleId": "primary-english",
+  "title": "小学英语",
+  "versions": [
+    {
+      "id": "pep",
+      "label": "人教版 PEP"
+    }
+  ],
+  "grades": [
+    {
+      "id": "3",
+      "label": "三年级"
+    },
+    {
+      "id": "4",
+      "label": "四年级"
+    },
+    {
+      "id": "5",
+      "label": "五年级"
+    },
+    {
+      "id": "6",
+      "label": "六年级"
+    }
+  ],
+  "semesters": [
+    {
+      "id": "a",
+      "label": "上册"
+    },
+    {
+      "id": "b",
+      "label": "下册"
+    }
+  ],
+  "categories": [
+    {
+      "id": "practice",
+      "label": "同步练习"
+    },
+    {
+      "id": "wordbook",
+      "label": "单词册"
+    },
+    {
+      "id": "unit-test",
+      "label": "单元测验卷"
+    },
+    {
+      "id": "term-exam",
+      "label": "期中 / 期末卷"
+    }
+  ],
+  "defaultSelection": {
+    "version": "pep",
+    "grade": "3",
+    "semester": "a",
+    "category": "practice"
+  },
+  "items": [
+    {
+      "id": "primary-english/g3a-wordbook",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "wordbook",
+      "unitBadge": "默写册",
+      "title": "PEP 三年级上册 · 英语默写练习册（艾宾浩斯版）",
+      "subtitle": "2024 新版教材同步 · 基础词汇 111 词 + 拓展训练 90 题 · 看中默英四线格",
+      "path": "/primary-english/g3a-wordbook",
+      "questionCount": 201,
+      "tags": [
+        "艾宾浩斯打卡",
+        "四线格默写",
+        "可导出 A4 PDF"
+      ],
+      "hasAnswers": true
+    },
+    {
+      "id": "primary-english/g3a-unit-1",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 Making friends",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-1",
+      "questionCount": 7,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g3a-unit-2",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 Different families",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-2",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g3a-unit-3",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Our animal friends",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-3",
+      "questionCount": 8,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g3a-unit-4",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 Plants around us",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-4",
+      "questionCount": 7,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g3a-unit-5",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 The colourful world",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-5",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g3a-unit-6",
+      "version": "pep",
+      "grade": "3",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6 Useful numbers",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g3a-unit-6",
+      "questionCount": 1,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-1",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 Helping at home",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-1",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-2",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 My friends",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-2",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-3",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Places we live in",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-3",
+      "questionCount": 3,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-4",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 Helping in the community",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-4",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-5",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 The weather and us",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-5",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": false,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "已排除听力"
+      ]
+    },
+    {
+      "id": "primary-english/g4a-unit-6",
+      "version": "pep",
+      "grade": "4",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6 Changing for the seasons",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4a-unit-6",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": false,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "已排除听力"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-1",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 My school",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-1",
+      "questionCount": 12,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-2",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 What time is it?",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-2",
+      "questionCount": 11,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-3",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Weather",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-3",
+      "questionCount": 9,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-4",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 At the farm",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-4",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-5",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 My clothes",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-5",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g4b-unit-6",
+      "version": "pep",
+      "grade": "4",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6 Shopping",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g4b-unit-6",
+      "questionCount": 11,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-1",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 Different friends",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-1",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-2",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 My feelings",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-2",
+      "questionCount": 7,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-3",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Work and play",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-3",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-4",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 Healthy habits",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-4",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-5",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 Food we eat",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-5",
+      "questionCount": 7,
+      "hasWordOverlay": true,
+      "hasAnswers": false,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "已排除听力"
+      ]
+    },
+    {
+      "id": "primary-english/g5a-unit-6",
+      "version": "pep",
+      "grade": "5",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6 Nature and us",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5a-unit-6",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": false,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "已排除听力"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-1",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 My day",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-1",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-2",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 My favourite season",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-2",
+      "questionCount": 7,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-3",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 My school calendar",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-3",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-4",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 When is the art show?",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-4",
+      "questionCount": 8,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-5",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 Whose dog is it?",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-5",
+      "questionCount": 11,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g5b-unit-6",
+      "version": "pep",
+      "grade": "5",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6 Work quietly!",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g5b-unit-6",
+      "questionCount": 10,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-1",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 Amazing places",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-1",
+      "questionCount": 1,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-2",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 Getting together",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-2",
+      "questionCount": 4,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-3",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Healthy life",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-3",
+      "questionCount": 1,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-4",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 Managing money well",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-4",
+      "questionCount": 3,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-5",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U5",
+      "title": "Unit 5 Exploring space",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-5",
+      "questionCount": 2,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6a-unit-6",
+      "version": "pep",
+      "grade": "6",
+      "semester": "a",
+      "category": "practice",
+      "unitBadge": "U6",
+      "title": "Unit 6",
+      "subtitle": "5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6a-unit-6",
+      "questionCount": 3,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6b-unit-1",
+      "version": "pep",
+      "grade": "6",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U1",
+      "title": "Unit 1 How tall are you?",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6b-unit-1",
+      "questionCount": 8,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6b-unit-2",
+      "version": "pep",
+      "grade": "6",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U2",
+      "title": "Unit 2 Last weekend",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6b-unit-2",
+      "questionCount": 8,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6b-unit-3",
+      "version": "pep",
+      "grade": "6",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U3",
+      "title": "Unit 3 Where did you go?",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6b-unit-3",
+      "questionCount": 6,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    },
+    {
+      "id": "primary-english/g6b-unit-4",
+      "version": "pep",
+      "grade": "6",
+      "semester": "b",
+      "category": "practice",
+      "unitBadge": "U4",
+      "title": "Unit 4 Then and now",
+      "subtitle": "25春 5·3天天练 · 对话 / 补全对话 / 匹配精选",
+      "path": "/primary-english/g6b-unit-4",
+      "questionCount": 5,
+      "hasWordOverlay": true,
+      "hasAnswers": true,
+      "tags": [
+        "对话与匹配",
+        "题图点词发音",
+        "含官方答案"
+      ]
+    }
+  ]
+}

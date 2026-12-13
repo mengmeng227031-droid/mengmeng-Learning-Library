@@ -1,0 +1,1813 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2017-12/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2017年12月大学英语四级真题（第1套）",
+  "source": "CET4 · 2017-12 · 第01套",
+  "sessionLabel": "2017年12月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "（请于正式开考后半小时内完成该部分，之后将进行听力考试） Directions: For this part, you are allowed 30 minutes to write a short essay on how to best handle the relation",
+  "readingPreview": "Do In-Class Exams Make Students Study Harder? Research suggests they may study more broadly for the unexpected rather than search for answers.",
+  "sections": [
+    {
+      "id": "cet4-2017-12-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: （请于正式开考后半小时内完成该部分，之后将进行听力考试） Directions: For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between parents and children. You should write at least120 words but no more than 180 words.",
+      "writingPrompt": "（请于正式开考后半小时内完成该部分，之后将进行听力考试） Directions: For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between parents and children. You should write at least120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2017-12-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Her grandfather."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Her grandmother."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Her friend Erika."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Her little brother."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By taking pictures for passers-by."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By selling lemonade and pictures."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By working part time at a hospital."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By asking for help on social media."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Testing the efficiency of the new solar panel."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Providing clean energy to five million people."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Generating electric power for passing vehicles."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Finding cheaper ways of highway construction."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are only about half an inch thick."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are made from cheap materials."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They can be laid right on top of existing highways."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They can stand the wear and tear of natural elements."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The lack of clues about the species."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Inadequate funding for research."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Endless fighting in the region."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The hazards from the desert."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To observe the wildlife in the two national parks."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To study the habitat of lions in Sudan and Ethiopia."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To identify the reasons for the lions’ disappearance."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To find evidence of the existence of the “lost lions”."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Lions’ tracks."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Lions walking."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Some camping facilities."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Traps set by local hunters."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2017-12-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions ：In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A special gift from the man."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Her wedding anniversary."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A call from her dad."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Her ‘lucky birthday’."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Threw her a surprise party."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Took her on a trip overseas."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Bought her a gold necklace."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Gave her a big model plane."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "What her husband and the man are up to."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "What has been troubling her husband."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The trip her husband has planned."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The gift her husband has bought."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He wants to find out about the couple’s holiday plan."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is eager to learn how the couple’s holiday turns out."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He will tell the women the secret if her husband agrees."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He will be glad to be a guide for the couple’s holiday trip."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They take the rival’s attitude into account."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They know when to adopt a tough attitude."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They see the importance of making compromises."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are sensitive to the dynamics of a negotiation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They know when to stop."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They know how to adapt."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They know when to make compromises."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They know how to control their emotion."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are patient."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They learn quickly."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are good at expression."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They uphold their principles."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Clarify items of negotiation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make clear one's intentions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Get to know the other side."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Formulate one's strategy."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2017-12-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "How space research benefits people on Earth."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "When the International Space Station was built."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "How many space shuttle missions there will be."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "When America's earliest space program started."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They tried to make best use of the latest technology."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They tried to meet astronauts' specific requirements."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They developed objects for astronauts to use in outer space."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They accurately calculated the speed of the orbiting shuttles."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are expensive to make."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are extremely accurate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were first made in space."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were invented in the 1970s."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Everything was natural and genuine then."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "People had plenty of land to cultivate then."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It marked the beginning of something new."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was when her ancestors came to America."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They were known to be creative."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They enjoyed living a living a life of ease."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They had all kinds of entertainment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They believed in working for goals."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Chatting with her ancestors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Doing needlework by the fire."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Furnishing her country house."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Polishing all the silver work."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Sit down and try to calm yourself."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Call your family or friends for help."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Use a map to identify your location."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Try to follow your footprints back."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "You may end up entering a wonderland."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "You may get drowned in a sudden flood."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "You may expose yourself to unexpected dangers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "You may find a way out without your knowing it."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Wait patiently."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Look for food."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Start a fire."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Walk uphill."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2017-12-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Check the local weather."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Find a map and a compass."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Prepare enough food and drink."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Inform somebody of your plan."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2017-12-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2",
+      "passages": [
+        {
+          "paragraphs": [
+            "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.",
+            "Pigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.",
+            "Rats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample is infected. Traditionally, a hundred samples would take lab technicians more than two days to ___35___ , but for a rat it takes less than 20 minutes. This rat detection method doesn't rely on specialist equipment. It is also more accurate — the rats are able to find more TB infections and, therefore, save more lives."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "associated"
+        },
+        {
+          "label": "B",
+          "word": "examine"
+        },
+        {
+          "label": "C",
+          "word": "indicate"
+        },
+        {
+          "label": "D",
+          "word": "nuisance"
+        },
+        {
+          "label": "E",
+          "word": "peak"
+        },
+        {
+          "label": "F",
+          "word": "preventing"
+        },
+        {
+          "label": "G",
+          "word": "prohibiting"
+        },
+        {
+          "label": "H",
+          "word": "sensitive"
+        },
+        {
+          "label": "I",
+          "word": "slight"
+        },
+        {
+          "label": "J",
+          "word": "specify"
+        },
+        {
+          "label": "K",
+          "word": "superior"
+        },
+        {
+          "label": "L",
+          "word": "suspicious"
+        },
+        {
+          "label": "M",
+          "word": "tip"
+        },
+        {
+          "label": "N",
+          "word": "treated"
+        },
+        {
+          "label": "O",
+          "word": "visual"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. A rat or pigeon might not be the obvious choice to tend to someone who is sick, but these creatures have some ___26___ skills that could help the treatment of human diseases.\n\nPigeons are often seen as dirty birds and an urban ___27___ , but they are just the latest in a long line of animals that have been found to have abilities to help humans. Despite having a brain no bigger than the ___28___ of your index finger, pigeons have a very impressive ___29___ memory. Recently it was shown that they could be trained to be as accurate as humans at detecting breast cancer in images.\n\nRats are often ___30___ with spreading disease rather than ___31___ it, but this long-tailed animal is highly ___32___ . Inside a rat's nose are up to 1,000 different types of olfactory receptors (嗅觉感受器), whereas humans only have 100 to 200 types. This gives rats the ability to detect ___33___ smells. As a result, some rats are being put to work to detect TB(肺结核). When the rats detect the smell, they stop and rub their legs to ___34___ a sample",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2017-12-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Do In-Class Exams Make Students Study Harder? Research suggests they may study more broadly for the unexpected rather than search for answers.",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "I have always been a poor test-taker. So it may seem rather strange that I have returned to college to finish the degree I left undone some four decades ago. I am making my way through Columbia University, surrounded by students who quickly supply the verbal answer while I am still processing the question."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "Since there is no way for me to avoid exams, I am currently questioning what kind are the most taxing and ultimately beneficial. I have already sweated through numerous in-class midterms and finals, and now I have a professor who issues take-home ones. I was excited when I learned this, figuring I had a full week to do the research, read the texts, and write it all up. In fact, I was still rewriting my midterm the morning it was due. To say I had lost the thread is putting it mildly."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "As I was suffering through my week of anxiety, overthinking the material and guessing my grasp of it, I did some of my own polling among students and professors. David Eisenbach, who teaches a popular class on U.S. presidents at Columbia, prefers the in-class variety. He believes students ultimately learn more and encourages them to form study groups. “That way they socialize over history outside the class, which wouldn’t happen without the pressure of an in-class exam,” he explained, “Furthermore, in-class exams force students to learn how to perform under pressure, and essential work skill.”"
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "He also says there is less chance of cheating with the in-class variety. In 2012, 125 students at Harvard were caught up in a scandal when it was discovered they had cheated on a take-home exam for a class entitled “Introduction To Congress.” Some colleges have what they call an “honor code,” though if you are smart enough to get into these schools, you are either smart enough to get around any codes or hopefully, too ethical to consider doing so. As I sat blocked and clueless for two solid days, I momentarily wondered if I couldn’t just call an expert on the subject matter which I was tackling, or someone who took the class previously, to get me going."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Following the Harvard scandal, Mary Miller, the former dean of students at Yale, made an impassioned appeal to her school’s professors to refrain from take-hone exams. “Students risk health and well being, as well as performance in other end-of-term work, when faculty offers take-home exams without clear, time-limited boundaries,” she told me. “Research now shows that regular quizzes, short essays, and other assignments over the course of a term better enhance learning and retention.”"
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Most college professors agree the kind of exam they choose largely depends on the subject. A quantitative-based one, for example, is unlikely to be sent home, where one could ask their older brothers and sisters to help. Vocational-type classes, such as computer science or journalism, on the other hand, are often more research-oriented and lend themselves to take-home testing. Chris Koch, who teaches “History of Broadcast Journalism” at Montgomery Community College in Rockville, Maryland, points out that reporting is about investigation rather than the memorization of minute details. “In my field, it’s not what you know—it’s what you know how to find out,” says Koch. “There is way too much information, and more coming all the time, for anyone to remember. I want my students to search out the answers to questions by using all the resources available to them."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Students’ test-form preferences vary, too, often depending on the subject and course difficulty. “I prefer take-home essays because it is then really about the writing, so you have time to edit and do more research,” says Elizabeth Dresser, a junior at Barnard. Then there is the stress factor. Francesca Haass, a senior at Middlebury, says, “I find the in-class ones are more stressful in the short term, but there is immediate relief as you swallow information like mad, and then you get to forget it all. Take-homes require thoughtful engagement which can lead to longer term stress as there is never a moment when the time is up.” Meanwhile, Olivia Rubin, a sophomore at Emory, says she hardly even considers take-homes true exams. “If you understand the material and have the ability to articulate (说出) your thoughts, they should be a breeze.”"
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "How students ultimately handle stress may depend on their personal test-taking abilities. There are people who always wait until the last minute, and make it much harder than it needs to be. And then there those who, not knowing what questions are coming at them, and having no resources to refer to, can freeze. And then there are we rare folks who fit both those descriptions."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Yes, my advanced age must factor into the equation (等式), in part because of my inability to access the information as quickly. As another returning student at Columbia, Kate Marber, told me, “We are learning not only all this information, but essentially how to learn again. Our fellow students have just come out of high school. A lot has changed since we were last in school.”"
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "If nothing else, the situation has given my college son and me something to share, When I asked his opinion on this matter, he responded, “I like in-class exams because the time is already reserved, as opposed to using my free time at home to work on a test,” he responded. It seems to me that a compromise would be receiving the exam questions a day or two in advance, and then doing the actual test in class the ticking clock overhead."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Better yet, how about what one Hunter College professor reportedly did recently for her final exam: She encouraged the class not to stress or even study, promising that, “It is going to be apiece of cake.” When the students came in, sharpened pencils in hand, there was not a bluebook in sight. Rather, they saw a large chocolate cake and they each were given a slice."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Elderly students find it hard to keep up with the rapid changes in education.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Some believe take-home exams may affect students' performance in other courses.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Certain professors believe in-class exams are ultimately more helpful to students.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. In-class exams are believed to discourage cheating in exams.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. The author was happy to learn she could do some exams at home.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Students who put off their work until the last moment often find the exams more difficult than they actually are.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Different students may prefer different types of exams.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Most professors agree whether to give an in-class or a take-home exam depends on type of course being taught.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. The author dropped out of college some forty years ago.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2017-12-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Some students think take-home exams will eat up their free time.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2017-12-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Questions 46 and 50 are based on the following passage.",
+            "That people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What did researchers find puzzling about the first-night effect?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To what extent it can trouble people."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "What role it has played in evolution."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "What circumstances may trigger it."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "In what way it can be beneficial."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nThat people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+        },
+        {
+          "id": "cet4-2017-12-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What do we learn about Dr. Yuka Sasaki doing her research?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She found birds and dolphins remain alert while asleep."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She found birds and dolphins sleep in much the same way."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She got some idea from previous studies on birds and dolphins"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She conducted studies on birds’ and dolphins’ sleeping patterns."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nThat people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+        },
+        {
+          "id": "cet4-2017-12-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What did Dr. Sasaki do when she first did her experiment?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She monitored the brain activity of participants sleeping in a new environment."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She recruited 35 participants from her Department of Psychological Sciences."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She studied the differences between the two sides of participants’ brains."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She tested her findings about birds and dolphins on human subjects."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nThat people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+        },
+        {
+          "id": "cet4-2017-12-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What did Dr. Sasaki do when re-running her experiment?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She analyzed the negative effect of irregular tones on brains."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She recorded participants’ adaptation to changed environment."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She exposed her participants to two different stimuli."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She compared the responses of different participants."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nThat people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+        },
+        {
+          "id": "cet4-2017-12-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What did Dr. Sasaki find about the participants in her experiment?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They tended to enjoy certain tones more than others."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They tended to perceive irregular beeps as a threat."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They felt sleepy when exposed to regular beeps."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They differed in their tolerance of irregular tones."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nThat people often experience trouble sleeping in a different bed in unfamiliar surroundings is a phenomenon known as the “first-night” effect. If a person stays in the same room the following night they tend to sleep more soundly. Yuka Sasaki and her colleagues at Brown University set out to investigate the origins of this effect. Dr. Sasaki knew the first-night effect probably has something to do with how humans evolved. The puzzle was what benefit would be gained from it when performance might be affected the following day. She also knew from previous work conducted on birds and dolphins that these animals put half of their brains to sleep at a time so that they can rest while remaining alert enough to avoid predators (捕食者). This led her to wonder if people might be doing the same thing. To take a closer look, her team studied 35 healthy people as they slept in the unfamiliar environment of the university’s Department of Psychological Sciences. The participants each slept in the department for two nights and were carefully monitored with techniques that looked at the activity of their brains. Dr. Sasaki found, as expected, the participants slept less well on their first night than they did on their second, taking more than twice as long to fall asleep and sleeping less overall. During deep sleep, the participants’ brains behaved in a similar manner seen in birds and dolphins. On the first night only, the left hemispheres (半球) of their brains did not sleep nearly as deeply as their right hemispheres did. Curious if the left hemispheres were indeed remaining awake to process information detected in the surrounding environment, Dr. Sasaki re-ran the experiment while presenting the sleeping participants with a mix of regularly timed beeps (蜂鸣声) of the same tone and irregular beeps of a different tone during the night. She worked out that, if the left hemisphere was staying alert to keep guard in a strange environment, then it would react to the irregular beeps by stirring people from sleep and would ignore the regularly timed ones. This is precisely what she found."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2017-12-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”",
+            "Women struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.",
+            "This difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2017-12-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the author say is the problem with women?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are often unclear about the career goals to reach."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are usually more committed at home than on the job."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They tend to be over-optimistic about how far they could go."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They tend to push themselves beyond the limits of their ability."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”\n\nWomen struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.\n\nThis difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+        },
+        {
+          "id": "cet4-2017-12-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. Why do working women of child-bearing age tend to feel drained of energy?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They struggle to satisfy the demands of both work and home."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are too devoted to work and unable to relax as a result."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They do their best to cooperate with their workmates."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are obliged to take up too many responsibilities."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”\n\nWomen struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.\n\nThis difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+        },
+        {
+          "id": "cet4-2017-12-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What may hinder the future prospects of career women?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their unwillingness to say “no”."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Their desire to be considered powerful."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "An underestimate of their own ability."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A lack of courage to face challenges."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”\n\nWomen struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.\n\nThis difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+        },
+        {
+          "id": "cet4-2017-12-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. Men and woman differ in their approach to resolving workplace conflicts in that______.",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "women tend to be easily satisfied"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "men are generally more persuasive"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "men tend to put their personal interests first"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "women are much more ready to compromise"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”\n\nWomen struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.\n\nThis difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+        },
+        {
+          "id": "cet4-2017-12-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What is important to a good leader?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A dominant personality."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The ability to delegate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The courage to admit failure"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A strong sense of responsibility."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It’s time to reevaluate how women handle conflict at work. Being overworked or over-committed at home and on the job will not get you where you want to be in life. It will only slow you down and hinder your career goals. Did you know women are more likely than men to feel exhausted? Nearly twice as many women than men ages 18-44 reported feeling “very tired” or “exhausted”, according to a recent study. This may not be surprising given that this is the age range when women have children. It's also the age range when many women are trying to balance careers and home. One reason women may feel exhausted is that they have a hard time saying \"no.\" Women want to be able to do it all volunteer for school parties or cook delicious meals-and so their answer to any request is often “Yes, I can.”\n\nWomen struggle to say “no” in the workplace for similar reasons, including the desire to be liked by their colleagues. Unfortunately, this inability to say \"no\" may be hurting women's heath as well as their career. At the workplace, men use conflict as a way to position themselves, while women often avoid conflict or strive to be the peacemaker, because they don't want to be viewed as aggressive or disruptive at work. For example, there’s a problem that needs to be addressed immediately, resulting in a dispute over should be the one to fix it. Men are more likely to face that dispute from the perspective of what benefits them most, whereas women may approach the same dispute from the perspective of what's the easiest and quickest way to resolve the problem-even if that means doing the boring work themselves.\n\nThis difference in handling conflict could be the deciding factor on who gets promoted to a leadership position and who does not. Leaders have to be able to delegate and manage resources wisely – including staff expertise. Shouldering more of the workload may not earn you that promotion. Instead, it may highlight your inability to delegate effectively."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2017-12-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "泰山位于山东省西部。海拔1500 余米,方圆约400 平方公里。泰山不仅雄伟壮观,而且是一座历史文化名山,过去3000 多年一直是人们前往朝拜的地方。据记载,共有72 位帝王曾来此游览。许多作家到泰山获取灵感,写诗作文,艺术家也来此绘画。山上因此留下了许许多多的文物古迹。泰山如今已成为中国一处主要的旅游景点。",
+      "questions": []
+    }
+  ]
+}

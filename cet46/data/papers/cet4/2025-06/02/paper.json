@@ -1,0 +1,1906 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2025-06/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2025年6月大学英语四级真题（第2套）",
+  "source": "CET4 · 2025-06 · 第02套",
+  "sessionLabel": "2025年6月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is conducting a survey to collect students' opinions on the appropriate use of AI technology in assisting learning. ",
+  "readingPreview": "Is juicing actually good for you?",
+  "sections": [
+    {
+      "id": "cet4-2025-06-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is conducting a survey to collect students' opinions on the appropriate use of AI technology in assisting learning. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is conducting a survey to collect students' opinions on the appropriate use of AI technology in assisting learning. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2025-06-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are young teenagers from Atlanta."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They won this year's 7 Mile Bridge Run."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They completed the race in less than 40 minutes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are both students at Marathon High School."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It drew competitors from more than 40 countries."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is watched live online by fans all over the world."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It closed the city of Big Pine Key to traffic for three hours."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is one of the most popular running events in the southeastern U.S."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He was once a full-time ambassador."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He was soon to retire from the army."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He became an astronaut in 2015."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He used to be a helicopter pilot."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has been unbelievably exciting and rewarding."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has been extraordinarily tough and demanding."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has contributed a great deal to human flights to space."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has given him exceptional privilege as an ambassador."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are known for their loyalty to their owners."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are brought in by the store's customers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are regular visitors to the store."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are pets kept by the store staff."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It might be a nuisance to the loyal shoppers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It might have been abandoned by its owner."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It might be 12 months old."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It might have got lost."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Feed the cats."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Remove any store signs. ・2025年6 月四级真题（第二套）・"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Sit in the shop aisles."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Bring in pets with them. 10"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2025-06-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 yvith a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Sharing her room with friends."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Cutting down her living expenses."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Living off campus."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Moving to the city center."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The facilities available."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Various costs involved."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Changes in living conditions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The distance to her home."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Went through much trouble."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Commuted to save money."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Studied on the bus."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Lived on campus."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Discuss the matter with the woman's mother."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make a decision within a few days."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Try his best to persuade his wife."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Weigh the benefits against the disadvantages."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Interviewing the man."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Looking for Lawrence."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Choosing a present for her nephew."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Helping the man with his shopping."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Quite educational."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Incredibly popular."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Driven by batteries."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Obviously childish."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "One he loves for helping exercise his mind."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "One he can play together with his sister."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "One he finds interesting and challenging."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "One he can play either alone or in a group."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has been enjoyed by kids for decades."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It always reminds people of times of war."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has been played both indoors and outdoors."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It distinguishes itself as one of the oldest games."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A display of a variety of products increases consumers? interest."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Too many choices decrease one's desire to buy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Fewer choices lead to lower customer satisfaction."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Customers given more choices are more likely to get confused."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "What kind of display results in more sales."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "What kind of display creates more interest. 11 -2025年6月四级真题(第二套)・"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "What kind of display attracts a greater crowd of customers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "What kind of display leads to greater customer satisfaction."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "There are situations where customers buy nothing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "There are tricks to increase customer satisfaction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "There are ways to predict customer preferences."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "There are rules that motivate customers to buy."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Stressful."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Burdensome."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Worthwhile."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Energy-boosting."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By linking it with employees5 salary."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By taking it as the New Year resolution."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By improving work schedules."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By making it part of the job."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was very important to their well-being."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It had taken little of their spare time."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was an outlet for their personal fulfillment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It helped improve their working environment."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It amounts to 2,000 tons daily."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It mostly comes from supermarkets."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is estimated at 11% of the UK's total food supply."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has a lot to do with independent luxury food suppliers."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It rents bicycles to deliver food."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It sells sought-after coffee beans."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It delivers luxury hand-made food."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It recycles waste food from the city."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It pays special attention to the size and shape of its products."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It tries to escape the constraints of the current food system."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It cooperates closely with local producers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It aims to provide high-quality products."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2025-06-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To ensure a regular supply."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To maintain a unique menu."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To make up for the waste products."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To meet customers5 urgent demand."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "Sir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around the world for his entertaining and exciting stories."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "caught"
+        },
+        {
+          "label": "B",
+          "word": "cinema"
+        },
+        {
+          "label": "C",
+          "word": "engaging"
+        },
+        {
+          "label": "D",
+          "word": "graphically"
+        },
+        {
+          "label": "E",
+          "word": "highly"
+        },
+        {
+          "label": "F",
+          "word": "incentive"
+        },
+        {
+          "label": "G",
+          "word": "instincts"
+        },
+        {
+          "label": "H",
+          "word": "offences"
+        },
+        {
+          "label": "I",
+          "word": "punished"
+        },
+        {
+          "label": "J",
+          "word": "referred"
+        },
+        {
+          "label": "K",
+          "word": "stood"
+        },
+        {
+          "label": "L",
+          "word": "symbolic"
+        },
+        {
+          "label": "M",
+          "word": "tuned"
+        },
+        {
+          "label": "N",
+          "word": "visually"
+        },
+        {
+          "label": "O",
+          "word": "worshipped"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nSir Alfred Hitchcock was an English movie director and producer. Famously ___26___ to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of ___27___ . He was an extraordinary director who entertained his audience with ___28___ and gripping suspense movies. •2025年6 月四级真题（第二套）・ 12 His fascination with crime began at an early age when he was ___29___ by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are ___30___ of the guilt and innocence of the wrongdoer and the victim. He had a gift for creating stories that consisted of deceit, robbery, murder, corruption, and other criminal ___31___ with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people ___32___ in unwanted and unavoidable situations. He was ___33___ productive and his amazing body of work is considered fascinating by the critics. Most of his movies have ___34___ the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, for he continues to inspire them to be passionate about their work. He is also ___35___ by people around t",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2025-06-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Is juicing actually good for you?",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Freshly juiced fruit has become a basic dietary item—especially for busy, health-conscious consumers who can save time on making (and perhaps even chewing) their food without missing out on nutrients. Fruit juice also has been linked to claims that it can help you both lose weight and stay healthy. All of which, of course, has made it highly profitable. The global fruit and vegetable juices market was valued at $154 billion in 2016 and is expected to grow."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "But is juicing really as healthy as we think? Most foods containing fructose- a naturally occurring sugar found in all fruits and fruit juices—don't seem to have harmful effects as long as they're not contributing to excess daily calories. This is because the fibre found in whole fruits is intact, and the sugar is contained within the fruifs cells. It takes our digestive system a while to break these cells down and for fructose to enter the bloodstream."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "But this is not the case with fruit juice. Unlike whole fruit, fruit juice has most of the fibre removed. This is why the fructose in fruit juices counts as 'free sugars'- which also include honey and the sugars added to foods. It's recommended by the World Health Organisation that adults have no more than 30g of added 13 ・2025年6 月四级真题（第二套）・ sugar, the equivalent of 150ml of fruit juice, per day. The problem is that, with the fibre removed, fruit juice's fructose is absorbed more quickly. Sudden increases in blood sugar cause the release of insulin (胰 岛素) to bring it back down to a stable level. Over time, this mechanism can wear out, increasing the risk of developing type 2 diabetes. In 2013, researchers analysed the health data of 100,000 people collected between 1986 and 2009 and found that fruit juice consumption was linked with increased risk of type 2 diabetes. Another study found a relationship between fruit juice and type 2 diabetes after following the diets and diabetes status of more than 70,000 nurses over 18 years. The researchers explain that the possible reason for this may partly have been the lack of the other components found in whole fruit, like fibre."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Juices containing vegetables can provide more nutrients and less sugar than juices made up of just fruit- but they still lack valuable fibre. Diets high in fibre have been linked to a lower risk of developing heart disease, stroke, high blood pressure and diabetes, and ifs recommended adults consume 30g per day."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Aside from the link to type 2 diabetes, many studies agree that fruit juice is harmful if it contributes to an excess in calories. In an analysis of 155 studies, John Sievenpiper, associate professor at the University of Toronto's Department of Nutritional Sciences, set out to understand if the associations between sugary soft drinks and health- including risk of diabetes and heart disease- were applicable to the food and drink we generally consume as part of a healthy diet. He compared studies looking into the effects of fructosecontaining sugars with control diets free from or lower in these sugars. His aim? To isolate the effects of consuming too many calories from the effects of foods containing different sugars."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "He found negative effects on blood sugar and insulin levels when food provided excess calories from sugars, including fruit juice. However, when the calories weren't in excess overall, there were some advantages to consuming whole fruit—and even fruit juice. Sievenpiper concludes that the recommended 150ml of fruit juice per day, which is an average serving, is reasonable. The paper concluded that foods containing fructose may have some small benefits for long-term blood sugar control when they don?t lead to over-consumption of calories. But when they do lead to too many calories, they risk raising blood sugar and insulin levels."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "So while we know that fruit juice can cause diabetes if it's part of a diet that has more calories overall, it's less clear how juice affects the long-term health of those who aren't overweight. But we have a higher risk of consuming more than the recommended daily number of calories (around 2,000 for women and 2,500 for men) on the days we drink juice, according to research. Numerous studies have shown that drinking fruit juice doesn't make us consume any less of other foods throughout the day."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "As it is easy to consume large amounts of fruit juice quite quickly, extra calories are taken in. And extra calories can contribute to weight gain. One way we can improve the effects of fruit juice on our health is making sure we select ripe fruit to retain as much of its goodness as possible, according to Roger Clemens, professor of pharmaceutical sciences at the University of Southern California."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Another reason for fruit juice's recent popularity is the argument that it can help to remove poisonous or harmful substances from the body. However, \"'the whole concept of a juice diet helping to remove poisonous or harmful substances from the body is completely false,says Clemens. <4We consume compounds every day that may be poisonous and our bodies do a wonderful job of removing and eliminating anything harmful from our bodies?"
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "And juice isn't a cure-all for getting your nutrients, either. uThere are a lot of nutrients contained in the parts • 2025年6月四级真题(第二套)・ 14 of the fruits, such as in apple skins, that are excluded when you juice them,” says Heather Ferris, a professor of medicine. t4You end up with sugary water with some vitamins."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Plus, she adds, ifs not an ideal way to reach the advised \"five a day'. \"People try to get five servings of fruit and vegetables per day and don't realise this isn't just about getting vitamins,she says. \"It's also about reducing the amount of grain carbs (碳水化合物)and protein and fats in our diet, and increasing fibre.” So while fruit juice is better than no fruit at all, there are limits. It particularly comes with risks when we consume more than 150ml of free sugars per day, or when it puts us over our recommended calorie intake. It provides us with vitamins- but fruit juice is far from a quick fix."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Fruit juice is different from whole fruit in that it contains much less fibre.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Some people believe a juice diet helps to rid our body of harmful or poisonous substances.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. A lot of research comes to the same conclusion that fruit juice does harm to the human body when it leads to surplus calories.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. The claimed health benefits of fruit and vegetable juices have rendered the industry very profitable.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. To increase the benefits of fruit juice to our health, we'd better choose ripe fruit to make juice.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Diets containing large amounts of fibre reduce the risk of heart disease, diabetes and other health hazards.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. According to a research paper, drinking fruit juice is beneficial on condition that it is consumed in reasonable amounts.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. One expert claims that juicing wastes a lot of nutrients contained in fruits.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. It takes some time for fruifs cells to be digested and for fructose to be absorbed.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. A lot of research has demonstrated that drinking fruit juice does not reduce our daily consumption of other foods.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.",
+            "There's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.",
+            "While a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.",
+            "On the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What does science suggest the right dress may do?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Add to our advantage in work and life."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Enable us to look a lot more attractive."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Help us to enjoy a fuller personal life."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Provide extra energy for what we do."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.\n\nThere's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.\n\nWhile a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.\n\nOn the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+        },
+        {
+          "id": "cet4-2025-06-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. Why does science say the clothes one wears may affect their interaction with others?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Clothes usually represent one's social and economic status."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Clothes largely determine one's likability by people around."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Different types of clothing markedly reflect different personalities."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Different types of clothing convey different messages symbolically."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.\n\nThere's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.\n\nWhile a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.\n\nOn the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+        },
+        {
+          "id": "cet4-2025-06-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. How do the clothes we wear sway our evaluation of ourselves?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By exerting an effect on our power of judgment."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By impacting how we feel about ourselves."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By affecting what we take as the basis for assessment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By influencing our interpretation of symbolic messages."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.\n\nThere's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.\n\nWhile a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.\n\nOn the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+        },
+        {
+          "id": "cet4-2025-06-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. Why does the author say tailored jackets are associated with being 'dressed for success5?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are necessary for formal business dealings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They may help people concentrate on their business."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are vital to keeping a dominant position in business transactions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They may enable people to have the right mentality for doing business."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.\n\nThere's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.\n\nWhile a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.\n\nOn the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+        },
+        {
+          "id": "cet4-2025-06-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What are people advised to do when they want to socialize?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Focus on clothing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Wear a good suit."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Dress casually."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Look unusual."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives. We hear sayings like “dress for the job you want; not the job you have”. Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing. We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the 15 ・2025年6 月四级真题（第二套）・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.\n\nThere's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.\n\nWhile a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.\n\nOn the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.",
+            "The most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.",
+            "A better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the author think of classical music and opera in today's world?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They still make their presence felt."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have given way to electronic music."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will not fade away from the public eye."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are no longer relevant to teenagers5 lives."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.\n\nThe most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.\n\nA better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+        },
+        {
+          "id": "cet4-2025-06-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What do we learn about much of the popular music currently produced?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It can be difficult for many classical music fans to appreciate."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It can be seen as an indicator of refinement on classical music."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It caters to society's taste in music in a more subtle way than classical music."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It contains elements similar to those in some masterpieces of classical music."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.\n\nThe most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.\n\nA better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+        },
+        {
+          "id": "cet4-2025-06-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. Why does the author mention the invention of the rock opera?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To illustrate how to tell a story using music."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To present the simplest definition of opera."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To show the relevance of opera and classical music."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To justify the necessity of using orchestras in opera."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.\n\nThe most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.\n\nA better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+        },
+        {
+          "id": "cet4-2025-06-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. Why are classical music pieces still used as background music in modem movies?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "There are few types of music for movie producers to choose from."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are considered to be the most expressive type of music."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are well received by movie fans from all over the world."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are essential for movies to become the world's greatest hits. 17 • 2025年6 月四级真题（第二套）・"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.\n\nThe most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.\n\nA better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+        },
+        {
+          "id": "cet4-2025-06-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What do we learn about our modem music?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It could not have come into being without classical music and opera as its foundation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It cannot outcompete classical music and opera in its impact on our current society."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It will not enjoy as much popularity as classical music and opera among music fans."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It might not be able to rival classical music and opera in importance for centuries to come."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题（第二套）・ 16 relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.\n\nThe most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.\n\nA better example for the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used for major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas. Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely for the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans. Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important for centuries to come."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "近年来，中国东北地区正在大力开发冰雪资源。例如，哈尔滨利用丰富的冰雪资源打造了极具地方特色的“冰雪大世界”，让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化。如今，曾令人畏惧的冰天雪地正吸引着四面八方的游客，成为深受欢迎的旅游胜地。冰雪旅游业正为当地的经济发展做出越来越大的贡献。,2025年6 月四级真题（第二套）・ 18",
+      "questions": []
+    }
+  ],
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2025-06/02/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    }
+  ]
+}

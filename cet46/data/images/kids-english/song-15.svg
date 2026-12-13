@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="sky15" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8fd8ff"/>
+      <stop offset="60%" stop-color="#d8f3ff"/>
+      <stop offset="100%" stop-color="#fff8d6"/>
+    </linearGradient>
+    <linearGradient id="cape15" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5e78"/>
+      <stop offset="100%" stop-color="#e53955"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#sky15)"/>
+  <!-- Sparkles & Stars -->
+  <g fill="#ffe066">
+    <polygon points="120,95 127,114 148,114 131,126 137,145 120,134 103,145 109,126 92,114 113,114"/>
+    <polygon points="525,115 531,130 547,130 534,139 539,154 525,145 511,154 516,139 503,130 519,130"/>
+    <circle cx="195" cy="175" r="7"/>
+    <circle cx="465" cy="195" r="6"/>
+    <circle cx="545" cy="245" r="8"/>
+  </g>
+  <!-- Fluffy Clouds -->
+  <g fill="#ffffff" opacity="0.92">
+    <ellipse cx="115" cy="255" rx="64" ry="26"/>
+    <circle cx="90" cy="238" r="24"/>
+    <circle cx="132" cy="235" r="28"/>
+    <ellipse cx="525" cy="310" rx="62" ry="25"/>
+    <circle cx="500" cy="294" r="24"/>
+    <circle cx="542" cy="292" r="26"/>
+  </g>
+  <!-- Sunny Garden Hills -->
+  <ellipse cx="190" cy="580" rx="340" ry="150" fill="#a8e69a"/>
+  <ellipse cx="470" cy="595" rx="340" ry="145" fill="#82d479"/>
+  <!-- Cheering Cute Veggies & Bunny below -->
+  <g transform="translate(145 520)">
+    <path d="M-20 -20 Q0 -48 20 -20" fill="#63c76a"/>
+    <path d="M-18 -18 L0 42 L18 -18 Z" fill="#ff9838" stroke="#e07419" stroke-width="3"/>
+    <circle cx="-6" cy="-4" r="3.5" fill="#3a2718"/><circle cx="6" cy="-4" r="3.5" fill="#3a2718"/>
+    <path d="M-5 6 Q0 12 5 6" fill="none" stroke="#3a2718" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(495 515)">
+    <circle cx="0" cy="8" r="28" fill="#ff6464" stroke="#d94141" stroke-width="3"/>
+    <path d="M-14 -16 Q0 -34 14 -16 L0 -12 Z" fill="#52b85c"/>
+    <circle cx="-9" cy="6" r="3.5" fill="#3a1e1e"/><circle cx="9" cy="6" r="3.5" fill="#3a1e1e"/>
+    <path d="M-7 16 Q0 23 7 16" fill="none" stroke="#3a1e1e" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(320 530)">
+    <ellipse cx="-14" cy="-46" rx="9" ry="24" fill="#fff" stroke="#dcd3c8" stroke-width="3"/>
+    <ellipse cx="14" cy="-46" rx="9" ry="24" fill="#fff" stroke="#dcd3c8" stroke-width="3"/>
+    <circle cx="0" cy="-12" r="30" fill="#fff" stroke="#dcd3c8" stroke-width="3"/>
+    <circle cx="-10" cy="-15" r="4" fill="#3d302c"/><circle cx="10" cy="-15" r="4" fill="#3d302c"/>
+    <ellipse cx="-18" cy="-7" rx="6" ry="4" fill="#ffa6c1"/>
+    <ellipse cx="18" cy="-7" rx="6" ry="4" fill="#ffa6c1"/>
+    <path d="M-7 -4 Q0 3 7 -4" fill="none" stroke="#6b4e44" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Super Potato Flying Hero -->
+  <g transform="translate(320 265) rotate(-12)">
+    <!-- Flowing Red Cape -->
+    <path d="M-25 18 Q-125 65 -148 122 Q-75 118 20 82 Z" fill="url(#cape15)" stroke="#c92a44" stroke-width="4"/>
+    <!-- Potato Body -->
+    <ellipse cx="0" cy="0" rx="88" ry="104" fill="#e6b97a" stroke="#bf8c4b" stroke-width="5"/>
+    <circle cx="-46" cy="-48" r="8" fill="#d4a05e" opacity="0.5"/>
+    <circle cx="52" cy="46" r="10" fill="#d4a05e" opacity="0.5"/>
+    <circle cx="-54" cy="40" r="6" fill="#d4a05e" opacity="0.5"/>
+    <!-- Superhero Mask -->
+    <path d="M-74 -28 Q0 -48 74 -28 Q78 -4 52 2 Q22 6 0 -6 Q-22 6 -52 2 Q-78 -4 -74 -28 Z" fill="#ff4d6d" stroke="#c92a44" stroke-width="3.5"/>
+    <!-- Sparkling Eyes -->
+    <circle cx="-28" cy="-18" r="12" fill="#fff"/>
+    <circle cx="28" cy="-18" r="12" fill="#fff"/>
+    <circle cx="-26" cy="-18" r="7" fill="#2d232a"/>
+    <circle cx="30" cy="-18" r="7" fill="#2d232a"/>
+    <circle cx="-23" cy="-21" r="2.8" fill="#fff"/>
+    <circle cx="33" cy="-21" r="2.8" fill="#fff"/>
+    <!-- Rosy Cheeks & Big Smile -->
+    <ellipse cx="-48" cy="14" rx="13" ry="8" fill="#ff8fa3" opacity="0.7"/>
+    <ellipse cx="48" cy="14" rx="13" ry="8" fill="#ff8fa3" opacity="0.7"/>
+    <path d="M-22 18 Q0 42 22 18 Z" fill="#ff6b81" stroke="#8f3241" stroke-width="3.5"/>
+    <!-- Hero Belt & Star -->
+    <path d="M-80 48 Q0 62 80 48 L76 66 Q0 80 -76 66 Z" fill="#ffd54f" stroke="#d9a326" stroke-width="3"/>
+    <polygon points="0,42 5,55 19,55 8,63 12,76 0,68 -12,76 -8,63 -19,55 -5,55" fill="#ff5e78"/>
+    <!-- Hero Arms -->
+    <path d="M74 -15 Q116 -46 128 -68" fill="none" stroke="#e6b97a" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="128" cy="-68" r="13" fill="#ff5e78"/>
+    <path d="M-74 10 Q-108 32 -112 52" fill="none" stroke="#e6b97a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>

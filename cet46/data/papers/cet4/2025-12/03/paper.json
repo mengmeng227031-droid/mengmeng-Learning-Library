@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2025-12/03",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2025年12月大学英语四级真题（第3套）",
+  "source": "CET4 · 2025-12 · 第03套",
+  "sessionLabel": "2025年12月",
+  "setLabel": "第3套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is organizing a forum on how students can make the best use of on-campus resources for academic development. You are",
+  "readingPreview": "Looking for a job after 45",
+  "sections": [
+    {
+      "id": "cet4-2025-12-03-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is organizing a forum on how students can make the best use of on-campus resources for academic development. You are now to write an essay to express your view. You will have 30minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is organizing a forum on how students can make the best use of on-campus resources for academic development. You are now to write an essay to express your view. You will have 30minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": [],
+      "writingSample": "Maximizing On-Campus Resources for Academic Growth\n\nIn today's competitive academic environment, students must strategically utilize university resources to enhance their development. From my perspective, the key lies in proactive engagement and integrated planning.¹\n\nFirstly, academic resources such as libraries, research databases,and writing centers are foundational. Rather than merely using them for assignments, students should attend library workshops on information literacy and consult subject librarians for personalized research guidance. Secondly,human resources—— professors, advisors, and peer tutors—— are invaluable.Regularly attending Q&A sessions can transform passive learning into mentorship, fostering critical thinking.² For example,a student struggling with data analysis could seek assistance from a statistics tutor while using the campus software lab, thus combining multiple resources.³\n\nMoreover, extracurricular platforms like academic clubs and interdisciplinary forums turn theoretical knowledge into practical skills.⁴An engineering major joining a debate society, for instance, sharpens communication abilities essential for future collaborations.⁵\n\nIn conclusion, the most effective approach is a deliberate, hybrid strategy: actively merging material, human, and community resources. By doing so, students not only excel academically but also cultivate a holistic skill set for lifelong success.⁶",
+      "writingSampleTranslation": "在当今充满竞争的学术环境中，学生必须有策略地运用大学资源以促进自身成长。在我看来，关键在于积极主动的参与和系统化的规划。\n\n首先，图书馆、研究数据库和写作中心等学术资源是基础。学生不应仅将其用于完成作业，而应参加图书馆举办的信息素养培训，并咨询学科馆员以获得个性化的研究指导。其次，人力资源————教授、学业顾问和朋辈导师————具有无可估量的价值。定期参加答疑，能将被动学习转化为导师指导，从而培养批判性思维。例\n\n如，一名在数据分析方面遇到困难的学生，可以结合使用校园软件实验室，同时寻求统计学辅导员的帮助，从而整合多种资源。\n\n此外，学术社团和跨学科论坛等课外平台能将理论知识转化为实践技能。例如，一名工科学生参加辩论社，可以锻炼未来协作所必需的沟通能力。\n\n总之，最有效的方法是采取有意识的混合策略：主动将物质资源、人力资源和社群共享资源相结合。通过这种方式，学生不仅能在学业上取得优异成绩，还能培养综合技能，为终身成就奠定基础。"
+    },
+    {
+      "id": "cet4-2025-12-03-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passages": [
+        {
+          "paragraphs": [
+            "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000 ___33___ and organizations in 190 countries,supports the Earth Day mission year-round. This mission is founded on the proposition that all people, regardless of race, gender, income, or ___34___ , have a moral right to a healthy, sustainable environment. The Earth DayNetwork ___35___ this mission through education, public policy, and activism campaigns."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "concerns"
+        },
+        {
+          "label": "B",
+          "word": "expansion"
+        },
+        {
+          "label": "C",
+          "word": "forth"
+        },
+        {
+          "label": "D",
+          "word": "geography"
+        },
+        {
+          "label": "E",
+          "word": "importance"
+        },
+        {
+          "label": "F",
+          "word": "imposed"
+        },
+        {
+          "label": "G",
+          "word": "inspired"
+        },
+        {
+          "label": "H",
+          "word": "national"
+        },
+        {
+          "label": "I",
+          "word": "partners"
+        },
+        {
+          "label": "J",
+          "word": "potential"
+        },
+        {
+          "label": "K",
+          "word": "pursues"
+        },
+        {
+          "label": "L",
+          "word": "rescues"
+        },
+        {
+          "label": "M",
+          "word": "rest"
+        },
+        {
+          "label": "N",
+          "word": "strengthened"
+        },
+        {
+          "label": "O",
+          "word": "together"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-03-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "M",
+          "analysis": "26. M) rest (n.剩余部分)\n语法判断空格前面是定冠词 the，后面是介词短语 of the world，故空格处应填名词。\n语义判断句意为“美国在4月22日庆祝世界地球日，而世界 地区则在4月22日或春分当天庆祝”。 therest of the world是固定搭配，表示“世界其他地区”，符合此处语境，故答案为M。"
+        },
+        {
+          "id": "cet4-2025-12-03-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "G",
+          "analysis": "27. G) inspired (v.启发；激励)\n语法判断空格前面是主语 Environmental activism和时间状语 during the 1960s，后面是宾语 Wisconsin SenatorGaylord Nelson，故空格处应填动词的过去式，作句子的谓语。\n语义判断 20世纪 60年代的环保行动是“因”，参议员盖洛德·尼尔森发起全国性的庆祝活动是“果”，即环保行动的影响力让尼尔森产生了组织活动的想法。代入选项可知， inspired精准体现了这种行动推动想法的因果关联，符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-03-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "H",
+          "analysis": "28. H) national (adj.全国性的)\n语法判断空格前面是不定冠词a，后面是名词 celebration，故空格处应填形容词，作定语修饰后面的名词。\n语义判断后文提到美国各地有2000万人参与了首届地球日活动，这说明活动最初的覆盖范围是美国国内。代入选项可知， national符合此处语境。 national celebration (全国性庆祝活动)既对应“2000万美国人”的参与规模，也与后面提到的 global Earth Day (全球性的地球日)形成从国内到全球的发展阶段对比，故答案为H。"
+        },
+        {
+          "id": "cet4-2025-12-03-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "E",
+          "analysis": "29. E) importance (n.重要性)\n语法判断空格前面是定冠词 the，后面是介词短语 of environmental protection，故空格处应填名词。\n语义判断句意为“在哈佛大学研究生丹尼斯·海斯的帮助下，尼尔森于1970年4月22日组织举办了首届地球日活动，向参与者们宣传了环境保护的 ”。尼尔森组织首届地球日活动的核心目的是教育参与者，而教育的核心内容正是环保的价值。代入选项可知， importance符合此处语境，故答案为E。"
+        },
+        {
+          "id": "cet4-2025-12-03-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "N",
+          "analysis": "30. N) strengthened (v.加强，巩固)\n语法判断空格前面是主语 the event，后面是宾语 support，故空格处应填动词作谓语。结合前面的过去时间“on April 22,1970”,故动词用过去式。\n语义判断句意为“美国各地有2000万人参与了此次活动，这一活动 对《清洁空气法》《濒危物种法》等立法的公众支持”。有2000万人参与的大规模活动，必然会提升公众对环保问题的关注度，进而推动立法支持。代入选项可知， strengthened符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-03-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "O",
+          "analysis": "31. O) together (adv.一起，共同)\n语法判断空格前面是动词 brings，后面是宾语 citizens and activists，空格处应填形容词或副词。\n语义判断本句句意为“如今，地球日将来自世界各地的公民和活动人士聚集 ，旨在提高……”。代入选项可知， together符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-03-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "A",
+          "analysis": "32. A) concerns (n.令人担忧、关注或感兴趣的问题、事务或议题)\n语法判断空格前面是形容词 environmental，后面是举例 as global warming…，故空格处应填名词。\n语义判断本句说明地球日关注的问题， global warming (全球变暖)、 renewable energy (可再生能源)都属于环境问题( environmental concerns)，故答案为A。"
+        },
+        {
+          "id": "cet4-2025-12-03-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "I",
+          "analysis": "33. I) partners (n.合作伙伴)\n语法判断空格前面是数字20,000，后面是 and organizations，故空格处应填名词复数，与 organizations构成并列关系。\n语义判断句意为“如今，地球日网络(EDN)汇集了来自190个国家的两万多个 和组织，全年支持地\n40 四级2025.12 第三套\n球日的使命”。代入选项可知， partners符合此处语境，故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-03-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "D",
+          "analysis": "34. D) geography (n.地域, 地理)\n语法判断 空格前面是 regardless of race, gender, income, or, 后面是逗号, 故空格处应填名词, 表示“身份/背景”等, 与 race、 gender、 income并列。\n语义判断 句意为“这项使命的立足点是：所有人，不论种族、性别、收入或 ，都享有⋯⋯”。regardless of后的内容是对 all people的范围补充。代入选项可知, geography符合语境, 故为答案。"
+        },
+        {
+          "id": "cet4-2025-12-03-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "Earth Day is an annual celebration that honors the achievements of the environmental movement and raises awareness of the need to protect Earth's natural resources for future generations. Earth Day is celebrated onApril 22 in the United States and on either April 22 or the day the spring equinox (春分) occurs throughout the ___26___ of the world. Environmental activism during the 1960s ___27___ Wisconsin Senator Gaylord Nelson to create a ___28___ celebration uniting the environmental movement. With the help of Denis Hayes, a graduate student atHarvard University, Nelson organized the first Earth Day on April 22, 1970, educating participants in the ___29___ of environmental protection. Attended by 20 million people across the United States, the event ___30___ support for legislation such as the Clean Air Act and the Endangered Species Act. In 1990, Hayes organized a global Earth Day, with more than 200 million participants in 140 countries.Earth Day now brings ___31___ citizens and activists from around the world to raise awareness and take action regarding such environmental ___32___ as global warming and renewable energy. Today, the Earth Day Network, which rallies more than 20,000",
+          "collectible": true,
+          "answer": "K",
+          "analysis": "35. K) pursues(v.追求; 致力于)\n语法判断 空格前面是主语 The Earth Day Network, 后面是宾语 this mission, 故空格处应填动词作谓语。又根据段首的现在时间词 Today可知，此处用动词的第三人称单数。\n语义判断本句句意为“地球日网络通过教育推广、公共政策和行动主义活动来 这一使命”。代入选项可知, pursues符合此处语境, pursues this mission意译为“践行这一使命”, 故答案为K。"
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2025-12-03-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Looking for a job after 45",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Ageism and long-term unemployment are most damaging for those in the second half of their careers.Changing careers is hard. Getting back into work after you' ve been laid off is even harder. Those over 45make up the bulk of the long-term unemployed, in America and elsewhere. Hiring managers admit they are reluctant to hire those over 40 or 45, arguing they probably won't be a good“fit,” their experience won't be relevant to the workplace, and they' ll be unable or unwilling to learn new skills."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "But the one thing that can really make a difference? More education and training. These are the results from a new study by Generation, a nonprofit founded by former McKinsey consultants. They' ve just published a global survey on midcareer employment, based on surveys of over 5,000 workers and managers in seven countries."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "“Older midcareer workers…… make up the bulk of the long-term unemployed in many countries,” Generation's analysts write in their report. Those over 45 comprise over 40% of the long-term unemployed, for example.And if you' re out of work past the age of 45, there's nearly a two in three chance you' ll be out of work for over a year, they find.“Midcareer individuals are finding it harder to get jobs,” they write.“People age 45+face persistent and rising pressure in the global job market. They are unemployed for much longer than the average, and their age is indeed one of the greatest barriers to their finding a job.”"
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "A substantial part of this, they report, is“widespread ageism” on the part of hiring managers. Although such managers admit that post-45 hires turn out on average to be just as good as or better than younger workers, they still don't want to hire them.“Hiring managers have a strong perception bias against 45+ job candidates—— they believe that members of this age group have poor skills and low adaptability,” Generation's analysts report."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "The survey results are remarkable. Hiring managers are three times as likely to rate job applicants age 35-44 as a better“fit” than those over 45. They rate the post-45 job seekers lower on average on all three measures—— even experience—— than those ages 18 to 34. This is true even though nearly nine managers in 10also said their post-45 workers were as good as or better than younger employees in the same jobs."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Their biggest fears about hiring those over 45? Managers said they worry that older hires will be reluctant to try new technologies, and will be unable to learn new skills. Besides, the majority of hiring managers are under 45—— and seem reluctant to hire people older than themselves. ·2025年12月四级真题(第三套)· 20"
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "But here's the good news. Older workers who' ve actively engaged in more education and training relevant to their jobs turn this pretty much on its head. Three- quarters of hiring managers said they'd be more likely to hire an over-45 who had relevant education, training or credentials (文凭). Among those over 45 who'd successfully switched careers,74% said training helped them get their new job."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "“Midcareer switchers overwhelmingly say that training enabled them to shift to a new career path,” the analysts write. And when they asked over-45 candidates about their attitudes, they found that“those who are excited by training are unemployed for less time, receive more job offers, and are more satisfied by the job offers they receive.”"
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Hiring managers said training was three times more likely to get them to hire applicants over age 45 than,say, government subsidies (补贴). What training are we talking about? Obviously it depends on the job. And,yes, managers are most likely to be impressed by industry qualifications you get in school. These things cost money, and time. But these aren't the only things helpful. Those who had successfully changed careers after45 told Generation that education and training had been a big help—— and that included in- person, on- the- job training,“informal learning,” and online courses—— with or without certification."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "If they think we' re too old to learn new skills after we' re 45, just learning some new skills may have an effect on its own. There's a downside to this. The people least interested in retraining are more likely to come from historically disadvantaged communities, more likely to have low incomes, and are more likely to have the least schooling after getting their high- school diploma or earlier. On average, post-45 job switchers with higher incomes participate in 2.5 training programs each. Those with lower incomes: 0.9 programs on average."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Many years ago, I wrote about a study which found that employers are much more likely to hire a college graduate who has some work experience in the industry than a college graduate who took the“right” degree.A bank is more likely to hire a literature graduate who spent their summers working in their local bank than a finance or economics graduate who spent their summers surfing or traveling around Italy. They' ve learned through long experience. The person who worked in the bank is more likely ready, willing and able to be part of the team and do the job from day 1."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "We can rail against“ageism” all we like. It gets us nowhere. And it's easy to forget that employers, like everyone else, are under time pressure and are just trying to solve problems. Any and all“training,” including inexpensive and informal training, is going to help resolve their worries about hiring someone over 45. And it has never been easier or cheaper to gain instruction in new skills, thanks to the internet. Online schools likeUdemy and Lynda.com offer sweet deals at sign- up. And courses on YouTube are free."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "Bottom line? Yes, it really can be difficult getting a new job after age 45, let alone changing careers. One of the best things we can do to help ourselves is to go online and learn new, relevant skills. Sadly, the people who most need the help are least likely to take it—— which raises a challenge for society as a whole. Not only do we not want to see lives go to waste, but we all benefit if more people are working and fewer are unemployed."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-03-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Hiring managers believe unemployed workers over 45 lack good skills and are less adaptable.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "D",
+          "analysis": "36.题干译文 招聘经理们认为，45岁以上的失业人员缺乏良好的技能，适应能力也较差。\n答案解析 D。由题干关键信息 Hiring managers、 unemployed workers over 45、 good skills和 less adaptable定位到D段。D段最后一句提到，“招聘经理对45岁以上的求职者存在强烈的认知偏见————他们认为这个年龄段的人技能差、适应能力差。”世代的分析师报告称。题干是对其同义转述，其中 Hiring managers believeunemployed workers over 45对应原文中的 Hiring managers have a strong perception bias against 45+ job candidates,而 lack good skills and are less adaptable对应原文中的 have poor skills and low adaptability, 故答案为D。"
+        },
+        {
+          "id": "cet4-2025-12-03-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Switching to a new career is difficult and getting reemployed after a layoff is even tougher.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "A",
+          "analysis": "37.题干译文转行是一件困难的事情，而在被解雇后重新再就业则更是难上加难。\n答案解析 A。由题干关键信息 Switching to a new career、 getting reemployed after a layoff和 even tougher定位到A段。A段第二、三句提到，转行很难，而被解雇后再就业则更难。题干是对该句的同义转述，其中Switching to a new career is difficult与原文中的 Changing careers is hard同义, 而 getting reemployed after a layoff iseven tougher对应原文中的 Getting back into work after you' ve been laid off is even harder, 故答案为A。"
+        },
+        {
+          "id": "cet4-2025-12-03-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. People from poor neighborhoods tend to have the least interest in retraining.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "J",
+          "analysis": "38.题干译文 来自贫困社区的人往往对再培训最不感兴趣。\n答案解析 J。由题干关键信息 People from poor neighborhoods和 have the least interest in retraining定位到J段。\n42 四级2025.12 第三套\nJ段第三句提到，那些对再培训最不感兴趣的人更有可能来自历来处于不利地位的社区，更有可能收入较低，并且在获得高中文凭后(甚至更早)就没再接受过多少教育。题干是对该句的同义转述。其中have theleast interest in retraining与原文中的 least interested in retraining同义, People from poor neighborhoods tend to是对原文中 The people… are more likely to come from historically disadvantaged communities, more likely to havelow incomes的概括总结，故答案为J。"
+        },
+        {
+          "id": "cet4-2025-12-03-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Hiring managers who are not yet 45 years old seem unwilling to hire people their senior.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "F",
+          "analysis": "39.题干译文那些年龄尚未到45岁的招聘经理似乎不太愿意聘用比自己年长的人。\n答案解析 F。由题干关键信息 Hiring managers、 not yet 45 years old和 unwilling to hire people their senior定位到F段。F段末句提到，此外，大多数招聘经理都不到45岁，而且似乎不太愿意聘用比自己年长的人。题干与该句同义，其中 Hiring managers who are not yet 45 years old对应原文中的 hiring managers are under 45,而seem unwilling to hire people their senior与原文中的 seem reluctant to hire people older than themselves同义，故答案为F。"
+        },
+        {
+          "id": "cet4-2025-12-03-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Some analysts find age 45+ jobless workers are most likely to be unemployed for more than a year.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "C",
+          "analysis": "40.题干译文一些分析人士发现，年龄在45岁以上的失业人员最有可能失业超过一年。\n答案解析 C。由题干关键信息 Some analysts、 age 45+ jobless workers和 be unemployed for more than a year定位到C段。C段第三句提到，他们(即该段首句提到的世代的分析师)发现，如果45岁以后失业，那么有将近三分之二的可能性会失业超过一年。题干是对该句的同义转述，其中 Some analysts find对应原文中的 theyfind; age 45+ jobless workers 对应 out of work past the age of 45; are most likely与原文中的 there’s nearly a twoin three chance同义; be unemployed for more than a year对应 be out of work for over a year,故答案为C。"
+        },
+        {
+          "id": "cet4-2025-12-03-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. People who had succeeded in career change after 45 told a nonprofit organization they owed a great deal to the education and training they had received.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "I",
+          "analysis": "41.题干译文那些在45岁之后成功实现职业转型的人向一家非营利组织表示，他们的成功很大程度上归功于所接受的教育与培训。\n答案解析 I。由题干关键信息 People who had succeeded in career change after 45、a nonprofit organization和education and training定位到I段。I段末句提到，那些在45岁之后成功转行的人告诉世代，教育和培训起到了很大的帮助作用————这包括面对面的在职培训、“非正式学习”以及在线课程————无论是否有证书。题干是对该句的概括总结，其中 People who had succeeded in career change after 45对应原文中的 Those who had successfully changed careers after 45; told a nonprofit organization对应 told Generation; they owed a great deal to the education and training they had received对应 education and training had been a big help—— and that included in-person, on-the-job training,“informal learning,” and online courses—— with or without certification,故答案为I。"
+        },
+        {
+          "id": "cet4-2025-12-03-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Older workers who actively pursue more education and training have a good chance of being hired.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "G",
+          "analysis": "42.题干译文那些积极接受更多教育和培训的年长员工有很大的机会被录用。\n答案解析 G。由题干关键信息 Older workers、 actively pursue more education and training和 have a good chanceof being hired定位到G段。G段首句承上启下提到，但好消息来了。那些积极参加与工作相关的更多教育和培训的年长员工，几乎完全扭转了这一局面。接着指出四分之三的招聘经理表示，他们更有可能雇用45岁以上且拥有相关教育、培训或文凭的求职者。由此可知题干是对这一内容的概括总结，其中 Older workerswho actively pursue more education and training对应原文中的 Older workers who’ ve actively engaged in moreeducation and training relevant to their jobs; have a good chance of being hired是对原文Three- quarters of hiringmanagers said they’d be more likely to hire an over-45 who had relevant education, training or credentials的概括总结，故答案为G。"
+        },
+        {
+          "id": "cet4-2025-12-03-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. A new study finds that more education and training helps midcareer individuals find a new job.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "B",
+          "analysis": "43.题干译文一项新的研究发现，更多的教育和培训能够帮助处于职业生涯中期的人员找到新的工作。\n答案解析 B。由题干关键信息 A new study、 more education and training、 midcareer individuals和 find a new job定位到B段。B段前两句提到，但真正能带来改变的办法是什么？那就是更多的教育和培训。这些是由前麦肯锡顾问创立的非营利组织“世代”的一项新研究得出的结论。再联系第一段可知，更多的教育和培训有助于那些职业生涯处于后半段的人转行或再就业。A new study finds对应原文中的 These are the results from anew study;而 more education and training属于原词重现, helps midcareer individuals find a new job对应原文中的 can really make a difference和 midcareer employment,故答案为B。"
+        },
+        {
+          "id": "cet4-2025-12-03-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Owing to the internet, it is now more convenient than ever to receive training in new skills.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "L",
+          "analysis": "44.题干译文由于有了互联网，现在接受新技能培训比以往任何时候都更加便捷。\n答案解析 L。由题干关键信息 Owing to the internet、 more convenient than ever和 receive training in new skills定位到L段。L段第四句提到，得益于互联网，获取新技能培训变得前所未有地容易和便宜，题干与该句同义，其中 Owing to the internet对应原文中的 thanks to the internet; it is now more convenient than ever to receive training in\nnew skills与原文中的it has never been easier or cheaper to gain instruction in new skills同义，故答案为L。"
+        },
+        {
+          "id": "cet4-2025-12-03-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. People over 45 stimulated by training suffer shorter periods of unemployment, get more job offers and have greater satisfaction in them.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true,
+          "answer": "H",
+          "analysis": "45.题干译文受到培训激励的45岁以上的人，失业时长更短，获得的工作邀约更多，且对工作邀约的满意度也更高。\n答案解析 H。由题干关键信息 People over 45、 shorter periods of unemployment、 more job offers和 greatersatisfaction定位到H段。H段第二句提到，当他们询问年龄在45岁以上的求职者的态度时，他们发现“那些对培训充满热情的人失业时间更短，获得的工作邀约更多，对所获得的工作邀约也更满意”。题干是对该句的同义转述，其中 People over 45对应原文中的 over-45 candidates，而 stimulated by training对应 are excitedby training; suffer shorter periods of unemployment, get more job offers and have greater satisfaction in them对应are unemployed for less time, receive more job offers, and are more satisfied by the job offers they receive，故答案为H。\nSection"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-03-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-03-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What do we learn about New York's Eleven Madison Park?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is the first vegan restaurant to receive the highest Michelin rating."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is the first restaurant in the city to remove meat from its menu. ·2025年12月四级真题(第三套)· 22"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was famed throughout the U. S. for its fancy regional dishes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was established as a three-star Michelin restaurant in 2011."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”",
+          "answer": "A",
+          "analysis": "46.关于纽约的麦迪逊公园11号餐厅，我们了解到什么?\nA)它是首家获得最高米其林评级的素食餐厅。 C)它以其精致的地方菜驰名美国各地。\nB)它是该市首家将肉类从菜单中移除的餐厅。D)它于2011年成立时即为米其林三星餐厅。\n根据题干关键词 New York’ s Eleven Madison Park以及题文同序的原则定位到第一段。定位解析定位解析\n定位解析\n定位解析\n第一段指出，纽约麦迪逊公园11号餐厅成为首家获得米其林三星评级的素食餐厅。选项A与原文内容一致，故选A。第三段第一句仅提到餐厅去年移除肉类，但未说明是该市首家，B项属于无中生有，故排除。第二段提到2011年这家高级餐厅的菜单以精致的动物源菜品而闻名，但并未提及它驰名“美国各地”，C项不符合原文，故排除。原文第二段提到该餐厅2011年首次获得米其林三星评级，而不是说成立时就是三星餐厅，D项与原文不符，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. Why did Daniel Humm decide to remove meat from the menu of his restaurant?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To encourage more customers to be vegan."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To contribute to a sustainable food system."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To show the appeal of a plant-based menu."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To strive for the three-star Michelin rating."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”",
+          "answer": "A",
+          "analysis": "47.丹尼尔·胡姆为何决定将肉类从餐厅菜单中移除?\nA)为了鼓励更多顾客成为素食主义者。 C)为了展示植物基饮食菜单的吸引力。\nB)为可持续食物体系做出贡献。 D)为了争取米其林三星评级。\n定位 根据题干关键词 remove meat from the menu定位到第三段第一句。\n第三段第一句提到去年该餐厅的联合创始人、名厨丹尼尔·胡姆基于“当前不可持续的食物体系”的认知，做出了移除菜单中肉类的果敢决定，也就是说，他希望为可持续食物体系做出贡献，故选B。A项内容原文中未提及，故排除。第五段提到能在这样的环境中展示植物基饮食的可能性，能为其他餐厅打开很多扇大门，这是餐厅转型的结果及意义，而不是做出决定的原因，故排除C。D项逻辑错误，第二段明确提到该餐厅于2011年已获得三星评级，转型是在“去年”，时间线矛盾，故排除。解析解析\n解析\n解析"
+        },
+        {
+          "id": "cet4-2025-12-03-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What did Daniel Humm think of his move to a meat-free menu?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was a worthwhile effort even though he was unsure of its success."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It would set a model for many more restaurants to follow."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was a mad gamble few chefs in the fine dining world would risk taking."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It would prove a right step to take in today's catering business."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”",
+          "answer": "A",
+          "analysis": "48.丹尼尔·胡姆如何看待其转向无肉菜单的举措?\nA)尽管不确定能否成功，但这是一项值得的努力。\nB)这将为更多餐厅树立榜样。\nC)这是一场疯狂的冒险，高级餐饮界鲜有主厨敢冒这个险。\nD)这将被证明是当今餐饮行业中的一个正确的举措。\n根据题干关键词 Daniel Humm、 his move及a meat-free menu定位到第四段。定位解析定位解析\n定位解析\n定位解析\n第四段提到，胡姆承认这一举措存在风险，坦言“不确定顾客是否还会光顾”，但称此次冒险“值得一试”，由此可知，胡姆不确定能否成功，但认为这是一项值得的努力，故选A。根据第五段的内容可知，B项“为更多餐厅树立榜样”是转型的潜在影响，而不是他对举措本身的看法，应排除。原文中提到餐厅转型是“大胆决定”，但未提及此举是高级餐饮界鲜有主厨敢做的，C项属于过度解读，应排除。胡姆承认餐厅转型的举动有风险，但并未肯定它一定是正确的举措，D项与胡姆不确定的心理矛盾，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What does Michelin's 2022 New York guide say about Eleven Madison Park's decision?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It elevates the restaurant's cooking to an art form."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It proves the validity of ratings awarded by Michelin."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It shows a daring foresight regarding future fine dining."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is an effort to transform the restaurant into a luxury one."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”",
+          "answer": "A",
+          "analysis": "49.米其林2022年纽约指南对麦迪逊公园11号餐厅的决定有何评价?\nA)它将餐厅的烹饪提升到了艺术层面。 C)它展现了对未来高级餐饮的大胆远见。\nB)它证明了米其林评级的合理性。 D)这是一项将该餐厅转型为高端餐厅的努力。\n根据题干关键词 Michelin's 2022 New York guide定位到第六段第二句。定位解析定位解析\n定位解析\n定位解析\n第六段第二句提到，米其林2022年纽约指南将其誉为“奢华餐饮的大胆愿景”，C项是对原文的同义转述，故为正确选项。倒数第二段中提到米其林评价某些主厨的烹饪已升华为艺术形式，部分菜品注定成为经典，A项将“主厨”偷换成“餐厅”，故排除。B项内容原文中未提及，故排除。第二段明确提到该餐厅原本就是高级餐厅，转型的是“菜单(无肉)”，而不是餐厅的层级，D项不符合原文逻辑，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What does the awarding of three Michelin stars to Eleven Madison Park indicate?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "An optimistic vision of vegan foods becoming mainstream."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A greater responsibility for the culinary world to undertake."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A strong incentive for more restaurants to offer healthier foods to their customers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "An explicit recognition of the rising importance of restaurants serving vegan foods."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "New York's Eleven Madison Park has become the first vegan (素食主义的) restaurant to be awarded threeMichelin stars. The fine dining establishment received its first three-star Michelin rating in 2011 when the menu was famed for its fancy animal-based dishes. However, last year, the restaurant's co-owner and famous chef, Daniel Humm, made the bold decision to remove meat from the menu, citing our unsustainable food system. While cow milk is still served for tea and coffee, the menu is almost 100 percent vegan. At the time, Humm acknowledged the move was risky, admitting that“it wasn't clear if guests would come”,but called the gamble“a risk worth taking.” “In view of the climate crisis, I didn't want to open the same restaurant,” Humm told the Financial Times in an interview.“If we can show the possibilities of eating plant-based food in this setting, it can open a lot of doors” for others to follow. Now, this impressive new accomplishment validates Eleven Madison Park's decision to take meat off the menu and embrace plant-based foods, with Michelin's 2022 New York guide branding it a‘bold vision of luxury dining’. “We took the jump to transform Eleven Madison Park into a plant-based fine dining restaurant knowing in our hearts this is what we believed in,” stated Humm on Instagram.“Last night, we were honored to be awarded three Michelin stars for the 11th year in a row. I am so grateful to the team members who contributed through its nearly 25-year history. We are also grateful to our guests and partners who believed in our vision and encouraged us to push harder.” Three Michelin stars is the highest award, given to chefs who are at the peak of their profession.“Their cooking is elevated to an art form and some of their dishes are destined to become classics,” reads Michelin's website, in a clear nod to plant-based foods' growing significance in the culinary (烹饪的) world. “I think luxury companies have a real role to play and a responsibility,” says Humm.“The more creative we are, the more beautiful and delicious our future will be.”",
+          "answer": "A",
+          "analysis": "50.麦迪逊公园11号餐厅获得米其林三星评级表明了什么?\nA)素食食品成为主流的乐观愿景。 C)对更多餐厅为顾客提供更健康食品的一种强有力的激励。\nB)烹饪界肩负的责任愈发重大。 D)对供应素食的餐厅正日益重要的一种明确认可。\n定位根据题干关键词 the awarding of three Michelin stars和题文同序的原则定位到倒数第二段。\n倒数第二段首先指出，米其林三星是最高奖项，授予那些厨艺处于行业巅峰的主厨。然后第二句直接引述了米其林官网的评论，并明确指出，这显然是在认可植物基饮食在烹饪界日益增长的重要性。由此可知，麦迪逊公园11号餐厅获得米其林三星评级表明了米其林对素食餐厅日益重要的一种明确认可，选项D与此内容相符，故为答案。“越来越重要”不等于“成为主流”，A项属于过度解读，应排除。烹饪界需承担更大的责任是丹尼尔·胡姆的观点，而不是米其林授星所表明的内容，主体混淆，故排除。C项内容文中未提及，故排除。解析解析\n解析\n解析"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-03-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-12-03-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the passage say is of importance regarding genetic tests?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Knowing their accuracy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Evaluating their applicability."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Utilizing the information they provide."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Weighing the consequences they have."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak.",
+          "answer": "A",
+          "analysis": "51.关于基因检测，文章认为什么是重要的?\nA)了解它们的准确性。 C)利用它们提供的信息。\nB)评估它们的适用性。 D)权衡它们带来的后果。\n根据题干关键词 of importance regarding genetic tests定位到第一段第二句。定位解析定位解析\n定位解析\n定位解析\n第一段第二句提到，无论你是进行DNA检测来构建你的扩展DNA家谱，还是想获取关于先天健康状况的精准信息，了解基因检测的准确性以及哪些信息值得相信都是至关重要的，A项是对核心信息的直接提\n46 四级2025.12 第三套\n炼，故为正确选项。B项和D项的内容原文中均未提及，故排除。第一段第二句提到需要了解哪些信息可以相信，而不是要利用它们提供的信息，C项表述存在偏差，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What kind of genetic tests tend to be comparatively reliable?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Those complex enough to reveal the genetics behind a trait."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Those looking for traits responsible for certain diseases."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Those focusing on the specific questions being asked."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Those looking for traits determined by a single gene."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak.",
+          "answer": "A",
+          "analysis": "52.哪种基因检测往往相对可靠?\nA)那些足够复杂、能揭示某一特征背后基因机制的检测。\nB)那些寻找导致特定疾病的特征的检测。\nC)那些聚焦所提出的具体问题的检测。\nD)那些寻找由单个基因决定的特征的检测。\n根据题干关键词 tend to be comparatively reliable定位到第二段第二句。定位解析定位解析\n定位解析\n定位解析\n第二段第二句提到，针对由单个基因决定的特征的检测，其结果可靠性更高，因为你可以直接看到是否存在致病的特征，D项与原文一致，故选D。倒数第二段第一句提到，针对多因素特征的基因检测往往难以解读，A项与原文逻辑相反，故排除。原文明确提到是依赖单个基因的致病特征才更可靠，B项未提及单个基因这一核心前提，表述不严谨，故排除。C项是由第二段第一句“你提出的具体问题”拼凑而成的干扰项，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What do we learn about genetic health tests from the passage?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are unable to identify certain hereditary diseases by themselves."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are generally unable to separate genetic and non-genetic factors."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They cannot independently identify the majority of potential diseases."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They cannot tell apart the impact of lifestyle and that of the environment."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak.",
+          "answer": "A",
+          "analysis": "53.从文章中我们了解到关于基因健康检测的什么信息?\nA)它们无法自行识别某些遗传性疾病。 C)它们无法独立识别大多数潜在疾病。\nB)它们通常无法区分遗传因素和非遗传因素。D)它们无法区分生活方式和环境的影响。\n根据题干关键词 genetic health tests定位到第五段。定位解析定位解析\n定位解析\n定位解析\n第五段第二句提到，虽然某些罕见疾病可以较容易地识别出来，但大多数潜在的健康状况无法仅靠基因检测来识别，C项是同义转述，故为正确答案。第五段第二句明确提到某些罕见病可以通过基因检测轻松识别，A项与此矛盾，故排除。第五段第三句提到大多数特征和疾病取决于非遗传因素，但未说检测无法区分遗传和非遗传因素，B项属于过度推断，故排除。D项说法在文中无依据，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What makes genetic tests for multi-factorial traits tricky to interpret?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The challenge in determining the role of each individual gene."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The difficulty of foretelling how the various genes will interact."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The difficulty of telling genetic factors from environmental ones."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The enormous work to identify the hundreds of genes involved."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak.",
+          "answer": "A",
+          "analysis": "54.是什么让多因素特征的基因检测难以解读?\nA)确定每个单个基因作用的难度。 C)区分遗传因素和环境因素的难度。\nB)预测不同基因如何相互作用的难度。 D)识别涉及的数百个基因的繁重工作。\n根据题干关键词 multi-factorial traits tricky to interpret定位到第六段第二句和第三句。定位解析定位解析\n定位解析\n定位解析\n第六段第二句和第三句提到，以身高为例，它取决于数百个基因，每个基因对结果的影响都很小，同时还受一系列环境因素的影响。检测可以同时分析多个基因，但很难预测它们将如何共同作用，B项与原文意思一致，故为正确选项。A项原文中未提及，故排除。第六段最后一句提到需要考虑非遗传因素，但这是额外考虑项，而非解读困难的核心原因，核心原因是基因间的相互作用难以预测，C项属于主次混淆，故排除。D项内容文中未提及，故排除。"
+        },
+        {
+          "id": "cet4-2025-12-03-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the passage say about DNA tests to predict personality or talents?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are solid scientific bases for application."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are helpful in finding a romantic match."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They do not look promising at the moment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They do not make any sense at present."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With genetic testing becoming increasingly popular, many people are left wondering exactly how accurate it is. Whether you are taking a DNA test to build your extended DNA family tree, or want precise information on inborn (先天的) health conditions, it is important to understand how accurate genetic tests are, and what information we can rely upon. How accurate DNA tests are relies greatly upon the kind of test being taken, on the specific question you ask, and on how complex the genetics behind a trait (特征) is. For example, tests for traits that depend on a single gene provide much more reliable results, because you can see whether a disease-causing trait is present. Ancestry tests claim to reveal our genetic identities. But saying you are 30 percent East Asian or American hardly reflects your real ancestry. What about using DNA tests to discover distant family members? There are tools to compare one's DNAwith others' to find distant relatives based on their genetic identification. These kinds of applications are generally accurate. It's relatively easy to tell whether two DNA samples belong to close relatives. With distant relatives, results become hazier. Genetic health tests claim to be able to detect certain hereditary (遗传的) diseases, or other health conditions.While certain rare diseases can be easily identified, most potential health conditions cannot be identified by genetic testing alone. The large majority of our traits and diseases also depend upon non-genetic factors, such as lifestyle, the environment, and many others. Genetic tests for multi-factorial traits are often very tricky to interpret. Height, for example, depends on hundreds of genes, each contributing a little to the outcome, together with a bunch of environmental factors. A test can look at many genes at once, but it's difficult to predict how they will play together. Then you should also account for non-genetic factors that are not written in the DNA. Tests that offer to find your perfect romantic match and those claiming to predict personality or talents based on your DNA are pure nonsense. At the moment, the scientific bases for these applications are non-existent or incredibly weak.",
+          "answer": "A",
+          "analysis": "55.关于预测性格或天赋的DNA检测，文章说了什么?\nA)它们是应用的坚实科学基础。 C)目前来看它们前景并不乐观。\nB)它们有助于寻找恋爱对象。 D)目前来看它们没有任何意义。\n根据题干关键词DNA tests to predict personality or talents定位到最后一段。定位解析定位解析\n定位解析\n定位解析\n最后一段提到，那些声称能通过DNA为你找到理想伴侣，以及预测性格或天赋的检测纯属无稽之谈，D项与原文表达的意思一致，故为正确选项。A项和B项与原文意思相矛盾，故排除。原文中提到这种预测纯属无稽之谈，C项的表述语气过弱，未体现原文表达的否定态度，故排除。"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-12-03-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "中国政府十分重视绿色经济的发展。通过加强森林资源保护、加大污染治理力度等一系列措施，许多地区的生态环境得到了显著改善。绿水青山( lucid waters and lush mountains)促进了当地的旅游、健康等产业的发展，创造了可观的经济效益。如今，生态环境与人类社会和谐共存的观念在中国已深入人心。绿色经济的推进不仅能为中国可持续发展做出贡献，也为全球环境保护提供了宝贵经验。·2025年12月四级真题(第三套)· 24",
+      "questions": []
+    }
+  ],
+  "answerKey": {
+    "26": "M",
+    "27": "G",
+    "28": "H",
+    "29": "E",
+    "30": "N",
+    "31": "O",
+    "32": "A",
+    "33": "I",
+    "34": "D",
+    "35": "K",
+    "36": "D",
+    "37": "A",
+    "38": "J",
+    "39": "F",
+    "40": "C",
+    "41": "I",
+    "42": "G",
+    "43": "B",
+    "44": "L",
+    "45": "H",
+    "46": "A",
+    "47": "A",
+    "48": "A",
+    "49": "A",
+    "50": "A",
+    "51": "A",
+    "52": "A",
+    "53": "A",
+    "54": "A",
+    "55": "A"
+  },
+  "answerSummary": "26. M　27. G　28. H　29. E　30. N　31. O　32. A　33. I　34. D　35. K　36. D　37. A　38. J　39. F　40. C　41. I　42. G　43. B　44. L　45. H　46. A　47. A　48. A　49. A　50. A　51. A　52. A　53. A　54. A　55. A"
+}

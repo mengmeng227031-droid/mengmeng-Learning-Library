@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2022-06/03",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2022年6月大学英语四级真题（第3套）",
+  "source": "CET4 · 2022-06 · 第03套",
+  "sessionLabel": "2022年6月",
+  "setLabel": "第3套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose you are going to write a proposal to your school clinic for improving its service. You are to write about its current problems and p",
+  "readingPreview": "",
+  "sections": [
+    {
+      "id": "cet4-2022-06-03-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose you are going to write a proposal to your school clinic for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose you are going to write a proposal to your school clinic for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2022-06-03-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "从前，有个农夫正在地里耕作，突然看见一只兔子飞奔而过，撞在一棵大树上死了。农夫毫不费力就吃到了兔肉，心里非常高兴。他想,“如果总是这样该多好啊!”于是，他不再耕作,每天守候在那棵树旁，等待着能再捡到撞死在树上的兔子。他等呀等，等了一天又一天，田地也荒芜了，却再也没有等到第二只兔子。人们因而都嘲笑他把偶然当成了必然。",
+      "questions": []
+    }
+  ]
+}

@@ -1,0 +1,1734 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2018-06/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2018年6月大学英语四级真题（第2套）",
+  "source": "CET4 · 2018-06 · 第02套",
+  "sessionLabel": "2018年6月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "（30 minutes） Directions: For this part, you are allowed 30minutes to write a short essay on the importance of writing ability and how to dev",
+  "readingPreview": "As Tourists Crowd Out Locals, Venice Faces 'Endangered' List",
+  "sections": [
+    {
+      "id": "cet4-2018-06-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: （30 minutes） Directions: For this part, you are allowed 30minutes to write a short essay on the importance of writing ability and how to develop it. You should write at least 120 words but no more than 180 words. ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________",
+      "writingPrompt": "（30 minutes） Directions: For this part, you are allowed 30minutes to write a short essay on the importance of writing ability and how to develop it. You should write at least 120 words but no more than 180 words. ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________",
+      "questions": []
+    },
+    {
+      "id": "cet4-2018-06-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Annoyed."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Scared."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Confused."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Offended."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It crawled over the woman's hands."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It wound up on the steering wheel."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was killed by the police on the spot."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was covered with large scales."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A study of the fast-food service."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Fast food customer satisfaction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "McDonald's new business strategies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Competition in the fast-food industry."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Customers' higher demands."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The inefficiency of employees."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Increased variety of products."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The rising number of customers."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "International treaties regarding space travel programs."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Legal issues involved in commercial space exploration."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "U.S. government's approval of private space missions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Competition among public and private space companies."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Deliver scientific equipment to the moon."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Approve a new mission to travel into outer space."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Work with federal agencies on space programs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Launch a manned spacecraft to Mars."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is significant."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is promising."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is unpredictable."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is unprofitable."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2018-06-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will bespoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1with a si ngle line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Visiting her family in Thailand."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Showing friends around Phuket."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Swimming around a Thai island."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Lying in the sun on a Thai beach."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She visited a Thai orphanage."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She met a Thai girl's parents."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She learned some Thai words."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She sunbathed on a Thai beach."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "His class will start in a minute."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He has got an incoming phone call."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Someone is knocking at his door."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His phone is running out of power."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is interested in Thai artworks."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is going to open a souvenir shop."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He collects things from different countries."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He wants to know more about Thai culture."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Buying some fitness equipment for the new gym."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Opening a gym and becoming personal trainers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Signing up for a weight-loss course."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Trying out a new gym in town."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Professional personal training."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Free exercise for the first week."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A discount for a half-year membership."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Additional benefits for young couples."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The safety of weight-lifting."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The high membership fee."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The renewal of his membership."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The operation of fitness equipment."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She wants her invitation renewed."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She used to do 200 sit-ups every day."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She knows the basics of weight-lifting."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She used to be the gym's personal trainer."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-06-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once.After yo u hear a question, you must choose the best answer from the four choices marked A),B), C) and D) . Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They tend to be nervous during interviews."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They often apply for a number of positions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They worry about the results of their applications."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They search extensively for employers' information."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Get better organized."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Edit their references."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Find better-paid jobs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Analyze the searching process."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Provide their data in detail."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Personalize each application."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Make use of better search engines."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Apply for more promising positions."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "If kids did not like school, real learning would not take place."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "If not forced to go to school, kids would be out in the streets."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "If schools stayed the way they are, parents were sure to protest."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "If teaching failed to improve, kids would stay away from school."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Allow them to play interesting games in class."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Try to stir up their interest in lab experiments."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Let them stay home and learn from their parents."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Design activities they now enjoy doing on holidays."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Allow kids to learn at their own pace."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Encourage kids to learn from each other."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Organize kids into various interest groups."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Take kids out of school to learn at first hand."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is especially popular in Florida and Alaska."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is a major social activity among the young."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is seen almost anywhere and on any occasion."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is even more expressive than the written word."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is located in a big city in Iowa."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is really marvelous to look at."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It offers free dance classes to seniors."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It offers people a chance to socialize."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their state of mind improved."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They became better dancers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They enjoyed better health."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Their relationship strengthened."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-06-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is fun."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is exhausting."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is rhythmical."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-06-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with10 blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a",
+      "passages": [
+        {
+          "paragraphs": [
+            "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings, including offices.",
+            "To this end, Aclima has been  ___33___  with Google's Street View system. Davida Herzl, Aclima's boss, says they have revealed pollution highs on days when San Francisco's transit workers went on strike and the city's  ___34___  were forced to use their cars. Conversely, \"cycle to work\" days have done their job by  ___35___  pollution lows."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "assisted"
+        },
+        {
+          "label": "B",
+          "word": "collaborating"
+        },
+        {
+          "label": "C",
+          "word": "consequence"
+        },
+        {
+          "label": "D",
+          "word": "consumers"
+        },
+        {
+          "label": "E",
+          "word": "creating"
+        },
+        {
+          "label": "F",
+          "word": "detail"
+        },
+        {
+          "label": "G",
+          "word": "domestic"
+        },
+        {
+          "label": "H",
+          "word": "frequently"
+        },
+        {
+          "label": "I",
+          "word": "inhabitants"
+        },
+        {
+          "label": "J",
+          "word": "innovation"
+        },
+        {
+          "label": "K",
+          "word": "intended"
+        },
+        {
+          "label": "L",
+          "word": "outdoor"
+        },
+        {
+          "label": "M",
+          "word": "pollutants"
+        },
+        {
+          "label": "N",
+          "word": "restricted"
+        },
+        {
+          "label": "O",
+          "word": "sum"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre. You may not use any of the words in the bank more than once. Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of  ___26___  . Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air  ___27___  to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a ___28___  . All of which, combined with California's reputation as the home of technological ___29___  , makes the place ideal for developing and testing systems designed to monitor pollution in  ___30___  . And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are  ___31___  to yield minute-to-minute maps of  ___32___  air pollution. Such stations will also be able to keep an eye on what is happening inside buildings,",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2018-06-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "As Tourists Crowd Out Locals, Venice Faces 'Endangered' List",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "On a recent fall morning, a large crowd blocked the steps at one of Venice's main tourist sites, the Rialto Bridge. The Rialto Bridge is one of the four bridges spanning the Grand Canal. It is the oldest bridge across the canal, and was the dividing line between the districts of San Marco and San Polo. But on this day, there was a twist: it was filled with Venetians, not tourists."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "\"People are cheering and holding their carts in the air,\" says Giovanni Giorgio, who helped organize the march with a grass-roots organization called Generazione '90. The carts he refers to are small shopping carts—the symbol of a true Venetian. \"It started as a joke,\" he says with a laugh. \"The idea was to put blades on the wheels! You know? Like Ben Hur. Precisely like that, you just go around and run people down.\""
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Venice is one of the hottest tourist destinations in the world. But that's a problem. Up to 90,000 tourists crowd its streets and canals every day—far outnumbering the 55,000 permanent residents. The tourist increase is one key reason the city's population is down from 175,000 in the 1950s. The outnumbered Venetians have been steadily fleeing. And those who stick around are tired of living in a place where they can't even get to the market without swimming through a sea of picture-snapping tourists. Imagine, navigating through 50,000 people while on the way to school or to work."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Laura Chigi, a grandmother at the march, says the local and national governments have failed to do anything about the crowds for decades, because they're only interested in tourism—the primary industry in Venice, worth more than $3 billion in 2015. \"Venice is a cash cow,\" she says, \"and everyone wants a piece.\""
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Just beyond St. Mark's Square, a cruise ship passes, one of hundreds every year that appear over their medieval (中世纪的) surroundings. Their massive wake creates waves at the bottom of the sea, weakening the foundations of the centuries-old buildings themselves. \"Every time I see a cruise ship, I feel sad,\" Chigi says. \"You see the mud it drags; the destruction it leaves in its wake? That hurts the ancient wooden poles holding up the city underwater. One day we'll see Venice break down.\""
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "For a time, UNESCO, the cultural wing of the United Nations, seemed to agree. Two years ago, it put Italy on notice, saying the government was not protecting Venice. UNESCO considers the entire city a World Heritage Site, a great honor that means Venice, at the cultural level, belongs to all of the world's people. In 2014, UNESCO gave Italy two years to manage Venice's flourishing tourism or the city would be placed on another list—World Heritage In Danger, joining such sites as Aleppo and Palmyra, destroyed by the war in Syria."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Venice's deadline passed with barely a murmur (嘟哝) this summer, just as UNESCO was meeting in Istanbul. Only one representative, Jad Tabet from Lebanon, tried to raise the issue. \"For several years, the situation of heritage in Venice has been worsening, and it has now reached a dramatic situation,\" Tabet told UNESCO. \"We have to act quickly—there is not a moment to waste.\""
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "But UNESCO didn't even hold a vote. \"It's been postponed until 2017,\" says Anna Somers, the founder and CEO of The Art Newspaper and the former head of Venice in Peril, a group devoted to restoring Venetian art. She says the main reason the U.N. cultural organization didn't vote to declare Venice a World Heritage Site In Danger is because UNESCO has become \"intensely politicized. There would have been some back-room negotiations.\""
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Italy boasts more UNESCO World Heritage Sites than any other country in the world, granting it considerable power and influence within the organization. The former head of the UNESCO World Heritage Centre, which oversees heritage sites, is Francesco Bandarin, a Venetian who now serves as UNESCO's assistant director-general for culture."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Earlier this year, Italy signed an accord with UNESCO to establish a task force of police art detectives and archaeologists (考古学家) to protect cultural heritage from natural disasters and terror groups, such as ISIS. The accord underlined Italy's global reputation as a good steward of art and culture."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "But adding Venice to the UNESCO endangered list—which is dominated by sites in developing and conflict-ridden countries—would be an international embarrassment, and could even hurt Italy's profitable tourism industry. The Italian Culture Ministry says it is unaware of any government efforts to pressure UNESCO. As for the organization itself, it declined a request for an interview."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "The city's current mayor, Luigi Brugnaro, has ridiculed UNESCO and told it to mind its own business, while continuing to support the cruise ship industry, which employs 5,000 Venice residents."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "As for Venetians, they're beyond frustrated and hoping for a solution soon. \"It's a nightmare for me. Some situations are really difficult with tourists around,\" says Giorgio as he navigates around a swelling crowd at the Rialto Bridge. \"There are just so many of them. They never know where they are going, and do not walk in an orderly manner. Navigating the streets can be exhausting.\""
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "Then it hits him: This crowd isn't made up of tourists. They're Venetians. Giorgio says he's never experienced the Rialto Bridge this way in all his 22 years. \"For once, we are the ones who are blocking the traffic,\" he says delightedly. \"It feels unreal. It feels like we're some form of endangered species. It's just nice. The feeling is just pure.\" But, he worries, if tourism isn't managed and his fellow locals continue to move to the mainland, his generation might be the last who can call themselves native Venetians."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. The passing cruise ships will undermine the foundations of the ancient buildings in Venice.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. The Italian government has just reached an agreement with UNESCO to take measures to protect its cultural heritage.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. The heritage situation in Venice has been deteriorating in the past few years.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. The decrease in the number of permanent residents in Venice is mainly due to the increase of tourists.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. If tourism gets out of control, native Venetians may desert the city altogether one day.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. UNESCO urged the Italian government to undertake its responsibility to protect Venice.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. The participants in the Venetian march used shopping carts to show they were 100% local residents.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Ignoring UNESCO's warning, the mayor of Venice maintains his support of the city's tourism industry.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. One woman says that for decades the Italian government and local authorities have only focused on the revenues from tourism.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-06-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. UNESCO has not yet decided to put Venice on the list of World Heritage Sites In Danger.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-06-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Questions 46 and 50 are based on the following passage.",
+            "Living in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.",
+            "Explaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.",
+            "With a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. According to one study, what do green spaces do to people? A.Improve their work efficiency. B.Add to their sustained happiness. C.Help them build a positive attitude towards life. D.Lessen their concerns about material well-being.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nLiving in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.\n\nExplaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.\n\nWith a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+        },
+        {
+          "id": "cet4-2018-06-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What does Dr. White say people usually do to make themselves happier? A.Earn more money. B.Settle in an urban area. C.Gain fame and popularity. D.Live in a green environment.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nLiving in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.\n\nExplaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.\n\nWith a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+        },
+        {
+          "id": "cet4-2018-06-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What does Dr. White try to find out about living in a greener urban area? A.How it affects different people. B.How strong its positive effect is. C.How long its positive effect lasts. D.How it benefits people physically.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nLiving in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.\n\nExplaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.\n\nWith a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+        },
+        {
+          "id": "cet4-2018-06-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What did Dr. White's research reveal about people living in a green environment? A.Their stress was more apparent than real. B.Their decisions required less deliberation. C.Their memories were greatly strengthened. D.Their communication with others improved.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nLiving in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.\n\nExplaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.\n\nWith a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+        },
+        {
+          "id": "cet4-2018-06-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. According to Dr. White, what should the government do to build more green spaces in cities? A.Find financial support. B.Improve urban planning. C.Involve local residents in the effort. D.Raise public awareness of the issue.Passage Two",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nLiving in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\" Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.\n\nExplaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.\n\nWith a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-06-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.",
+            "Stretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.",
+            "Each ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-06-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the passage say about the three Olympic class ships? A.They performed marvellously on the sea. B.They could all break the ice in their way. C.They all experienced terrible misfortunes. D.They were models of modern engineering.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.\n\nStretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.\n\nEach ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+        },
+        {
+          "id": "cet4-2018-06-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What did White Star Line have in mind when it purchased the three ships? A.Their capacity of sailing across all waters. B.The utmost comfort passengers could enjoy. C.Their ability to survive disasters of any kind. D.The long voyages they were able to undertake.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.\n\nStretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.\n\nEach ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+        },
+        {
+          "id": "cet4-2018-06-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What is said about the fourth stack of the ships? A.It was a mere piece of decoration. B.It was the work of a famous artist. C.It was designed to let out extra smoke. D.It was easily identifiable from afar.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.\n\nStretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.\n\nEach ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+        },
+        {
+          "id": "cet4-2018-06-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What might have led to the tragic end of the Titanic and the Britannic? A.Their unscientific designs. B.Their captains' misjudgment. C.The assumption that they were built with the latest technology. D.The belief that they could never sink with a double-layer body.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.\n\nStretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.\n\nEach ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+        },
+        {
+          "id": "cet4-2018-06-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What happened to the ship Olympic in the end? A.She was used to carry troops. B.She was sunk in World War I. C.She was converted into a hospital ship. D.She was retired after her naval service.",
+          "paragraphs": [],
+          "choices": [],
+          "collectible": true,
+          "sharedPassage": "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先 进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates. The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.\n\nStretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.\n\nEach ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end. The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-06-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "公交车曾是中国人出行的主要交通工具。近年来，由于私家车数量不断增多，城市的交通问题越来越严重。许多城市为了鼓励更多人乘坐公交车出行，一直在努力改善公交车的服务质量。车辆的设施不断更新，车速也有了显著提高。然而，公交车的票价却依然相当低廉。现在，在大多数城市，许多当地老年市民都可以免费乘坐公交车。",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2018-06-02.mp3",
+    "duration": "23:50",
+    "note": ""
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2018-06/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    }
+  ]
+}

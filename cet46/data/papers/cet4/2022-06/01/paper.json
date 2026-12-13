@@ -1,0 +1,1915 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2022-06/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2022年6月大学英语四级真题（第1套）",
+  "source": "CET4 · 2022-06 · 第01套",
+  "sessionLabel": "2022年6月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose you are going to write a proposal to your school library for improving its service. You are to write about its current problems and ",
+  "readingPreview": "How to determine if a company is a good fit for you",
+  "sections": [
+    {
+      "id": "cet4-2022-06-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose you are going to write a proposal to your school library for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 11.Q words but no more than且设words.",
+      "writingPrompt": "Suppose you are going to write a proposal to your school library for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 11.Q words but no more than且设words.",
+      "questions": [],
+      "writingSample": "A Proposal on Improving Library Service\n\n[11 The school library is an important resource for university study. [1 1 介绍图书馆的重要作用。\n\nMaking full use of the academic resources in the library can benefit\n\ncollege students a lo t.【2】However, it fails to meet the demands of students 【2】使用However转折引出图书\n\nin several aspects. It is high time to improve library service.\t馆的不足。\n\n【3】One of students5 complaints is insufficient support from librarians, 【3】介绍图书馆管理员在解决学\n\nespecially when IT support is needed.【4】Therefore, relevant training\t生问题方面尚需改进，并在\n\ncourses should be offered so that librarians can provide better and timely\t【4】中提出培训的解决方案。\n\nhelp. [51 The second aspect is about the opening hours of our library, from 【5】介绍图书馆开放时间不能满\n\n8：00 am to 10：00 pm, which many students think is too short in times of\t足学生需求的问题。\n\nfinal exams and while preparing for the postgraduate entrance exam.\n\n[61 So I suggest that opening hours be extended from 6：00 am to l l ：30 pm 1 6 1 提出延长开放时间的建议。\n\nwith help of student volunteers.\n\n[7 1 With the above suggestions taken into consideration, I believe, [ 7 ] 总结全文，表达期望。\n\nstudents5 satisfaction will climb, school library will embrace new development\n\nand our university will have a brighter future.\n\nlounge areas 休闲区\t；open around the clock 24 小时开馆\n\nreserve a seat预约座位\t；database use数据库使用\n\nelectronic resources 电子资源\t；self-service machines自助（借还书、查询）机\n\ntemporary closure 临时闭馆\t；photocopied articles 影印文档\n\nlost and damaged books 书籍损毁\t；academic services学术活动服务\n\nlocker储物柜\t; inter-library loans 馆际互借\n\nPart H\tListening Comprehension"
+    },
+    {
+      "id": "cet4-2022-06-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It studied the effects of exercise on sleep."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Its participants came from various walks of life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Its findings confirmed those of previous stud比S."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It ran for as long as some thirty years"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "D",
+          "analysis": "1. What do we learn about the new study from the 2. What is the scientists, recommendation?"
+        },
+        {
+          "id": "cet4-2022-06-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Eating more vegetables instead of meats."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Drinking water instead of beverages with added sugar"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Consuming more energy drinks and sports drinks"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Forming the habit of exercising regularly."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2022-06-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He asked them about his lost paintings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He knew the owner of two missing paintings."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He left his paintings at a highway rest stop"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He found two 17th-century oil paintings"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "D",
+          "analysis": "3. What did German police say about a 64-year-old man? 油画。\nD）【精析】细节推断题。新闻开头提到，德国警方于 4. What is the art expert's conclusion about the two\n周五发出呼吁，征求有关两幅17 世纪的油画可能 framed paintings?\n的所有者的信息。一名64 岁的男子上个月在高速 B）【精析】事实细节题。新闻中提到，警方称,一名艺\n公路休息站的垃圾堆中发现了这两幅画作。由此 术专家经初步评估得出结论，这两幅镶框画是原\n推断，这位6 4 岁的男子发现了两幅1 7 世纪的 作。因此,答案为B）。\nQuestions 5 to 7 are based on the news report you have just heard.\n(5) A four-year-old girl has walked eight kilometers through a snowy forest to seek help for her sick\ngrandmother who later died of a heart attack. The young girl braved the threat of bears, wolves and\n2022.6/ 2 (第 1 套)\ntemperatures far below freezing. She made the journey through a remote region in Siberia after waking up to\nfind her grandmother motionless.\nNamed locally as Karla, she lives alone with her elderly grandmother and her blind grandfather. (6)As a\nresult, the girl's mother is facing a criminal case. She "
+        },
+        {
+          "id": "cet4-2022-06-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are imitations."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are originals."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were stolen by an Italian boy"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They came from the same artist."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "analysis": "4 . 第四句句子较长,需要理清逻辑关系,还要注意时态由第一段的一般过去时\nthe example of the peasant, 转换为一般现在时。分析主干，可以用so. . .th at结构翻译,后面两个分句\nmaking their children suffer a 用现在分词短语作状语的形式进行处理。“搞得孩子苦不堪言”可以翻译为\nlot yet seeing no academic making their children suffer a lot,其中“苦不堪言”为成语，汉语中的成语或\nprogress. Should these parents 四字格结构是翻译的一大难点，通常是译出其基本意义即可。\nwake up to this problem and let 5 . 第五句用设问句指出对孩子“拔苗助长”的家长应该如何做。根据本句的句\ntheir children grow up in a 子类型，将情态动词should置于句首，用并列连词and连接谓语动词，即\nnatural way? wake up to this problem and let their children grow in a natural way0\n话题词汇\nin ancient times 在古时候 ：farmland 农田\nrack one?s brains 绞尽脑汁 ；turn out结果是\nhit upon an idea想出一个主意 ：shrivel up 枯萎\nwith great satisfaction 心满意足 : moral寓意\n2022.6/ 14 （第 1 套）"
+        },
+        {
+          "id": "cet4-2022-06-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Look after her grandfather."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Leave the remote cold region."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Save her sick grandmother."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Flee from the threat of bears."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "C",
+          "analysis": "5. What did the four-year-old girl attempt to do? 亲将会面临刑事指控。她被指控把一名未成年人\nC）【精析】事实细节题。新闻开头提到，一个四岁的 留给老人照顾，将其置于危险之中。因此，答案\n女孩步行八千米穿过一片白雪皑皑的森林，为她生 为A）。\n病的祖母寻求帮助。由此可知，这位小女孩是想救 7. What happened to the little girl according to the\n她生病的祖母。 news report?"
+        },
+        {
+          "id": "cet4-2022-06-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She has to face a criminal charge."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She was found lying motionless in the snow."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She searched for her daughter in freezing cold 2022年6月英语四级真题第1套第 1页共10页一"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She works in childcare services."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A",
+          "analysis": "6. What do we learn from the news report about the C）【精析】事实细节题。新闻中提到,虽然女孩正遭\ngirFs mother? 受极寒所带来的影响，但据报道她没有生命危险。\nA）【精析】事实细节题。新闻中提到,那位女孩的母 因此,答案为C）。"
+        },
+        {
+          "id": "cet4-2022-06-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She was found in a forest after three days."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She lay totally unconscious for three days"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She suffered from the effects of severe cold."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She was finally rescued by her relatives"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2022-06-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked AJ, BJ, CJ and DJ. Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She shows a real passion for taking photos"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She has just returned from her hometown."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She comes from the city of Cape Town"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She has a truly amazing appearance."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "C",
+          "analysis": "8. What does the woman say about her new friend 哪里,女士回答是开普敦。因此,答案为C）。\nSusan? ， : 9. What does the woman say about Table Mountain?\nC）【精析】事实细节题。对话开头，女士提到她在微 B）【精析】事实细节题。女士介绍开普敦时提到这座\n信上交了个新朋友名叫苏珊，男士问苏珊的家乡是 城市里有一座俯瞰城市的大山被称为桌山，因为它\n2022. 6 / 3 (第 1 套)\n的顶部是平坦的。因此,答案为B）。 Africa?"
+        },
+        {
+          "id": "cet4-2022-06-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is as famous as Cape Town."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has a flat surface at the top."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is green and free from pollution."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was named by European settlers"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2022-06-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She has British ancestors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She is of mixed blood."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She grew up in India."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She speaks several languages."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "10. What do we learn from the conversation about D）【精析】细节推断题。对话中男士和女士谈到足\nthe woman's friend Susan? 球运动，男士提到南非举办过足球世界杯，于是推\nA）【精析】事实细节题。对话中女士提到苏珊是白 测那里的人肯定经常踢足球。女士认为他们会踢\n人,她的祖先来自英国。因此,答案为A ）。 足球，但足球不像橄榄球那么受欢迎。由此推断,"
+        },
+        {
+          "id": "cet4-2022-06-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is an extremely violent sport"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is becoming a national sport"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is originated in New Zealand."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is more popular than football."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "D",
+          "analysis": "11. What does the woman say about rugby in South 橄榄球在南非比足球更受欢迎。因此,答案为D）。\nQuestions 12 to 15 are based on the conversation you have just heard.\nM ： Hi, Jennifer. I'm really struggling with this semester's workload. Do you have any advice?\nW ： (12)Have you considered making a study guide? It's a tool you can make yourself to take the stress out of\nstudying. Fve been using one since the start of last semester, and it has really helped relieve a lot of study\npressure.\nM： Sounds like just what I need. (13)My main problem is that my study folder is full of notes and worksheets,\nand is badly disorganized. I don't know where to start.\nW ： Okay. Well, the main thing is to have everything in the right place. Whatever you're reviewing, it's\nimportant that it's arranged for your particular needs of that subject? and in the most user-friendly way you\ncan. What kind of learner are you?\nM ： Um, I'm not"
+        },
+        {
+          "id": "cet4-2022-06-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Prepare a study guide."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Consult his advisors."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Go over his notes regularly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Take stress-relief sessions."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A",
+          "analysis": "12. What does the woman advise the man do? 同的学习者，有视觉学习者、逻辑学习者等，她是\nA）【精析】细节推断题。对话开头，男士抱怨这学期 情感学习者,需要从情感上与信息互联来理解内\n的课业让他很痛苦并咨询女士的建议，女士反问 容。因此,答案为B）。\n男士是否考虑过准备一份学习指南，这就是女士 15. What does the woman think the man can do with\n的建议，故答案为A ）。 his notes?"
+        },
+        {
+          "id": "cet4-2022-06-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "His worksheets are terribly messy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He finds the workload too heavy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "His study folder is badly disorganized"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He has difficulty taking notesquickly"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "C",
+          "analysis": "13. What is the biggest problem the man has with his A）【精析】细节推断题。对话中，女士了解到男士是\nstudies? 视觉学习者后，建议他在学习指南中使用彩色编\n© 【精析】事实细节题。对话中男士指出自己的主要 码来整理笔记，或者使用思维导图来展示信息,使\n问题是学习文件夹里塞满了笔记和活页练习题， 其更易懂。接着男士再次转述了女士的意思，并\n而且杂乱无章。因此,答案为C）。 得到了女士的肯定回答。由此可知，女士认为男"
+        },
+        {
+          "id": "cet4-2022-06-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A visual learner"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "An emotional learner."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "An organized learner."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A logical learner."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "B",
+          "analysis": "14. What kind of learner does the woman say she is? 士可以用色彩和图画的形式做笔记。因此，答案\nB）【精析】事实细节题。对话中女士向男士介绍了不 为A ）。"
+        },
+        {
+          "id": "cet4-2022-06-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Arrange them using color and pictures"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Restructure them in a logical way."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Commit them to memory after class."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Organize them into a well-connected story."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2022-06-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages At the end of each passage, you will hear three or four questions.Both the passage and the questions will be spoken only once 2022年6月英语四级真题第1套第2页共10页一 After you hear a question,you must choose the best answer from the four choices marked A), BJ, C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is mainly based on a society's religion."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is interpreted differently in different times."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is a code of conduct based on laws and ethics."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is a moral principle to guide people's behavior"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "D",
+          "analysis": "16. What do we learn from the passage about the 相冲突时，它的应用会导致不良的后果。因此，答\ngolden rule? 案为C）。\nD）【精析】细节推断题。短文开头指出，黄金法则是 18. What does the example of someone breaking the\n一种道德原则，它阐释了你应该以你希望自己被 law serve to show?\n对待的方式对待他人。并举例说明要想得到别人 B）【精析】细节推断题。短文中提到，如果有人违\n的尊重，就必须尊重别人。由此推断，黄金法则是 法,按照黄金法则，我们会不计较，因为我们不想\n指导人们行为的道德原则。因此,答案为D）。 让自己受到惩罚。然而大多数人会选择将法律和"
+        },
+        {
+          "id": "cet4-2022-06-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may lead to misunderstanding despite good intentions"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It assumes that human beings are all good-natured"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It may sometimes produce undesirable outcomes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It fails to consider the complexity of human relationships"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "C",
+          "analysis": "17. What is a notable criticism of the golden rule? 道德准则置于黄金法则之上，这意味着他们会尽\nC）【精析】事实细节题。短文中提到,对黄金法则的 可能地执行黄金法则，只要它不与更重要的概念\n一个值得注意的批评是，当它与法律和道德原则 冲突。因此,答案为B）。\nQuestions 19 to 21 are based on the passage you have just heard.\n(19) Today, many large corporations stress the importance of diversity on their websites, but current\nstatistics show that the typical manager in America still tends to be white and male. Obviously, the desire to\nbring about diversity has not translated into corporate reality.\nWhy useless? (20) A team of researchers from the University of Basel published their new study about\npeople's attitudes towards diversity at work. They found that people have a wide range of opinions concerning\ndiversity. On the one hand, many see value in diversity, which can contribute a variety of perspectives,\nencourage new ideas, and generate innovative solutions. On the other hand, they assum"
+        },
+        {
+          "id": "cet4-2022-06-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The golden rule is often in conflict with certain laws and ethical principles."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The golden rule must sometimes give way to more important principles"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Failure to follow the golden rule may lead to violation of laws and ethics."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Observing the golden rule is the first step to becoming a responsible citizen"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2022-06-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Many of them find it rather difficult to manage."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have not seen as much diversity as desired."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Many of them have an increasingly diversified staff"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have not quite grasped the concept of diversity"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "B",
+          "analysis": "19. What do we learn from the current statistics C） 【精析】事实细节题。短文中提到，巴塞尔大学的\nabout diversity in large corporations? 一组研究人员发表了 一项新研究,该研究与人们\nB）【精析】事实细节题。短文开头提到，许多大公司 对工作中的多元化的态度有关。因此,答案为\n在其网站上强调多元化的重要性，但目前的统计 C）。\n数据显示，美国的经理人仍然大都是白人和男性O 21. What do the findings of the new study show?\n显然,实现多元化的愿望并没有在企业中成为现 A）【精析】细节推断题。短文中提到,当人们参与到\n实。因此,答案为B）。 自己的工作团队中时,他们往往更喜欢与自己相"
+        },
+        {
+          "id": "cet4-2022-06-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Initiatives to achieve diversity in large corporations"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Advantages and disadvantages of a diversified team."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "People's attitudes towards diversity at the workplace"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Innovative ideas and solutions resulting from diversity"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "20. What is the newly published study focused on? 似的团队成员。因此,答案为A）。\n2022.6/ 5 (第 1 套)\nQuestions 22 to 25 are based on the passage you have just heard.\nCommunication can essentially be divided into two categories： the written and the spoken.\n(22-1)How the balance is struck between these two forms of communication- - the point at which one needs\nto be exchanged for another- really depends on individual cultures.\n(22-2) Understanding when it's appropriate to exchange one form for another can be a major key to success\nin international business.\nMany cultures place a much greater value on the spoken word than the American working culture does.\n(23)In parts of the Middle East, you'll find spoken word agreements are seen as seriously binding. A\nperson's word is linked to their honor, so verbal agreements are seen as important, whereas written contracts\nare taken as memos of understanding.\n(24)We"
+        },
+        {
+          "id": "cet4-2022-06-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "People prefer to work with team members similar to themselves."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Employers attach great importance to their corporations' diversity"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Employers differ, from employees in their perspectives on diversity"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Doubts about the practicability of diversity are gradually disappearing"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2022-06-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Choosing the best time for signing a business contract"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Changing one's form of communication from time to time."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Laying equal stress on written and spoken communication."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Using different forms of communication appropriately"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "D",
+          "analysis": "22. What is a major key to success in international 24. What do we learn about the Western working culture?\nbusiness according to the passage? B）【精析】细节推断题。短文中提到,西方的工作文\nD）【精析】细节推断题。短文开头提到，交流可分为 化倾向于高度重视书面文字，这在合同方面更为\n书面交流和口头交流，人们什么时候需要书面或 明显。因此,答案为B）。\n口头交流取决于他们的文化。知道适时将一种形 25. How does a Japanese firm tend to view a written\n式换成另一种形式是在国际业务中取得成功的关 contract?\n键。因此,答案为D ）。 D）【精析】细节推断题。短文中提到，有些文化中，书"
+        },
+        {
+          "id": "cet4-2022-06-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are regarded as seriously binding."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are seldom honored by business partners 2022年6月英语四级真题第1套第3页共10页一"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are taken as memos of understanding."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are to be confirmed in written form."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A",
+          "analysis": "23. What does the passage say about spoken word 面合同条款可能没有严格的约束力,并举例一家\nagreements in some Middle East countries? 日本公司已经签订了一份合同，但他们可能不会\nA）【精析】事实细节题。短文中提到，在中东部分地 被合同的每一个细节所约束，尤其是在后来情况\n区，口头协议被视为具有很强的约束力，一个人的 发生变化的情况下。由此可见，日本公司认为合\n言语与他们的信誉相关，而书面合同则被当作协 同条款可能没有严格的约束力。因此，答案\n议备忘录。因此,答案为A ）。 为D）。\nPart H Reading Comprehension"
+        },
+        {
+          "id": "cet4-2022-06-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has reached the highest level of evolution."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It places a high value on written contracts."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It regards written contracts as unalterable."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has seen a decline in verbal agreements."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2022-06-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Its details cannot be renegotiated."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has to be carried out to the letter."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It strengthens business partnerships."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Its terms may not be strictly binding"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2022-06-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single",
+      "passages": [
+        {
+          "paragraphs": [
+            "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.",
+            "If we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.",
+            "Teeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both blood vessels and nerves. Pain is the only feeling to which the nerves in that layer respond. Whereas people with tooth sensitivity may complain, for example, of tooth pain ____l±__ by heat or cold, the nerves in the inner layer don't sense temperature. Rather, they feel pain, which may be ___J_L with, say, drinking something very cold.",
+            "2022年6月英语四级真题第1套第4页共10页一"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "adult"
+        },
+        {
+          "label": "B",
+          "word": "associated"
+        },
+        {
+          "label": "C",
+          "word": "chew"
+        },
+        {
+          "label": "D",
+          "word": "contains"
+        },
+        {
+          "label": "E",
+          "word": "continue"
+        },
+        {
+          "label": "F",
+          "word": "defense"
+        },
+        {
+          "label": "G",
+          "word": "dental"
+        },
+        {
+          "label": "H",
+          "word": "downward"
+        },
+        {
+          "label": "I",
+          "word": "emotional"
+        },
+        {
+          "label": "J",
+          "word": "implies"
+        },
+        {
+          "label": "K",
+          "word": "mammal"
+        },
+        {
+          "label": "L",
+          "word": "replace"
+        },
+        {
+          "label": "M",
+          "word": "swallow"
+        },
+        {
+          "label": "N",
+          "word": "triggered"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true,
+          "answer": "O",
+          "analysis": "26 . 【考点】动词辨析题。 常识可知,牙齿被磨损得太多之后「下面的”组织\n© 【语法判断】空格前有情态动词could,因此本空应 就会暴露在外面,因此本空应填入含有“下面”意\n填入动词原形。 义的词,由此确定答案为O) underneath0\n【语义判断】空格所在句的意思是:如果它们在任 30. 【考点】动词辨析题。\n何情况下都能 不是更好吗？根据上文可 E) 【语法判断】空格前有情态动词might,因此本空\n知，空格所在句的主语they指的是teeth。结合语 应填入动词原形。\n境、常识以及备选的动词原形可知,本空应填入含 【语义判断】空格所在句的意思是:如果牙齿感觉\n有“咀嚼”意义的动词原形，由此确定答案为 不到疼痛，我们可能会在损害牙齿的情况下\nC) chew0 备选的动词原形中，E) continue和 使用它们。上一句已经说明牙痛是一种\nL) replace不符合句意，而M) swallow\"吞下，咽 保护机制,在感到牙痛时我们就不再使用那颗牙\n下”不是牙齿的功能,因此均可排除。 齿了。本句是一个假设，即如果牙齿感受不到疼"
+        },
+        {
+          "id": "cet4-2022-06-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true,
+          "answer": "G",
+          "analysis": "27 . 【考点】形容词辨析题。 痛，那我们就会“继续”使用牙齿,这样会伤害牙\nG ) 【语法判断】空格前有形容词性物主代词。” ,后 齿。因此，本空应填入含有“继续”意义的动词原\n面是名词discomfort,因此本空应填入形容词 形,由此确定答案为E) continue0\n或名词。 31 . 【考点】形容词辨析题。\n【语义判断】空格所在句的意思是:尽管我们的 A ) 【语法判断】空格前是动名词，空格后是名词\n不舒服，事实证明我们的牙齿如此敏感 teeth,因此空格处应填入形容词或名词来修饰\n是有原因的。由our teeth are so sensitive可知， teeth,和 teeth 一起作 damaging 的宾语。\ndiscomfort指的是“牙齿”不舒服，因此本空应填 【语义判断】空格所在句的意思是:对人类来说，损\n人含有“牙齿”意义的形容词或名词，由此确定答 害 牙齿是一个问题。由常识可知，人的\n案为 G) dental □ 一生总共有乳牙和恒牙两副牙齿。乳牙会被恒牙"
+        },
+        {
+          "id": "cet4-2022-06-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true,
+          "answer": "F",
+          "analysis": "28 . 【考点】名词辨析题。 替换，但是恒牙脱落后不能再生，因此恒牙受损就\nF ) 【语法判断】空格前有不定冠词a ,空格后是名词 比较严重了。恒牙就是成熟的牙，因此，本空应填\nmechanism 0 mechanism 后是th a t引导的定语从 入表达“成熟的”意义的词，由此确定答案为A)\n句，用来修饰先行词mechanism。因此，本空应填 adult o\n入形容词或名词来修饰mechanism o 32 . 【考点】动词辨析题。\n【语义判断】空格所在句的意思是:牙痛是一种 L ) 【语法判断】空格前是情态动词can't,因此本空应\n机制,确保当牙齿受损时,我们会注意到 填入动词原形。\n并采取措施。由此可知，牙痛是一种“防御”机制， 【语义判断】空格所在句的意思是:对人类来说，损\n因此本空应填入含有“防御”意义的名词，由此确 害成熟的牙齿是一个问题,因为我们不能像鳄鱼\n定答案为F) defense。 那样_ _____它们。由常识可知,损坏成熟的牙"
+        },
+        {
+          "id": "cet4-2022-06-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true,
+          "answer": "L",
+          "analysis": "29 . 【考点】语义理解题。 齿是一个问题,因为人类无法自然“替换”成熟的\n0 ) 【语法判断】空格前是名词tissue,空格后是谓语动 牙齿,因此本空应填入含有“替换”意义的动词原\n词is exposed,因此本空应填入一个定语来修饰名 形，由此确定答案为L) replace。\n词 tissue o 33 . 【考点】动词辨析题。\n【语义判断】空格所在句的意思是:牙齿因为被磨 D ) 【语法判断】空格前是句子的主语that layer of\n损得太多而导致 组织暴露在外面。结合 the tooth,空格后是宾语 both blood vessels and\n2022.6/ 7 (第1 套)\nnerves,因此空格处应填入动词的第三人称单数形 可能会抱怨诸如由热或冷 牙痛。由常识\n式作谓语。 可知，对牙齿敏感的人来说,太热或太冷的东西容\n【语义判断】空格所在句的意思是:牙齿包括三层， 易“引起”牙痛，因此本空应填入含有“引起”意义\n只有其中一层一一牙齿最内层— 会感到疼痛， 的动词-ed形式，由此确定答案为N） triggeredo\n因为牙齿那一层________血管和神经。由常识可 备选的动词-ed形式中，B） associated不符合此处\n知，牙齿会感到疼痛是因为“含有”神经，因此本空 语境,而且通常与with连用，因此排除。\n应填入含有“包含，含有”意义的动词，由此确定答 35 . 【考点】语义理解题。"
+        },
+        {
+          "id": "cet4-2022-06-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true,
+          "answer": "N",
+          "analysis": "34 . 【考点】动词辨析题。 w ith,因此本空应填入一个词构成短语be\nN）【语法判断】空格前是名词短语tooth pain,空格 ____witho\n后是介词短语 by heat or cold,而 tooth pain 【语义判断】由前一句可知，牙齿内层的神经不会\nby heat or cold 是 complain of 的宾语。 感受到温度，它们感受到的是“与异常温度有关\n由此可知，空格处应填入动词的-ed 形式作pain 的”疼痛。因此，空格处应填入含有“有关”意义的\n的后置定语。 词，由此确定答案为 B） associatedo be associated\n【语义判断】空格所在句的意思是:牙齿敏感的人 with… 意为\"与……有关的”。\n参考译文\n你可能会认为你的牙齿是工具，就像内置的刀叉一样。但如果它们只是工具，为什么它们会感到疼\n痛，如果它们在任何情况下都能咀嚼不是更好吗？尽管我们的牙齿不舒服,事实证明我们的牙齿如此敏\n感是有原因的。牙痛是一种防御机制，确保当牙齿受损时,我们会注意到并采取措施。\n如果我们吃了太热或太冷的东西，或者牙齿因为被磨损得太多而导致下面的组织暴露在外面，所有\n这些都会导致疼痛,然后疼痛使人们不再使用那颗牙齿，以此来多给它一些保护。所以这真的是一种保\n护机制,而非其他。如果牙齿感觉不到疼痛,我们可能会在损害牙齿的情况下继续使用它们,而对人类来"
+        },
+        {
+          "id": "cet4-2022-06-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just ------2.L under any condition? In spite of our ___JJ_ discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a -----2.L_ mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue ____2_2__ is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might ___lQ__ to use them in situations that damage them, and for humans, damaging ___]__l_ teeth is a problem because, unlike crocodiles, we can't ___J_L them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth _______lL both bl",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2022-06-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the ieformation is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "How to determine if a company is a good fit for you",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "On paper, the job seemed perfect for me: The position was completely in line with my degree, the duties and responsib山ties were compatible with my interests, and the office maintained a well-stocked kitchen that would satisfy my every snack desire."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "Sounds like my dream job, right? There was only one small problem: I simply didn't get along with the company culture. They favored a more rigid, closed-door, corporate atmosphere, while I would have preferred something more collaborative and open. They were complete clock watchers, while I would have liked a more flexible schedule. To put it plainly, we just weren't on the same page"
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "When it comes to looking for a new job, you already know that a big part of the interview process involves the company evaluating whether or not you're a good fit for their open role. But, it's important to keep in mind that the employer isn't the only one who needs to identify a good match—you should be looking for that same exact thing Company culture can have a big impact on how you feel about your work, so you want to make sure you sign an offer letter with an organization you're truly excited about"
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "However, figuring out what a company is like before you actually work there can be a bit of a challenge. Luckily, there are a few things you can do to determine whether or not a company is a good fit for you— before you ever sign your name on that dotted line."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "First of all, know what you want. It's hard to make any decisions when you don't really know what you're looking for. So before you can determine whether you and a specific company would be compatible together, it's important to have a solid handle on what exactly you want from your employer. Many of us have an easier time identifying the things that we absolutely don't want. If those are the only things you can think of, don't 2022年6月英语四级真题第1套第5页共10页一 worry! That's still a good place to start"
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Start by writing down the things you didn't like about previous employers, as well as the parts you really valued. There's no wrong answer here—so from big things to small details, write them all down on your list. This will help you immediately identify what you're looking for in an organization, as well as the things you're trying to stay far, far away from."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Make sure to do your research. Now comes the part when you put on your detective hat and do a little digging. The Internet will be your best friend when you're trying to fam山arize yourself with a company's culture before ever walking through their office doors. And where exactly should you look for these culture clues? Start with the most obvious place first: the company's website. Read through their copy and blog. Do they use formal, direct language? Or is it casual, conversational, and maybe even a little humorous? This can be a big indicator of what sort of atmosphere the company is trying to cultivate."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Next, turn your attention toward their social media outlets. Are they sharing photos of their team's Thursday afternoon barbeque or Halloween costume contest? Or are their social media accounts strictly reserved for company-related announcements and product launches?"
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "An industry review website like Glassdoor is another spot to check in order to find some insider information about what you can expect about a company. However, remember to take the reviews you read with a grain of salt-many of them are written by scorned （被鄙视的）employees"
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Finally, you can never fail with personal connections. Send a quick message to a current or previous company employee on Linkedln or by email and ask if they would be willing to have a quick conversation with you about the organization in general. If you get a yes to your request for a chat, you'll be armed with some pretty powerful and helpful information heading into your interview!"
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Learn more by asking questions. You know that part at the end of a job interview when the hiring manager asks if you have any questions, and you just stare across the table blankly with your mouth hanging open? That's the perfect opportunity to speak up and get your burning company culture questions answered! So yes, you can definitely ask your interviewer about what it's like to work for that particular organization. Simple questions like, \"What three words would you use to describe the culture here?\" or \"What's your favorite part about working for this company?\" can reveal a lot about what it's really like behind closed doors."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Prioritize your values. What does my dream company culture look like? Well, I could come and go as I please, as long as I was getting the work done. My boss would genuinely listen to and value all of my ideas arid suggestions. My co-workers would all be friendly with one another, without ever falling into the office gossip trap. The kitchen would have endless options of pizza and cook比s. Oh, and they'd give me two months of paid vacation with a very generous salary 2022年6月英语四级真题第1套第6页共10页一"
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "What are my chances of finding all of those things with one employer? Slim to none— believe me, I've looked. This is why it's so important to know which aspects of a company's culture you value most. Is it an open communication style or a flexible schedule? Focus on the top spots on your priority list, and ensure a potential employer at least checks those boxes. Unfortunately, this is reality, you can't have everything you want but a few are certainly achievable."
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "When you're hunting for a new job, you already know that the employer is trying to decide whether or not you're a good fit for the position. But you should also look at the process through a similar lens. You may not be the one conducting the actual interview, but you're still trying to determine whether or not the company is a good fit for you. 0) Keep these tips in mind to figure out whether you and a potential employer are a perfect match or just a recipe （方案）for disaster. After all, it's a good thing to know before actually accepting an offer"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Clues about the culture of a company can be found on its website. 3 7. It can be difficult to know the real situation in a company until you become part of it.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true,
+          "answer": "G",
+          "analysis": "36 . 【定位】由题干中的Clues about the culture of a 应定位句中的previous employers。题干是对定\ncompany和website定位到文章G）段第四、五句。 位句的概括归纳，故答案为F）。\nG）【精析】细节归纳题。定位句提到,你到底应该去 41 . 【定位】由题干中的At the end of an interview\n哪里寻找这些文化线索呢？首先从最明显的地方 the opportunity 和 urgent questions 定位观J 文章\n开始：公司的网站。题干中的Clues about the K）段第二、三句。\nculture of a company 和 its website 分别对应定位 K）【精析】细节归纳题。定位句指出,你知道在面试\n句中的 these culture clues 和 the company's 结束时，招聘负责人问你有没有什么问题，你只是\nwebsite0 题干是对定位句的概括归纳，故答案 张着嘴茫然地盯着桌子对面吗？这是一个很好的\n为G）。 机会，你可以大声说出自己的想法,让招聘负责人"
+        },
+        {
+          "id": "cet4-2022-06-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true,
+          "answer": "D",
+          "analysis": "37 . 【定位】由题干中的difficulty real situation和 回答你迫切想了解的企业文化的问题！题干中的\nbecame part of it定位到文章D）段第一句。 At the end of an interview 对应定位句中的 at the\nD）【精析】同义转述题。定位句指出,在你实际去某 end of a job interview,题干中的 the opportunity\n个公司工作之前弄清楚该公司是什么样子可能是 to get answers to their urgent questions 对应定位\n个挑战。题干中的difficult对应定位句中的a bit 句中的 the perfect opportunity 和 get your\nof a challenge,题干中的 know the real situation burning company culture questions answered 0 题\nin a company 对应定位句中的 figuring out what a 干是对定位句的概括归纳，故答案为K）。\ncompany is like,题干中的 become part of it 对应 42 . 【定位】由题干中的be clear和what they expect\n定位句中的actually work there。题干是对定位 定位到文章E）段第三句。\n句的同义转述，故答案为D）。 E）【精析】细节归纳题。定位句指出,在你确定自己"
+        },
+        {
+          "id": "cet4-2022-06-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. It is impossible for a job applicant to have every expectation met",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true,
+          "answer": "M",
+          "analysis": "38 . 【定位】由题干中的impossible和have every 和某家公司是否合拍之前,先明确你到底想从雇\nexpectation m et定位到文章M）段第一、二句。 主那里得到什么，这一点很重要。题干中的be\nM）【精析】同义转述题。定位句指出，“我”在一个雇 clear对应定位句中的have a solid handle,题干中\n主那里找到所有这些东西的概率有多大？几乎没 的 what they expect from their future employer\n有— 相信“我”，“我”已经找过了。题干中的 对应定位句中的 what exactly you want from\nimpossible对应定位句中的Slim to none，题干中 your employero题干是对定位句的归纳总结，故\n的 have every expectation met 是对定 位句中 答案为E）。\nfinding all of those things with one employer 的 43 . 【定位】由题干中的read with a critical eye定位\n同义转述,题干中的a job applicant对应定位句中 到文章D段第二句。\n的I。题干是对定位句的同义转述，故答案为M）。 I）【精析】同义转述题。定位句指出,记住要对你读"
+        },
+        {
+          "id": "cet4-2022-06-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Simply by reading its description, the author found the job offered ideal",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true,
+          "answer": "A",
+          "analysis": "39 . 【定位】由题干中的 reading its descriptionthe 到的评论持保留态度一一其中许多都是由被鄙视\njob offered和ideal定位到文章A）段。 的员工写的。题干中的read with a critical eye\nA）【精析】细节归纳题。定位段指出，理论上,这份工 what is written about a company.对应定位句中的\n作对“我”来说似乎很完美。题干中的reading its take the reviews you read with a grain of salt,故\ndescription对应定位段中的On paper,题干中的 答案为D 。\nthe author found the job offered ideal 对应定位 44 . 【定位】由题干中的Job satisfaction和company\n段中的 the job seemed perfect for me0 题干是对 culture定位到文章C）段最后一句。\n定位段的归纳总结，故答案为A）。 C）【精析】细节辨认题。定位句指出,公司文化会对"
+        },
+        {
+          "id": "cet4-2022-06-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Job applicants are advised to make a written list of their likes and dislikes in their previous employment.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true,
+          "answer": "F",
+          "analysis": "40 . 【定位】由题干中的make a written list Jikes and 你的工作感受产生很大的影响，所以你要确保你\ndislikes 和 previous employment 定位到文章 F）段 是跟真正感兴趣的公司签了聘用函。题干中的\n第一、二句。 Job satisfaction 对应定位句中的 how you feel\nF）【精析】细节归纳题。定位句指出，首先写下你不 about your work ,题干中的 has a lot to do with 对\n喜欢前任雇主的地方，以及你真正看重的部分。 应定位句中的have a big impact OR，题干中的\n这里没有错误的答案— 所以从大事到小细节， company culture在定位句中直接出现，故答案\n把它们都写在你的清单上。题干中的make a 为C）。\nwritten list 对应定位句中的 write them all down 45 . 【定位】由题干中的 A chat、an insider of a\non your list,题干中的 likes and dislikes 对应定位 company 和 useful information 定位到文章 J）段\n句中的 the parts you really valued 和 the things 第二、三句。\nyou didn't like,题干中的 previous employment 对 J）【精析】细节辨认题。定位句指出，通过Linkedln\n2022.6/ 9 （第1 套）\n或电子邮件给该公司的在职员工或离职员工发一 出现,题干中的an insider of a company对应定位\n条简短的信息，询问他们是否愿意和你就该公司 句中的 a current or previous company employee,"
+        },
+        {
+          "id": "cet4-2022-06-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. At the end of an interview, a job applicant should seize the opportunity to get answers to their urgent questions.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. To begin with, job applicants should be clear what they expect from their future employer.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Job applicants should read with a critical eye what is written about a company on the website.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Job satisfaction has a lot to do with company culture.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2022-06-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. A chat with an insider of a company can give job applicants very useful information when they prepare for an interview.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2022-06-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), BJ, C) and D) You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace —it is far more compatible for people with busy schedules.",
+            "2022年6月英语四级真题第1套第7页共10页一 But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.",
+            "First of all, students lack the desire to learn, and they simply complete the订 assignments to receive credit for a passing grade rather than genuinely engage with the course material.",
+            "As online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and the订students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through ema仆 which is often impersonal. It is nearly impossible for students to build a relationship with their professor.",
+            "There is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What does the author say about students enrolled in online classes?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They can access course materials easily. They are made convenient to mark."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are unmotivated to learn. They are meant to fac山tate interaction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They can learn at their own pace. They are based on easily accessible material."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They rarely fulfil the course requirements. 4 7. What does the author think of online course assignments? They are given to accommodate students'needs."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace —it is far more compatible for people with busy schedules.\n\n2022年6月英语四级真题第1套第7页共10页一 But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.\n\nFirst of all, students lack the desire to learn, and they simply complete the订 assignments to receive credit for a passing grade rather than genuinely engage with the course material.\n\nAs online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and the订students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through ema仆 which is often impersonal. It is nearly impossible for students to build a relationship with their professor.\n\nThere is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education.",
+          "answer": "B",
+          "analysis": "46 . 【定位】由题干中的students enrolled in online 动,故排除B）。第四段第一句提到大多数作业都\nclasses定位到第二、三段。 很简短，但并没有提到它们都基于易于获取的材\nB）【精析】细节辨认题。第二段起到承上启下的作 料,故排除C ）。D ）根据第四段第二句中的\n用。第三段指出,学生缺乏学习的欲望，他们只是 accommodate设置干扰，文中指的是把课后作业\n简单地完成作业以获得及格的分数，而没有真正 设计得便于评分以容纳大量的学生,而不是为了\n参与到课程学习中。故正确答案为B）。 满足学生的需求,故排除D）。\n【避错】A）是根据第三段最后提到的the course 48 . 【定位】由题干中的one disadvantage of online\nmaterial设置的干扰，但是该句说的是“学生不能 classes定位到第五段第一句。\n真正参与到课程学习中”，并没有提及学生是否可 D）【精析】细节辨认题。定位句提到,也许参与在线\n以轻松获得课程材料，故排除A）。C）是根据第一 课程的最大缺点是教师和学生之间缺乏面对面的\n段第二句提到的 students to learn... at their own 互动。第六段进一步指出，学生之间的互动也很\npace设置的干扰项,但这是人们宣传的在线课程 少，学生很难创建学习小组并与同龄人建立关系。\n的优点，而不是作者的观点，故排除C）。第二段 故正确答案为D）。\n提到,作者意识到在线课程只是满足课程要求的 【避错】第五段第二、三句提到在线课程的时间问"
+        },
+        {
+          "id": "cet4-2022-06-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What does the author say is one disadvantage of online classes?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are frequently scheduled at irregular times"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They make professors'offices much less accessible."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They tend to increase professors'burden of responding to students'emails"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They provide little chance for students to build relationships with each other. 2022年6月英语四级真题第1套第8页共10页一"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace —it is far more compatible for people with busy schedules.\n\n2022年6月英语四级真题第1套第7页共10页一 But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.\n\nFirst of all, students lack the desire to learn, and they simply complete the订 assignments to receive credit for a passing grade rather than genuinely engage with the course material.\n\nAs online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and the订students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through ema仆 which is often impersonal. It is nearly impossible for students to build a relationship with their professor.\n\nThere is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+        },
+        {
+          "id": "cet4-2022-06-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What problem may arise if classes go online?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "More students may find it easy to be absent from them."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Teachers will worry about poor internet connections."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Some students may have difficulty attending them"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Schools with limited resources will be at a disadvantage."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace —it is far more compatible for people with busy schedules.\n\n2022年6月英语四级真题第1套第7页共10页一 But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.\n\nFirst of all, students lack the desire to learn, and they simply complete the订 assignments to receive credit for a passing grade rather than genuinely engage with the course material.\n\nAs online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and the订students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through ema仆 which is often impersonal. It is nearly impossible for students to build a relationship with their professor.\n\nThere is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+        },
+        {
+          "id": "cet4-2022-06-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What does the author think constitutes a key part of genuine education?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Acquisition of useful knowledge."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Training of real-life skills on campus."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Development of students' personalities."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Cultivation of analytical thinking ab山ty"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace —it is far more compatible for people with busy schedules.\n\n2022年6月英语四级真题第1套第7页共10页一 But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.\n\nFirst of all, students lack the desire to learn, and they simply complete the订 assignments to receive credit for a passing grade rather than genuinely engage with the course material.\n\nAs online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and the订students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through ema仆 which is often impersonal. It is nearly impossible for students to build a relationship with their professor.\n\nThere is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2022-06-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.",
+            "The anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2022-06-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the author think open debate can do?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Help the public to better understand science."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Clear up confusion in the scientific community."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Settle disputes between universities and government agencies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Prevent information from being used incorrectly by the public"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.\n\nThe anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一",
+          "answer": "A",
+          "analysis": "51 . 【定位】由题干中的open debate定位到第一段第 的辩论发生在哪里，公众都可以接触到，故答案\n四句。 为C）。\nA）【精析】细节辨认题。定位句指出，当任何领域的 【避错】第三段第二句提到,参加会议并讨论科学\n辩论走出了大学和政府机构的大厅时，信息就有 问题的日子一去不复返了，这并不是指那样的日\n可能被误用，导致公共混乱。然而,公开辩论也可 子已经过时了，而且这也不是作者认为专家的焦\n以促进科学界和公众之间的交流。由此可知，公 虑放错地方的原因，故排除A）。第三段第二句提\n开辩论可以帮助公众更好地理解科学，故答案 至U,那些会议不够多样化，并没有提及科学家和公\n为A）。 众可以讨论各种各样的话题，故排除B）。文中没\n【避错】定位句提到，当辩论地点不局限于大学和 有提到科学家应该如何发表观点的问题，而且\n政府机构的大厅时，信息就有可能被误用,导致公 whatever way they like 过于绝对,故排除 D）。\n. 共混乱，而不是消除混乱,故排除B）。定位句只 54 . 【定位】由题干中的scientistspublic debate和题\n提到了辩论的地点不局限于大学和政府机构的大 文同序原则定位到第四段首句。\n厅，没有提及解决大学与政府机构之间的纠纷，故 B）【精析】推理判断题。定位句提到,对许多科学家\n来说，公开辩论是一个新的领域，它可能感觉像是"
+        },
+        {
+          "id": "cet4-2022-06-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. Why did a recent debate published in The New York Times arouse concerns among experts?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It might hinder the progress in medical research."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It might breed public distrust in modem medicine"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It might add to the difficulty of getting research funds"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It might prevent medical scientists reaching consensus.、"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.\n\nThe anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一",
+          "answer": "B",
+          "analysis": "52 . 【定位】由题干中的The New York Times和\n辩论，故答案为B）。\narouse concerns 定位到第二段。\n【避错】文中没有提及建议科学家对公开辩论进行\nB）【精析】推理判断题。第二段首句介绍这场辩论，\n更多讨论,故排除A）。定位句提到,公开辩论感觉\n第三句提到一些专家的担心:这种公开的猜测可\n像是一个没有什么限制或规则的地方，但这并不\n能会导致人们认为,细节上的分歧意味着对现代 是让科学家制订新的规则或将其限制到合理的程\n医学的安全性和效率缺乏足够的科学共识。由此 度,故排除C）和D）。\n可以推断，这会引起公众对现代医学不信任，故答 55 . 【定位】由题干中的the last paragraph定位到最\n案为B）o 后~^段。\n【避错】第二段前两句说明了这场辩论讨论的问 O 【精析】推理判断题。最后一段第二句提到，如果\n题，并没有提及这场辩论会阻碍医学进展，故排除 公众要理解科学是一个正大光明的自我纠正的过"
+        },
+        {
+          "id": "cet4-2022-06-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. Why does the author say some experts'anxiety seems misplaced?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Debating scientific issues at a conference is now old-fashioned."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Diverse topics can be debated by both scientists and the public"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Debates about science are accessible to the public anyway."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Scientists can voice their opinions whatever way they like"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.\n\nThe anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一",
+          "answer": "C",
+          "analysis": "53 . 【定位】由题干中的some experts' anxiety和 定不变的事实的观点,不是表达科学通过教材传\nmisplaced定位到第三段。 播或者科学是事实和既定规则的集合,故排除A）\nC）【精析】细节辨认题。第三段首句指出，这种焦虑 和D）。最后一段第三句指出，科学的有效性受到\n似乎放错了地方。末句指出，如今，无论有关科学 攻击,B）与文章意思相反，故排除。\n二参考译文\n在互联网时代，没有私人辩论这•回事。但那对科学有害吗？ 一些科学家对此表示担忧。（51）当任何\n领域的辩论走出了大学和政府机构的大厅时,信息就有可能被误用,导致公共混乱;然而,公开辩论也可\n以促进科学界和公众之间的交流。最近关于科学研究、健康和政策的公开辩论引起了公众更多的关注,\n并鼓励更多人发出不同的声音。如果这一趋势促使科学家更快地就我们问题的最佳解决方案达成一\n致一一同时帮助公众更清楚地观察科学论述的过程— 那么这对每个人都有好处，包括科学家自己。\n2022.6/ 13 （第 1 套）\n(52)最近发表在《纽约时报》上的一场辩论讨论了药物应该以多快的速度开发和生产的问题。辩论调\n查和考虑了诸如产品安全性和公众的看法等问题。但一些专家担心,这种公开的猜测可能会导致人们认\n为，细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识。"
+        },
+        {
+          "id": "cet4-2022-06-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What does the author suggest scientists do about public debate?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Have more discussions about it."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Embrace it with open arms."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Formulate new rules for it."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Restrain it to a rational degree."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.\n\nThe anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一"
+        },
+        {
+          "id": "cet4-2022-06-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the author say about science in the last paragraph?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is transmitted through textbooks"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is what proves valid and true to life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is a dynamic and self-improving process"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is a collection of facts and established rules."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.\n\nThe anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all. 2022年6月英语四级真题第1套第9页共10页一"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2022-06-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "从前有个农夫嫌他种的禾苗长得慢，就到地里把禾苗一株株地拔高了一点。回家后他对家人说： “ 今天可真把我累坏了！但我总算让禾苗一下子长高了。”他儿子到地里去一看，禾苗都已死光了。现在有些家长急于让孩子成功，往往步那个农夫的后尘，搞得孩子苦不堪言，却不见孩子学业长进。这样的家长是否该对这个问题有所醒悟，让孩子自然成长呢？。2022年6月英语四级真题第1套第 10页共10页",
+      "questions": []
+    }
+  ],
+  "answerKey": {
+    "1": "D",
+    "3": "D",
+    "5": "C",
+    "6": "A",
+    "8": "C",
+    "10": "A",
+    "11": "D",
+    "12": "A",
+    "13": "C",
+    "14": "B",
+    "16": "D",
+    "17": "C",
+    "19": "B",
+    "20": "A",
+    "22": "D",
+    "23": "A",
+    "26": "O",
+    "27": "G",
+    "28": "F",
+    "29": "L",
+    "34": "N",
+    "36": "G",
+    "37": "D",
+    "38": "M",
+    "39": "A",
+    "40": "F",
+    "46": "B",
+    "47": "A",
+    "51": "A",
+    "52": "B",
+    "53": "C"
+  },
+  "answerSummary": "1. D　3. D　5. C　6. A　8. C　10. A　11. D　12. A　13. C　14. B　16. D　17. C　19. B　20. A　22. D　23. A　26. O　27. G　28. F　29. L　34. N　36. G　37. D　38. M　39. A　40. F　46. B　47. A　51. A　52. B　53. C"
+}

@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2023-06/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2023年6月大学英语四级真题（第2套）",
+  "source": "CET4 · 2023-06 · 第02套",
+  "sessionLabel": "2023年6月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose the student union of your university is organizing an online discussion on interpersonal relationships. You are to write an essay on",
+  "readingPreview": "New Formula One Chief Hopes to Grab Americans' Attention",
+  "sections": [
+    {
+      "id": "cet4-2023-06-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose the student union of your university is organizing an online discussion on interpersonal relationships. You are to write an essay on ways to maintain a warm and friendly relationship with your classmates and on the benefits of such a relationship. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose the student union of your university is organizing an online discussion on interpersonal relationships. You are to write an essay on ways to maintain a warm and friendly relationship with your classmates and on the benefits of such a relationship. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2023-06-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B),C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A man was bitten by a snake."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A man was taken to a hospital."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A man kept a 4-foot snake as a pet."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A man fell off his toilet seat."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Where the snake had been taken."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Whether the snake was infected."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "How the snake was captured."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Who owned the snake."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Taking her trash out in fancy dresses."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Amusing herself by going to ball parties."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Sharing her photos with famous movie stars."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Posting her daughter's photos on social media."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To make herself popular."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To amuse people."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To please her daughter."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To record her achievements."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Eat as much as they want for $10."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Have a chance of winning a $ 100 prize."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Have a meal even if they have no money."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Get a free meal after answering some questions."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was brought up by two staffers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It helped to popularize her restaurant."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It originated from a donation to her staff."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was suggested by some of her customers."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Fifty customers have offered donations."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "More people have been giving than taking."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Many people have come to eat at the restaurant."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Most staffers have received messages of kindness."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2023-06-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is a psychologist."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is a famous writer."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He is a host for a TV program."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He is a primary school teacher."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Why social media accounts vanish without a trace."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Why parents raise their children in different ways."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Why people fail to respond to emails promptly. 2023 年6 月四级真题第2 套 第1 页，共8 页"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Why friends break off contact all of a sudden."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They simply shut themselves down."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They avoid showing their emotions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They scream to get their parents back."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They attempt to ignore the whole situation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They may regard any difference as the end of a relationship."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are on better terms with friends and romantic partners."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They try to express their feelings and thoughts effectively."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They attach more value to their relationships with others."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their price."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Their color."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Their quality."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Their design."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Jeans are a typical American garment."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": ". America makes the best-known brands of jeans."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "America has the best weaving tools in the world."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Jeans are available in a greater variety in America."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are artificial."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are natural."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are unique."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are special."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are for casual wearing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are popular with boys."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are much too pricey."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are worth the price."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He desires more in life."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He wants to see it again."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He feels as inspired as other audience members."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He longs to become a superstar himself."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is rather unrealistic."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is extremely artistic."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is somewhat complicated."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is relatively predictable."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are biased against women."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are basically misleading."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are full of shootings."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are too simple."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It can highlight leadership."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It can help connect people."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is a means to inspire creative thinking."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is an intuitive way to solidify friendship."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Allow them to recite data points."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make them more open to learning."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Enable them to remember the main idea."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Stimulate them to engage in discussions."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Inspire listeners' imagination."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Enrich their own experience."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Convey fundamental values."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Explain insightful ideas."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Immigrants outnumber U.S.-born Americans."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Immigrants have been contributing to the U.S."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Another wave of immigrants is hitting the U.S."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The number of immigrants to the U.S. is declining."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "More of them expect their children to succeed in business."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have fewer chances to be hired by U.S. companies. 2023 年6 月四级真题第2 套 第2 页，共8 页"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They have founded most Fortune 500 companies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "More of them are successful business people."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They have higher installment loan debt than native-born Americans."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Nineteen percent of them borrow money from friends and family."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Their level of debt is lower than that of native-born Americans."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Thirty-four percent of them use credit for their daily purchases."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Keep their traditional values and old habits."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Find employment in competitive businesses."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Borrow money from financial institutions."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Collaborate with native-born Americans."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the",
+      "passages": [
+        {
+          "paragraphs": [
+            "words in the bank more than once.",
+            "Morocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.",
+            "The Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.",
+            "Morocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.",
+            "\"The last few years have seen a realization of  ___35___  how competitive solar technologies can be,\" said Michael Taylor, a senior analyst at the International Renewable Energy Agency."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "affordable"
+        },
+        {
+          "label": "B",
+          "word": "ancestor"
+        },
+        {
+          "label": "C",
+          "word": "crucial"
+        },
+        {
+          "label": "D",
+          "word": "depend"
+        },
+        {
+          "label": "E",
+          "word": "initial"
+        },
+        {
+          "label": "F",
+          "word": "insist"
+        },
+        {
+          "label": "G",
+          "word": "just"
+        },
+        {
+          "label": "H",
+          "word": "located"
+        },
+        {
+          "label": "I",
+          "word": "mostly"
+        },
+        {
+          "label": "J",
+          "word": "operating"
+        },
+        {
+          "label": "K",
+          "word": "perhaps"
+        },
+        {
+          "label": "L",
+          "word": "pioneer"
+        },
+        {
+          "label": "M",
+          "word": "potential"
+        },
+        {
+          "label": "N",
+          "word": "rising"
+        },
+        {
+          "label": "O",
+          "word": "scheduled"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nMorocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is  ___26___  in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's ___27___  to be completed soon.\n\nMorocco's current energy comes  ___28___  from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy  ___29___  at an annual rate of 7 percent, the new solar plant could be a  ___30___  part of that goal. \"This makes Morocco a big  ___31___  in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that  ___32___  on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor. Experts believe that the Middle East and North Africa have huge  ___33___  for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more ___34___  in the region.\n\n\"The last few years have seen a realizat",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2023-06-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "New Formula One Chief Hopes to Grab Americans' Attention",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "For the past four decades, the leader of Formula One car racing, one of the biggest annual sporting series in the world, was Bernie Ecclestone, a former motorcycle parts dealer who built it into an international presence essentially on his own."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "A skilled backroom operator who speaks without a filter, Ecclestone said often that in his opinion, the sport was at its best when he was allowed to act as \"a dictator.”"
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Yet now the dictator is gone. After an American company, Liberty Media, acquired the Formula One competition recently, Chase Carey—a former executive with Fox Broadcasting Company and DirecTV who by his own admission is not a fierce racing fan—was named to replace Ecclestone and to try to renovate the organization's management, reach and ambition."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Among the goals, Carey said in an interview on Tuesday, is one that just about every global sport seems interested in chasing: increasing interest in the United States. \"People have said we're going to \"Americanize' it,\" Carey said. \"And we're not going to do that totally. But realistically, there are some elements of Americanization that the sport could use.\""
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "While Formula One commands enormous audiences throughout much of the world, many American sports fans know it as that other motorsport, the one that is not Nascar (纳斯卡车赛). Formula One teams race far more technologically advanced vehicles around tracks all over the world-in magnificent events in places like Malaysia, Monaco, Singapore and the United Arab Emirates, and on tradition-rich tracks like Silverstone in England and Monza in Italy too."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "The series has an annual race in Austin, Texas. But within \"a few years,\" Carey said, he plans to bring another to a destination American city, like New York, Los Angeles, Miami or Las Vegas. Carey's ambitious plan is two-fold: first, change the business model of Formula One, which he said was a \"one-man show\" under Ecclestone that had a largely narrow vision when it came to negotiating partnership deals; and second, alter the way fans experience the sport, both in person and remotely, so that connections between the audience and people within the series are easier to make."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Increased digital access for fans, a more behind-the-scenes experience for broadcast viewers and innovation in areas like virtual reality-what is it like to speed around a track inside a Ferrari?-are among the possibilities. \"The sport has clearly been underserved,\" Carey said. \"It doesn't do anything digitally. There's no marketing. It doesn't tell any stories. The goal in this is to make the fans connect to the live experience as much as possible, and the tools you have to do that, we're not using at all.\""
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "The larger question, though, is a familiar one: Is there room for Formula One in the ever-crowded sports landscape of the United States? Opinions vary, particularly because viewing habits among consumers continue to evolve. John Bloom, a professor at Shippensburg University who has studied American sports history, said the biggest challenge for any sport trying to increase its presence in the United States was framing itself in a way that had lasting appeal. \"Sports generally become popular in some way because they establish a narrative,\" Bloom said. \"When I think of motorsports in the U.S., what we all 2023 年6 月四级真题第2 套 第4 页，共8 页 think of is Nascar, and the narrative of Nascar is sort of rural, white, working-class Americans, mostly in the South, connecting with the atmosphere of those races. That's the narrative. When I think of the narrative of Formula One, it's a very different kind of audience.\""
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "That difference, Carey said, is significant. While some might immediately link Formula One to Nascar in terms of American growth, Carey said Formula One's brand research had indicated there was very little crossover; rather, Formula One fans generally cite other so-called elite events, like Wimbledon or the Ryder Cup, as competitions they enjoy. \"Other than they're both cars, the Nascar fan base is a very different fan base,\" Carey said. \"It's a very regional fan base. Formula One is a global, famous brand of stars. These are machines that shock and awe you.\""
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Carey's background is in deal making and innovation. At Fox Broadcasting Company, he was a top advisor for years, known for his skill in helping to lead the launch of the company into sports, as well as the start of Fox News Channel. After going to DirecTV, he positioned the satellite provider as a mainstream option in millions of households."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Now, after Liberty Media paid $4.4 billion to acquire Formula One, he is charged with making the investment pay off. \"I think they can build Formula One in the U.S.,\" said Patrick Crakes, an executive at In Vivo Media Group who spent 25 years at Fox Broadcasting Company before leaving in 2016 as a senior manager at Fox Sports. \"People don't work on their cars anymore. They don't want that connection anymore. It's about technology and pushing the limits. It's about speed, danger and risk. And Formula One has that more than any other racing series.\""
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "That is what hooked Carey, and he said he thought his experience was not unusual. He recalled attending Formula One's Monaco race last year and being overwhelmed by the ceremony leading up to the event, the way the race charmed the city for days ahead of the start. In his mind, it felt like a Super Bowl （超 级碗橄榄球赛)."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "Then, on race day, he watched as the cars rocketed out of a tunnel and went screaming toward a tight turn with the city's harbor and the Mediterranean Sea in the background framing the scene. He was fascinated. \"You can't help but be awed,\" he said, \"and I think that feeling can be translated to the viewer.\""
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "He added: \"The broader sport is a little too inward-looking, and we need to be more open. In some ways, I'm glad to be coming from the outside. The guys who are in the sport forever are sitting there saying: 'We can't do that. We can't do that because it's never been done that way.\"\""
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Chase Carey believes greater use should be made of digital technology to make Formula One more accessible to its fans.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Chase Carey was deeply impressed by the ceremony preceding last year's Monaco race.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. One of Chase Carey's goals is to make Formula One more appealing to Americans.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. A former motorbike parts dealer led Formula One for the past forty years.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Chase Carey thought the audience of Formula One could be made to share his feeling about the race.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Chase Carey used to serve as a top advisor for a major broadcasting company.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Chase Carey intends to make connections easier between the audience and the Formula One racers.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. The new leader of Formula One admitted he was not super interested in car racing.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. People's opinions differ as to whether Formula One can be promoted in the U.S.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Compared with other racing series, Formula One focuses more on speed and involves more danger. 2023 年6 月四级真题第2 套 第5 页，共8 页",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.",
+            "For some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.",
+            "The typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.",
+            "In the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What problem have supermarkets been facing?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are actually on the way to bankruptcy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They have been losing customers and profits."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are forced to use e-commerce strategies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have difficulty adapting to climate change."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.\n\nFor some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.\n\nThe typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.\n\nIn the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        },
+        {
+          "id": "cet4-2023-06-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What does the passage say about the idea of a self-service grocery?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was put forward by King Kullen."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It originated in the United States."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has been under constant debate."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It proves revolutionary even today."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.\n\nFor some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.\n\nThe typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.\n\nIn the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        },
+        {
+          "id": "cet4-2023-06-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What did supermarkets do by adopting the Fordist factory approach?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They modernized traditional groceries in many ways."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They introduced cutting-edge layout of their stores."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They improved the quality of the food they sold. 2023 年6 月四级真题第2 套 第6 页，共8 页"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They revolutionized the distribution of goods."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.\n\nFor some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.\n\nThe typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.\n\nIn the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        },
+        {
+          "id": "cet4-2023-06-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What is the typical supermarket layout intended to do?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Arouse customers' appetite to buy flowers, fruit and vegetables."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Provide customers easy access to items they want to buy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Induce customers to make more unplanned purchases."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Enable customers to have a more enjoyable shopping experience."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.\n\nFor some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.\n\nThe typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.\n\nIn the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        },
+        {
+          "id": "cet4-2023-06-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What have people long feared about supermarkets?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They use tricky strategies to promote their business."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are going to replace the local groceries entirely."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They apply corporate black magic to the goods on display."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They take advantage of the weaknesses of women shoppers."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change. Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.\n\nFor some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.\n\nThe typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.\n\nIn the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.",
+            "With the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.",
+            "But year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.",
+            "But don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.",
+            "The U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. Why did America's traditional school year have a three-month summer vacation?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Students needed to help with farm work."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Students needed time to learn necessary farming skills. 2023 年6 月四级真题第2 套 第7 页，共8 页"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The agricultural society then attached less importance to academics."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "America lagged behind other countries in making a scientific school calendar."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.\n\nWith the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.\n\nBut year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.\n\nBut don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.\n\nThe U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        },
+        {
+          "id": "cet4-2023-06-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What benefit will year-round schooling bring students in addition to improving their learning?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It will help them get back to where their lessons started."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It will enable them to absorb what they have learned."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It will familiarize them with the school environment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It will strengthen their relationship with teachers."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.\n\nWith the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.\n\nBut year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.\n\nBut don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.\n\nThe U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        },
+        {
+          "id": "cet4-2023-06-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What do some childhood development experts believe about the long summer vacation?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It meets students' need to study on their own."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It enables students to learn about the outside world."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It satisfies students' desire to stay longer at home."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It contributes to students' healthy growth."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.\n\nWith the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.\n\nBut year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.\n\nBut don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.\n\nThe U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        },
+        {
+          "id": "cet4-2023-06-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What is the argument against the experts' idea of a long summer vacation?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It does little good to most students."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It benefits few students playing outside."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It leads students to neglect their studies."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It makes students addicted to computer games."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.\n\nWith the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.\n\nBut year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.\n\nBut don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.\n\nThe U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        },
+        {
+          "id": "cet4-2023-06-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the author think of the traditional school year in the U.S. today?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Well-grounded."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Culture-bound."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Outdated."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Welcomed."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.\n\nWith the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.\n\nBut year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.\n\nBut don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.\n\nThe U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "改革开放40 多年以来,中国政府对高等教育越来越重视,高等教育已经进入稳步发展阶段。高校学生总数已接近4,700 万人,位居世界第一。随着我国经济的快速发展,人民生活水平不断提高,越来越多的人渴望接受高等教育。我国高校的数量和学科专业持续增加,招生人数逐年上升,教学质量也在不断改进,为更多年轻人创造了接受高等教育的机会。2023 年6 月四级真题第2 套 第8 页，共8 页",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2023-06-02.mp3",
+    "duration": "25:00",
+    "note": ""
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2023-06/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    }
+  ]
+}

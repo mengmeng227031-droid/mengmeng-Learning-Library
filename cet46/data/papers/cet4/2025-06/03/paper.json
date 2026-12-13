@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2025-06/03",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2025年6月大学英语四级真题（第3套）",
+  "source": "CET4 · 2025-06 · 第03套",
+  "sessionLabel": "2025年6月",
+  "setLabel": "第3套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is organizing a forum on the development of students' cross-cultural communication abilities. You are now to write a",
+  "readingPreview": "“Phantom” Traffic Jams Are Real- And Scientists Know How to Stop Them",
+  "sections": [
+    {
+      "id": "cet4-2025-06-03-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is organizing a forum on the development of students' cross-cultural communication abilities. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is organizing a forum on the development of students' cross-cultural communication abilities. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2025-06-03-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "The human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.",
+            "The findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.",
+            "There are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was because other parts of his brain took over the missing parfs ___34___ tasks. Another study involved people who could smell, despite missing the region in the brain that processes information about smells. Though they are not sure how these individuals ___35___ the ability to smell, scientists believe it is possible that another part of the brain took on that task.",
+            "19 ・2025年6 月四级真题（第三套）・"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "adapt"
+        },
+        {
+          "label": "B",
+          "word": "hardly"
+        },
+        {
+          "label": "C",
+          "word": "indicates"
+        },
+        {
+          "label": "D",
+          "word": "insist"
+        },
+        {
+          "label": "E",
+          "word": "literature"
+        },
+        {
+          "label": "F",
+          "word": "organ"
+        },
+        {
+          "label": "G",
+          "word": "particularly"
+        },
+        {
+          "label": "H",
+          "word": "remaining"
+        },
+        {
+          "label": "I",
+          "word": "responsible"
+        },
+        {
+          "label": "J",
+          "word": "retained"
+        },
+        {
+          "label": "K",
+          "word": "still"
+        },
+        {
+          "label": "L",
+          "word": "strategy"
+        },
+        {
+          "label": "M",
+          "word": "transformed"
+        },
+        {
+          "label": "N",
+          "word": "underlines"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-03-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "more than once.\n\nThe human brain has the ability to constantly form new networks and connections between brain cells. This means the brain has an almost magical ability to change. This characteristic is ___26___ apparent in a new study, focusing on people who underwent a hemispherectomy, a surgical procedure in which half of the brain is removed to treat illness.\n\nThe findings showed that, despite missing half of this critical ___27___ 、participants could function well. This was because the ___28___ half of their brain strengthened. In fact, researchers found that connections一 and thus communication- between parts of different brain networks are actually stronger in people who had hemispherectomies than in people with intact brains. This ___29___ that the brain is able to compensate for loss of certain brain structure.\n\nThere are many other cases in the medical ___30___ that document the brain's amazing ability to ___31___ . For example, a young boy had a significant portion of his brain removed for medical reasons, which included the part of the brain ___32___ for sight. But a few years after his surgery, scientists found that he could ___33___ see. They determined that this was b",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2025-06-03-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "“Phantom” Traffic Jams Are Real- And Scientists Know How to Stop Them",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Traffic jams are a common problem of most big cities, either in developed or in developing countries, but one kind of traffic jams in particular can be especially frustrating. These are generally known as “phantom” traffic jams, in which dense traffic crawls to a halt for no apparent reason at all."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "“When caught in such a traffic jam, it is common for drivers to assume that there must be an accident, or construction or something,said Massachusetts Institute of Technology (MIT) computer science professor Berthold Hom. \"And then you drive and drive and drive... and there isn't anything there.”"
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "The exact cause of these phantom traffic jams has long remained a mystery. But now, new research has found the cause and researchers may have come up with a solution for this frustrating traffic pattern: maintaining equal spacing between cars on the road, rather than driving so closely behind another vehicle that a collision (碰撞)is likely if that vehicle brakes suddenly."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Hom said phantom traffic jams are an emergent property of the flow of vehicles down a highway. A phantom jam begins when a car in dense traffic slows down even slightly, which causes the car behind that vehicle to slow even more- and the slowing action spreads backward through the lane of traffic like a wave, getting worse the farther it spreads. Eventually, the cars far behind are forced to stop completely or risk hitting the slower vehicles ahead- and so the traffic grinds to a halt over nothing, Hom said."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Hom has been working on the problem of phantom traffic jams for years, and he has come up with a solution: By splitting the difference between the cars in front and the cars behind, the spacing of cars in a stream of traffic can act as a damper (抑制)on phantom traffic jams. That is, it can prevent the slow-down effect from being amplified (增强)by the cars that follow behind, he said. In essence, each driver would constantly make adjustments to keep their car roughly halfway between the car in front and the car behind."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Hom calls this method of vehicle spacing bilateral (双边的)control, and he said it could be achieved with relatively simple modifications to the adaptive cruise control that many new cars already have. Adaptive cruise control is a driver assistance technology that sets a maximum speed for vehicles and automatically slows the speed of the car when traffic is sensed in front of the vehicle. The technology is also known as autonomous cruise control. Such modifications, Hom said, could help fight phantom jams within a few years, ・2025年6 月四级真题（第三套）・ 20 maybe decades before an alternative solution, such as networked self^driving cars, becomes a reality on the roads."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Traffic jams are caused by a number of factors, such as roads that are poorly designed or over-capacity, localized factors like city traffic-lighting patterns, and events like accidents and construction. But phantom traffic jams can make all those problems worse, Horn said. And the researchers in the new study have calculated that solving phantom jams could save at least some of the estimated $121 billion per year that traffic jams are estimated to cost the U.S. economy, Hom told Live Science."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "New research by Horn and MIT postdoctoral associate Liang Wang, published in the journal IEEE Transactions on Intelligent Transportation Systems, shows how bilateral control can fight the problem. The researchers made computer models of real-world traffic conditions, showing how a typical U.S. freeway could benefit from cars using bilateral control. That would be in place when human drivers fail to slow down, thus avoiding tailgating (紧足艮)the car in front, Hom said. 4tUnder reasonable conditions today, you might get 1,800 cars per lane per hour throughput (the volume of traffic passing through),he added. \"But with bilateral control, you could almost double that.”"
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "The main alternative to increasing traffic throughput per lane has been to build more lanes and more highways, and putting in new roads is very expensive, he said. \"If we can increase the throughput on major highways, even if ifs only by 50 percent, that would be a big deal,“ Hom said."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "With the help of engineering students at high schools in Maine, Hom and Wang have also built a robot simulation (模寸以)that shows how bilateral control can suppress phantom traffic jams. Increasing the spacing of vehicles dampens the effect of slowdowns by cars in front of a given car, so that the slowing is not worsened until it becomes a phantom jam, the researchers said."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "A video from the project shows a train of autonomous robots running along a track without bilateral control; they eventually back up in phantom jams. But when the robots are switched over to bilateral control (by flashing the lights in the room), each autonomous robot tries to keep itself halfway between the robot in front and the one behind; the phantom jams disappear as a result, Hom said."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Since starting his research on phantom traffic jams, Hom has learned that schools of fish and flocks of birds and bats use similar spacing strategies to avoid hitting each other while swimming or flying in densely packed groups. In particular, studies of millions of bats emerging at dusk from caves in Southeast Asia showed that each bat used a form of bilateral control to reduce the likelihood of collisions with other bats in the densely packed swarm (一 大群)，Hom said."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "Unlike bats, birds and fish, however, humans have difficulty judging distances behind them. To address that weakness, Hom is now working with the car company Toyota to enable a form of bilateral control via modifications to existing adaptive cruise control systems, which use forward-facing sensors to judge the distance to the vehicle ahead. The bilateral control approach would include adding rear-facing sensors to determine the distance to the vehicle following a car."
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "But until those systems become standard, human drivers can help reduce phantom traffic jams simply by not following the car in front so closely. As Hom argues, “There's absolutely no advantage of tailgating the car in front of you.”"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-03-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. The age-long mystery has now been resolved as to how phantom traffic jams are caused.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. It is possible to nearly double the hourly throughput per lane by adopting bilateral control. 21 •2025年6 月四级真题（第三套）・",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. According to Hom, drivers making constant adjustments for equal spacing between cars in a flow of traffic can help reduce phantom traffic jams.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Before systems for bilateral control are installed, drivers should not follow the car in front too closely so as to reduce phantom traffic jams.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Hom said with some simple modifications to the existing equipment in new vehicles, their spacing bilateral control could be accomplished.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Drivers caught up in phantom traffic jams are likely to think an accident has happened or some construction is going on.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Two sets of sensors would be used to help drivers determine the distances between cars.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Solving the problem of phantom jams could save America billions of dollars every year.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. In a phantom traffic jam, the cars in the same lane slow down one after another, creating a wave-like effect.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2025-06-03-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Hom has found that certain creatures use strategies similar to bilateral control to avoid hitting each other while moving in dense crowds.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-03-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.",
+            "Many of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.",
+            "It may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.",
+            "While our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.",
+            "The path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-03-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What do we learn about American society from the first paragraph?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It sees lots of personal income wasted on beauty products."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It considers one's physical appearance very important."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It places a high value on the physical fitness of stars."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It expects every individual to look their very best."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.\n\nMany of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.\n\nIt may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.\n\nWhile our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.\n\nThe path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+        },
+        {
+          "id": "cet4-2025-06-03-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What happens when people strive to look better?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They have to get prepared for resentment and bitter court battles."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are better able to gain attention, love, and personal connection."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They may neglect to cultivate the inner qualities that matter more."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They feel much of their precious time, energy and resources is wasted."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.\n\nMany of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.\n\nIt may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.\n\nWhile our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.\n\nThe path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+        },
+        {
+          "id": "cet4-2025-06-03-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What does the author say about outer beauty?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may be inherited or cultivated."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It may lead to bad as well as good habits."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It may create connection or isolation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It may do as much harm as good."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.\n\nMany of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.\n\nIt may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.\n\nWhile our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.\n\nThe path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+        },
+        {
+          "id": "cet4-2025-06-03-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What brings about spiritual connection?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Meeting of minds."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Attraction at first sight."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Physical chemistry."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Frequent interaction."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.\n\nMany of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.\n\nIt may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.\n\nWhile our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.\n\nThe path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+        },
+        {
+          "id": "cet4-2025-06-03-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What happens when we take the path toward cultivating inner beauty?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "We may find a route toward other people's souls."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "We may be appreciated more by people around us."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "We will meet people who value us for who we are."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "We will be discouraged from revealing our true selves."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Our society places a high value on physical beauty. Americans spend an average of over $722 each year on their appearance. One in ten Americans has tried to look like a star. There 9s nothing wrong with trying to look our best, but excessive focus on physical appearance misses the soulful aspects of what it means to be beautiful. Trying to look like the magazine pictures can take us on a long ride away from what beauty is really about.\n\nMany of us spend far too much time, energy, and money trying to polish an image of what we think will bring attention, love, and connection. In the process, we may fail to attend to ourselves in a way that would move us toward deeper intimacy, fulfillment, and meaning.\n\nIt may sound trite (老生常谈的)，but beauty is only skin deep; ifs not what brings love toward us. Just read about the latest Hollywood starlets whose seeming love turns into resentment and bitter court battles. Outer beauty can be as much of a curse as a blessing. We may develop a habit of being so focused on maintaining a perfect appearance that we never cultivate the inner qualities necessary to sustain and deepen intimacy and connection. As I describe in my book, The Authentic Heart, it is the courage to be authentic that connects us in a deeper way.\n\nWhile our initial attraction may be based, in part, on physical chemistry, it is the meeting of our inner worlds that creates the lasting intimacy and spiritual connection for which we long. If we redirect our attention toward cultivating inner qualities, we might find a magnetic attraction that moves us from something superficial to something that connects us to our depths.\n\nThe path toward cultivating inner beauty is really simple. But what is simple is not always easy. Not everyone will see us and appreciate us as we take the courageous risk to allow ourselves to be seen as we really ・2025年6 月四级真题（第三套）・ 22 are. But if they don't, it is their loss, not ours. Eventually we'll find those compatible souls who appreciate us as we are."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-03-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.",
+            "Plant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.",
+            "Many vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.",
+            "23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.",
+            "However, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2025-06-03-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What can we expect of plant-based meats?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "An increasing interest in their analyses."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "An enormous effort in their promotion."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A huge boost in their consumption."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A noticeable surge in their varieties."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.\n\nPlant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.\n\nMany vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.\n\n23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.\n\nHowever, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+        },
+        {
+          "id": "cet4-2025-06-03-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What do we learn about consumers buying Beyond Burger and Impossible Foods products?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are mostly non-vegetarians."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are mostly animal-rights advocates."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Most of them refrain from eating meat for health reasons."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Most of them eat meatless meat to protect the environment."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.\n\nPlant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.\n\nMany vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.\n\n23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.\n\nHowever, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+        },
+        {
+          "id": "cet4-2025-06-03-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What can we conclude about Impossible Foods, products from Joan Solsman's remark?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They more often appeal to meat-eaters."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They very much resemble animal meat."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Some have become its signature dishes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Most of them are sold as true fake meat."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.\n\nPlant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.\n\nMany vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.\n\n23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.\n\nHowever, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+        },
+        {
+          "id": "cet4-2025-06-03-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. Why can the habit of eating a plant-based diet lead to better health?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It frees people from any known link to cancer."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It provides all the nutrients for staying healthy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It helps maintain normal blood pressure and blood sugar."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It reduces various health risks posed by meat consumption."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.\n\nPlant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.\n\nMany vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.\n\n23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.\n\nHowever, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+        },
+        {
+          "id": "cet4-2025-06-03-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the author recommend we eat at the end of the passage?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Naturally produced foods."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Processed protein substitutes."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Red meats like traditional beef."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "New generations of alternate meat."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Plant-based meats are coming soon to a dinner table near you, but do they deserve a spot on your plate? If you tried a vegetable burger years ago and dismissed it as rubbery and flavorless, ifs a good time to give meatless meat another chance. Newer varieties imitate the look, flavor, and texture of meat. Analysts don't expect the meat-free movement to slow anytime soon; a 2021 report predicts the market will skyrocket to $74 billion by 2030—a 957 percent surge.\n\nPlant-based meats are no longer just for vegetarians. Companies such as Impossible Foods and Beyond Meat- the current superstars of the alternative protein sector- are pursuing consumers who enjoy meat but want to reduce their meat consumption for animal rights, health, or environmental reasons. So far, it's a winning strategy: More than nine out of ten consumers who buy Beyond Burger and Impossible Foods products also eat meat.\n\nMany vegetarians don't actually care for food that resembles meat. When reporter Joan Solsman, a longtime vegetarian, tried a dish from Impossible Foods, she felt so sick that she couldn't finish it. \"Maybe the best sign that Impossible Foods has cracked the code to realistic fake meat is that I couldn't stand to take another bite,” she wrote. Meatless meats are generally a healthier choice than beef because they are cholesterol-free, plus they're a good source of vitamins, minerals, protein, and fiber.\n\n23 ・2025年6 月四级真题（第三套）・ If meatless meat can help you stick to a plant-based diet, that in itself can lead to better health. Not only has red meat been linked to cancer, but studies show that people who ditch meat have lower blood pressure, lower average blood sugar, and lower cholesterol levels.\n\nHowever, just because ifs plant-based doesn't mean ifs health food. Most imitation meats are highly processed and contain high amounts of sodium (钠)compared to traditional beef. These new generations of alternate meat get all the attention, but don't forget about whole grains and vegetables. Beans are an especially excellent protein substitute. They're nutritious, inexpensive, and far more sustainable than any of the processed meatless substitutes on the market today."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2025-06-03-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "近年来，中国越来越多的城市着力打造“15分钟便民生活圈(convenient living circles ) ” 。社区居民步行15分钟就能享受到日常所需的公共服务。生活圈内建有便利店、公园、健身场地、图书馆、学校、社区食堂、诊所等。生活圈的建立能够为居民提供更加便利、舒适、友好、愉悦的生活环境，更好地满足城市居民多元化的日常生活服务需求，提升居民的生活品质和幸福感。・2025年6 月四级真题（第三套）・ 24",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2025-06-01.mp3",
+    "duration": "15:54",
+    "note": "同考期第1套官方听力"
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2025-06/03/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    }
+  ]
+}

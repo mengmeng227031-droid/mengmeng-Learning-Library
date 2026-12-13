@@ -1,0 +1,2859 @@
+{
+  "schemaVersion": "1.0",
+  "id": "primary-english/g4b-unit-4",
+  "moduleId": "primary-english",
+  "kind": "subject",
+  "title": "四年级下册 · Unit 4 At the farm（对话与匹配精选）",
+  "source": "5·3天天练 四年级下册(RP) · Unit 4 At the farm",
+  "backPath": "/primary-english-library",
+  "backLabel": "小学英语目录",
+  "sections": [
+    {
+      "id": "primary-english-g4b-unit-4-p45",
+      "heading": "原书 P45 · Unit 4At the farm",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p45-q1",
+          "title": "[P45] 一、选择与对话内容相符的图片。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p45-q1.jpg",
+                "label": "一、选择与对话内容相符的图片。",
+                "words": [
+                  {
+                    "text": "What",
+                    "x": 32.91,
+                    "y": 48.06,
+                    "w": 12.76,
+                    "h": 4.76
+                  },
+                  {
+                    "text": "are",
+                    "x": 47.29,
+                    "y": 48.06,
+                    "w": 8.8,
+                    "h": 4.76
+                  },
+                  {
+                    "text": "these",
+                    "x": 57.7,
+                    "y": 48.06,
+                    "w": 14.67,
+                    "h": 4.76
+                  },
+                  {
+                    "text": "They",
+                    "x": 34.19,
+                    "y": 57.28,
+                    "w": 11.21,
+                    "h": 5.53
+                  },
+                  {
+                    "text": "are",
+                    "x": 46.95,
+                    "y": 57.28,
+                    "w": 8.41,
+                    "h": 5.53
+                  },
+                  {
+                    "text": "carrots",
+                    "x": 56.9,
+                    "y": 57.28,
+                    "w": 19.62,
+                    "h": 5.53
+                  },
+                  {
+                    "text": "Are",
+                    "x": 33.75,
+                    "y": 66.5,
+                    "w": 8.4,
+                    "h": 4.76
+                  },
+                  {
+                    "text": "these",
+                    "x": 43.69,
+                    "y": 66.5,
+                    "w": 14.0,
+                    "h": 4.76
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 38.35,
+                    "y": 75.73,
+                    "w": 7.51,
+                    "h": 5.34
+                  },
+                  {
+                    "text": "they",
+                    "x": 48.61,
+                    "y": 75.73,
+                    "w": 10.01,
+                    "h": 5.34
+                  },
+                  {
+                    "text": "are",
+                    "x": 59.99,
+                    "y": 75.73,
+                    "w": 7.51,
+                    "h": 5.34
+                  },
+                  {
+                    "text": "some",
+                    "x": 44.29,
+                    "y": 84.47,
+                    "w": 12.51,
+                    "h": 6.31
+                  },
+                  {
+                    "text": "They're",
+                    "x": 59.97,
+                    "y": 84.47,
+                    "w": 18.84,
+                    "h": 6.31
+                  },
+                  {
+                    "text": "good",
+                    "x": 80.38,
+                    "y": 84.47,
+                    "w": 11.5,
+                    "h": 6.31
+                  },
+                  {
+                    "text": "Thanks",
+                    "x": 35.64,
+                    "y": 94.27,
+                    "w": 16.62,
+                    "h": 4.47
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "What are these They are carrots Are these Yes they are some They're good Thanks",
+          "answer": "官方《答案全解全析》P29（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p29.jpg"
+        },
+        {
+          "id": "primary-english-g4b-unit-4-p45-q2",
+          "title": "[P45] 二、看图，选择正确的句子补全对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p45-q2.jpg",
+                "label": "二、看图，选择正确的句子补全对话。",
+                "words": [
+                  {
+                    "text": "Look",
+                    "x": 18.77,
+                    "y": 35.9,
+                    "w": 11.16,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "What",
+                    "x": 33.0,
+                    "y": 35.9,
+                    "w": 12.14,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "are",
+                    "x": 46.67,
+                    "y": 35.9,
+                    "w": 8.37,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "these",
+                    "x": 56.58,
+                    "y": 35.9,
+                    "w": 13.95,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "They",
+                    "x": 74.85,
+                    "y": 35.9,
+                    "w": 11.16,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "are",
+                    "x": 87.55,
+                    "y": 35.9,
+                    "w": 8.37,
+                    "h": 4.44
+                  },
+                  {
+                    "text": "so",
+                    "x": 19.39,
+                    "y": 42.93,
+                    "w": 5.49,
+                    "h": 5.11
+                  },
+                  {
+                    "text": "big",
+                    "x": 26.39,
+                    "y": 42.93,
+                    "w": 7.0,
+                    "h": 5.11
+                  },
+                  {
+                    "text": "They",
+                    "x": 20.64,
+                    "y": 57.36,
+                    "w": 11.12,
+                    "h": 4.29
+                  },
+                  {
+                    "text": "are",
+                    "x": 33.29,
+                    "y": 57.36,
+                    "w": 8.34,
+                    "h": 4.29
+                  },
+                  {
+                    "text": "potatoes",
+                    "x": 43.16,
+                    "y": 57.36,
+                    "w": 22.25,
+                    "h": 4.29
+                  },
+                  {
+                    "text": "They",
+                    "x": 20.16,
+                    "y": 64.32,
+                    "w": 10.99,
+                    "h": 4.15
+                  },
+                  {
+                    "text": "are",
+                    "x": 32.66,
+                    "y": 64.32,
+                    "w": 8.24,
+                    "h": 4.15
+                  },
+                  {
+                    "text": "carrots",
+                    "x": 42.42,
+                    "y": 64.32,
+                    "w": 19.24,
+                    "h": 4.15
+                  },
+                  {
+                    "text": "Are",
+                    "x": 20.02,
+                    "y": 71.35,
+                    "w": 8.21,
+                    "h": 3.63
+                  },
+                  {
+                    "text": "these",
+                    "x": 29.73,
+                    "y": 71.35,
+                    "w": 13.68,
+                    "h": 3.63
+                  },
+                  {
+                    "text": "pears",
+                    "x": 44.91,
+                    "y": 71.35,
+                    "w": 13.68,
+                    "h": 3.63
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 20.95,
+                    "y": 85.49,
+                    "w": 8.35,
+                    "h": 3.92
+                  },
+                  {
+                    "text": "they",
+                    "x": 32.36,
+                    "y": 85.49,
+                    "w": 11.13,
+                    "h": 3.92
+                  },
+                  {
+                    "text": "are",
+                    "x": 45.02,
+                    "y": 85.49,
+                    "w": 8.35,
+                    "h": 3.92
+                  },
+                  {
+                    "text": "No",
+                    "x": 20.36,
+                    "y": 92.23,
+                    "w": 5.59,
+                    "h": 4.52
+                  },
+                  {
+                    "text": "they",
+                    "x": 29.02,
+                    "y": 92.23,
+                    "w": 11.18,
+                    "h": 4.52
+                  },
+                  {
+                    "text": "aren't",
+                    "x": 41.73,
+                    "y": 92.23,
+                    "w": 15.51,
+                    "h": 4.52
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Look What are these They are so big They are potatoes They are carrots Are these pears Yes they are No they aren't",
+          "answer": "官方《答案全解全析》P29（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p29.jpg"
+        },
+        {
+          "id": "primary-english-g4b-unit-4-p45-q3",
+          "title": "[P45] 三、Mike和同学去了爷爷的农场。选择合适的句子补全对话。（有一项多余)",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p45-q3.jpg",
+                "label": "三、Mike和同学去了爷爷的农场。选择合适的句子补全对话。（有一项多余)",
+                "words": [
+                  {
+                    "text": "Grandpa",
+                    "x": 6.32,
+                    "y": 16.43,
+                    "w": 19.88,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "Hello",
+                    "x": 29.32,
+                    "y": 16.43,
+                    "w": 11.65,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "boys",
+                    "x": 44.09,
+                    "y": 16.43,
+                    "w": 11.36,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "Welcome",
+                    "x": 58.58,
+                    "y": 16.43,
+                    "w": 20.59,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "to",
+                    "x": 80.73,
+                    "y": 16.43,
+                    "w": 5.68,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "my",
+                    "x": 27.94,
+                    "y": 21.27,
+                    "w": 6.11,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "farm",
+                    "x": 35.49,
+                    "y": 21.27,
+                    "w": 11.31,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "Grandpa",
+                    "x": 6.32,
+                    "y": 30.39,
+                    "w": 16.17,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "Thanks",
+                    "x": 25.03,
+                    "y": 30.39,
+                    "w": 13.86,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "There",
+                    "x": 41.43,
+                    "y": 30.39,
+                    "w": 11.55,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "are",
+                    "x": 54.26,
+                    "y": 30.39,
+                    "w": 6.93,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "many",
+                    "x": 62.46,
+                    "y": 30.39,
+                    "w": 10.05,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "plants",
+                    "x": 73.78,
+                    "y": 30.39,
+                    "w": 12.82,
+                    "h": 3.02
+                  },
+                  {
+                    "text": "here",
+                    "x": 26.79,
+                    "y": 35.18,
+                    "w": 10.18,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "This",
+                    "x": 39.77,
+                    "y": 35.18,
+                    "w": 9.03,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "way",
+                    "x": 50.2,
+                    "y": 35.18,
+                    "w": 8.52,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "please",
+                    "x": 61.52,
+                    "y": 35.18,
+                    "w": 14.12,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "Grandpa",
+                    "x": 6.12,
+                    "y": 44.56,
+                    "w": 18.11,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "They",
+                    "x": 27.08,
+                    "y": 44.56,
+                    "w": 10.35,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "are",
+                    "x": 38.85,
+                    "y": 44.56,
+                    "w": 7.76,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "green",
+                    "x": 48.03,
+                    "y": 44.56,
+                    "w": 12.93,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "beans",
+                    "x": 62.39,
+                    "y": 44.56,
+                    "w": 12.93,
+                    "h": 2.92
+                  },
+                  {
+                    "text": "Are",
+                    "x": 16.76,
+                    "y": 49.29,
+                    "w": 7.71,
+                    "h": 2.72
+                  },
+                  {
+                    "text": "these",
+                    "x": 25.89,
+                    "y": 49.29,
+                    "w": 12.85,
+                    "h": 2.72
+                  },
+                  {
+                    "text": "green",
+                    "x": 40.15,
+                    "y": 49.29,
+                    "w": 12.85,
+                    "h": 2.72
+                  },
+                  {
+                    "text": "beans",
+                    "x": 54.42,
+                    "y": 49.29,
+                    "w": 12.85,
+                    "h": 2.72
+                  },
+                  {
+                    "text": "too",
+                    "x": 70.1,
+                    "y": 49.29,
+                    "w": 7.71,
+                    "h": 2.72
+                  },
+                  {
+                    "text": "Grandpa",
+                    "x": 6.32,
+                    "y": 54.18,
+                    "w": 17.63,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "They're",
+                    "x": 46.7,
+                    "y": 53.98,
+                    "w": 16.04,
+                    "h": 2.77
+                  },
+                  {
+                    "text": "cucumbers",
+                    "x": 64.09,
+                    "y": 53.98,
+                    "w": 22.9,
+                    "h": 2.77
+                  },
+                  {
+                    "text": "some",
+                    "x": 56.38,
+                    "y": 58.67,
+                    "w": 11.37,
+                    "h": 2.82
+                  },
+                  {
+                    "text": "They're",
+                    "x": 69.19,
+                    "y": 58.67,
+                    "w": 17.12,
+                    "h": 2.82
+                  },
+                  {
+                    "text": "They",
+                    "x": 39.62,
+                    "y": 68.25,
+                    "w": 10.56,
+                    "h": 3.18
+                  },
+                  {
+                    "text": "are",
+                    "x": 51.63,
+                    "y": 68.25,
+                    "w": 7.92,
+                    "h": 3.18
+                  },
+                  {
+                    "text": "What",
+                    "x": 19.75,
+                    "y": 75.15,
+                    "w": 11.58,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "is",
+                    "x": 32.8,
+                    "y": 75.15,
+                    "w": 4.13,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "this",
+                    "x": 38.39,
+                    "y": 75.15,
+                    "w": 9.45,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "Grandpa",
+                    "x": 50.76,
+                    "y": 75.15,
+                    "w": 18.63,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "What",
+                    "x": 19.27,
+                    "y": 79.84,
+                    "w": 11.57,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "are",
+                    "x": 32.3,
+                    "y": 79.84,
+                    "w": 7.98,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "these",
+                    "x": 41.74,
+                    "y": 79.84,
+                    "w": 13.3,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "Grandpa",
+                    "x": 57.96,
+                    "y": 79.84,
+                    "w": 18.61,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "No",
+                    "x": 19.79,
+                    "y": 84.58,
+                    "w": 5.36,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "they",
+                    "x": 28.1,
+                    "y": 84.58,
+                    "w": 10.72,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "aren't",
+                    "x": 40.3,
+                    "y": 84.58,
+                    "w": 14.88,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "Your",
+                    "x": 19.67,
+                    "y": 89.31,
+                    "w": 10.48,
+                    "h": 2.42
+                  },
+                  {
+                    "text": "farm",
+                    "x": 31.59,
+                    "y": 89.31,
+                    "w": 11.4,
+                    "h": 2.42
+                  },
+                  {
+                    "text": "is",
+                    "x": 44.43,
+                    "y": 89.31,
+                    "w": 4.06,
+                    "h": 2.42
+                  },
+                  {
+                    "text": "so",
+                    "x": 49.94,
+                    "y": 89.31,
+                    "w": 5.24,
+                    "h": 2.42
+                  },
+                  {
+                    "text": "nice",
+                    "x": 56.62,
+                    "y": 89.31,
+                    "w": 9.3,
+                    "h": 2.42
+                  },
+                  {
+                    "text": "Thanks",
+                    "x": 19.68,
+                    "y": 94.0,
+                    "w": 16.59,
+                    "h": 2.47
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Grandpa Hello boys Welcome to my farm Grandpa Thanks There are many plants here This way please Grandpa They are green beans Are these green beans too Grandpa They're cucumbers some They're They are What is this Grandpa What are these Grandpa No they aren't Your farm is so nice Thanks",
+          "answer": "官方《答案全解全析》P29（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p46",
+      "heading": "原书 P46 · PartA(2)Let's learnLet'schant",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p46-q1",
+          "title": "[P46] 三、给对话选择相应的图片。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p46-q1.jpg",
+                "label": "三、给对话选择相应的图片。",
+                "words": [
+                  {
+                    "text": "The",
+                    "x": 38.12,
+                    "y": 45.24,
+                    "w": 8.56,
+                    "h": 5.32
+                  },
+                  {
+                    "text": "green",
+                    "x": 48.25,
+                    "y": 45.24,
+                    "w": 14.26,
+                    "h": 5.32
+                  },
+                  {
+                    "text": "beans",
+                    "x": 64.07,
+                    "y": 45.24,
+                    "w": 14.26,
+                    "h": 5.32
+                  },
+                  {
+                    "text": "are",
+                    "x": 79.9,
+                    "y": 45.24,
+                    "w": 8.56,
+                    "h": 5.32
+                  },
+                  {
+                    "text": "so",
+                    "x": 90.02,
+                    "y": 45.24,
+                    "w": 5.7,
+                    "h": 5.32
+                  },
+                  {
+                    "text": "long",
+                    "x": 39.37,
+                    "y": 53.54,
+                    "w": 10.04,
+                    "h": 6.34
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 40.36,
+                    "y": 62.87,
+                    "w": 9.03,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "and",
+                    "x": 52.7,
+                    "y": 62.87,
+                    "w": 9.03,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "the",
+                    "x": 63.38,
+                    "y": 62.87,
+                    "w": 9.03,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "are",
+                    "x": 39.37,
+                    "y": 70.71,
+                    "w": 8.54,
+                    "h": 6.53
+                  },
+                  {
+                    "text": "big",
+                    "x": 49.47,
+                    "y": 70.71,
+                    "w": 7.26,
+                    "h": 6.53
+                  },
+                  {
+                    "text": "Do",
+                    "x": 38.98,
+                    "y": 80.41,
+                    "w": 5.51,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "you",
+                    "x": 46.01,
+                    "y": 80.41,
+                    "w": 8.27,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "like",
+                    "x": 55.79,
+                    "y": 80.41,
+                    "w": 8.54,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "potatoes",
+                    "x": 65.84,
+                    "y": 80.41,
+                    "w": 22.04,
+                    "h": 4.57
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 39.92,
+                    "y": 88.9,
+                    "w": 8.96,
+                    "h": 4.85
+                  },
+                  {
+                    "text": "I",
+                    "x": 52.17,
+                    "y": 88.9,
+                    "w": 1.64,
+                    "h": 4.85
+                  },
+                  {
+                    "text": "do",
+                    "x": 55.45,
+                    "y": 88.9,
+                    "w": 5.98,
+                    "h": 4.85
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "The green beans are so long Yes and the are big Do you like potatoes Yes I do",
+          "answer": "官方《答案全解全析》P29（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p29.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p49",
+      "heading": "原书 P49",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p49-q1",
+          "title": "[P49] 七、选择合适的句子补全对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p49-q1.jpg",
+                "label": "七、选择合适的句子补全对话。",
+                "words": [
+                  {
+                    "text": "Wow",
+                    "x": 23.84,
+                    "y": 7.48,
+                    "w": 10.91,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "so",
+                    "x": 37.99,
+                    "y": 7.48,
+                    "w": 5.9,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "many",
+                    "x": 45.51,
+                    "y": 7.48,
+                    "w": 12.82,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "pictures",
+                    "x": 59.96,
+                    "y": 7.48,
+                    "w": 22.26,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "Are",
+                    "x": 85.46,
+                    "y": 7.48,
+                    "w": 8.84,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "they",
+                    "x": 24.04,
+                    "y": 12.34,
+                    "w": 10.55,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "flowers",
+                    "x": 36.05,
+                    "y": 12.34,
+                    "w": 18.21,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "They're",
+                    "x": 43.01,
+                    "y": 17.09,
+                    "w": 17.8,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "What",
+                    "x": 23.44,
+                    "y": 22.01,
+                    "w": 12.04,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "are",
+                    "x": 37.0,
+                    "y": 22.01,
+                    "w": 8.3,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "these",
+                    "x": 46.82,
+                    "y": 22.01,
+                    "w": 13.83,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "White",
+                    "x": 24.1,
+                    "y": 31.73,
+                    "w": 14.69,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "egg",
+                    "x": 40.45,
+                    "y": 31.73,
+                    "w": 9.0,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "plants",
+                    "x": 49.44,
+                    "y": 31.73,
+                    "w": 16.64,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "They",
+                    "x": 70.74,
+                    "y": 31.73,
+                    "w": 12.0,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "look",
+                    "x": 84.38,
+                    "y": 31.73,
+                    "w": 10.65,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "like",
+                    "x": 24.56,
+                    "y": 36.59,
+                    "w": 8.3,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "eggs",
+                    "x": 34.33,
+                    "y": 36.59,
+                    "w": 10.71,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "Are",
+                    "x": 47.99,
+                    "y": 36.59,
+                    "w": 8.03,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "they",
+                    "x": 57.5,
+                    "y": 36.59,
+                    "w": 10.71,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "They're",
+                    "x": 40.83,
+                    "y": 41.51,
+                    "w": 16.14,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "yellow",
+                    "x": 58.32,
+                    "y": 41.51,
+                    "w": 13.43,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "Look",
+                    "x": 19.79,
+                    "y": 46.37,
+                    "w": 12.4,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "at",
+                    "x": 33.9,
+                    "y": 46.37,
+                    "w": 6.2,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "this",
+                    "x": 41.8,
+                    "y": 46.37,
+                    "w": 11.01,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "picture",
+                    "x": 54.52,
+                    "y": 46.37,
+                    "w": 20.31,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "Guess",
+                    "x": 78.23,
+                    "y": 46.37,
+                    "w": 15.5,
+                    "h": 3.22
+                  },
+                  {
+                    "text": "I",
+                    "x": 23.68,
+                    "y": 56.47,
+                    "w": 1.58,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "know",
+                    "x": 26.84,
+                    "y": 56.47,
+                    "w": 12.51,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "They're",
+                    "x": 42.51,
+                    "y": 56.47,
+                    "w": 18.83,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "onions",
+                    "x": 62.93,
+                    "y": 56.47,
+                    "w": 15.96,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "Their",
+                    "x": 82.05,
+                    "y": 56.47,
+                    "w": 13.08,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "flowers",
+                    "x": 23.52,
+                    "y": 61.5,
+                    "w": 18.43,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "are",
+                    "x": 43.42,
+                    "y": 61.5,
+                    "w": 8.01,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "white",
+                    "x": 52.9,
+                    "y": 61.5,
+                    "w": 13.09,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 20.69,
+                    "y": 66.36,
+                    "w": 8.34,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "I",
+                    "x": 32.08,
+                    "y": 66.36,
+                    "w": 1.53,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "love",
+                    "x": 35.14,
+                    "y": 66.36,
+                    "w": 9.87,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "onions",
+                    "x": 46.54,
+                    "y": 66.36,
+                    "w": 15.43,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "What",
+                    "x": 19.52,
+                    "y": 73.24,
+                    "w": 11.25,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "are",
+                    "x": 32.19,
+                    "y": 73.24,
+                    "w": 7.76,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "these",
+                    "x": 41.37,
+                    "y": 73.24,
+                    "w": 12.93,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "in",
+                    "x": 55.72,
+                    "y": 73.24,
+                    "w": 4.01,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "the",
+                    "x": 61.15,
+                    "y": 73.24,
+                    "w": 7.76,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "picture",
+                    "x": 70.33,
+                    "y": 73.24,
+                    "w": 16.93,
+                    "h": 2.89
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 19.9,
+                    "y": 78.1,
+                    "w": 8.59,
+                    "h": 3.28
+                  },
+                  {
+                    "text": "they",
+                    "x": 31.63,
+                    "y": 78.1,
+                    "w": 11.45,
+                    "h": 3.28
+                  },
+                  {
+                    "text": "are",
+                    "x": 44.66,
+                    "y": 78.1,
+                    "w": 8.59,
+                    "h": 3.28
+                  },
+                  {
+                    "text": "They",
+                    "x": 20.46,
+                    "y": 83.34,
+                    "w": 11.74,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "are",
+                    "x": 33.82,
+                    "y": 83.34,
+                    "w": 8.81,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "egg",
+                    "x": 44.24,
+                    "y": 83.34,
+                    "w": 8.81,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "plants",
+                    "x": 53.05,
+                    "y": 83.34,
+                    "w": 16.29,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "No",
+                    "x": 20.73,
+                    "y": 88.37,
+                    "w": 5.73,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "they",
+                    "x": 29.61,
+                    "y": 88.37,
+                    "w": 11.45,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "aren't",
+                    "x": 42.64,
+                    "y": 88.37,
+                    "w": 15.89,
+                    "h": 3.0
+                  },
+                  {
+                    "text": "But",
+                    "x": 20.66,
+                    "y": 93.5,
+                    "w": 8.5,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "they",
+                    "x": 30.72,
+                    "y": 93.5,
+                    "w": 11.33,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "make",
+                    "x": 43.6,
+                    "y": 93.5,
+                    "w": 12.32,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "me",
+                    "x": 57.48,
+                    "y": 93.5,
+                    "w": 6.66,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "cry",
+                    "x": 65.7,
+                    "y": 93.5,
+                    "w": 8.5,
+                    "h": 2.84
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Wow so many pictures Are they flowers They're What are these White egg plants They look like eggs Are they They're yellow Look at this picture Guess I know They're onions Their flowers are white Yes I love onions What are these in the picture Yes they are They are egg plants No they aren't But they make me cry",
+          "answer": "官方《答案全解全析》P30（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p30.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p50",
+      "heading": "原书 P50 · PartB(1)Let's talk",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p50-q1",
+          "title": "[P50] 二、根据图片，判断对话正(T)误(F)。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p50-q1.jpg",
+                "label": "二、根据图片，判断对话正(T)误(F)。",
+                "words": [
+                  {
+                    "text": "What",
+                    "x": 36.78,
+                    "y": 77.77,
+                    "w": 11.07,
+                    "h": 4.53
+                  },
+                  {
+                    "text": "are",
+                    "x": 49.25,
+                    "y": 77.77,
+                    "w": 7.64,
+                    "h": 4.53
+                  },
+                  {
+                    "text": "those",
+                    "x": 58.29,
+                    "y": 77.77,
+                    "w": 12.73,
+                    "h": 4.53
+                  },
+                  {
+                    "text": "They're",
+                    "x": 41.5,
+                    "y": 87.36,
+                    "w": 14.38,
+                    "h": 6.11
+                  },
+                  {
+                    "text": "potatoes",
+                    "x": 57.09,
+                    "y": 87.36,
+                    "w": 17.57,
+                    "h": 6.11
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "What are those They're potatoes",
+          "answer": "官方《答案全解全析》P32（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p32.jpg"
+        },
+        {
+          "id": "primary-english-g4b-unit-4-p50-q2",
+          "title": "[P50] 三、选择合适的句子补全对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p50-q2.jpg",
+                "label": "三、选择合适的句子补全对话。",
+                "words": [
+                  {
+                    "text": "Yes",
+                    "x": 12.65,
+                    "y": 8.26,
+                    "w": 8.16,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "we",
+                    "x": 23.8,
+                    "y": 8.26,
+                    "w": 6.39,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "do",
+                    "x": 31.69,
+                    "y": 8.26,
+                    "w": 5.44,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "What",
+                    "x": 48.59,
+                    "y": 8.15,
+                    "w": 11.55,
+                    "h": 2.41
+                  },
+                  {
+                    "text": "are",
+                    "x": 61.6,
+                    "y": 8.15,
+                    "w": 7.96,
+                    "h": 2.41
+                  },
+                  {
+                    "text": "these",
+                    "x": 71.02,
+                    "y": 8.15,
+                    "w": 13.27,
+                    "h": 2.41
+                  },
+                  {
+                    "text": "How",
+                    "x": 12.57,
+                    "y": 13.08,
+                    "w": 9.32,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "many",
+                    "x": 23.42,
+                    "y": 13.08,
+                    "w": 12.1,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "ducks",
+                    "x": 37.06,
+                    "y": 13.08,
+                    "w": 13.91,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "do",
+                    "x": 52.5,
+                    "y": 13.08,
+                    "w": 5.56,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "you",
+                    "x": 59.59,
+                    "y": 13.08,
+                    "w": 8.35,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "have",
+                    "x": 69.47,
+                    "y": 13.08,
+                    "w": 11.13,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "No",
+                    "x": 12.43,
+                    "y": 18.02,
+                    "w": 5.62,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "they",
+                    "x": 21.14,
+                    "y": 18.02,
+                    "w": 11.24,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "aren't",
+                    "x": 33.93,
+                    "y": 18.02,
+                    "w": 15.6,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "They're",
+                    "x": 12.13,
+                    "y": 22.95,
+                    "w": 18.43,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "black",
+                    "x": 32.1,
+                    "y": 22.95,
+                    "w": 12.8,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "and",
+                    "x": 46.45,
+                    "y": 22.95,
+                    "w": 8.44,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "white",
+                    "x": 56.43,
+                    "y": 22.95,
+                    "w": 13.78,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "Farmer",
+                    "x": 5.71,
+                    "y": 28.47,
+                    "w": 17.65,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "Welcome",
+                    "x": 26.41,
+                    "y": 28.47,
+                    "w": 20.15,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "to",
+                    "x": 48.09,
+                    "y": 28.47,
+                    "w": 5.56,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "my",
+                    "x": 55.18,
+                    "y": 28.47,
+                    "w": 6.53,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "farm",
+                    "x": 63.24,
+                    "y": 28.47,
+                    "w": 12.09,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 5.91,
+                    "y": 33.51,
+                    "w": 11.2,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "White",
+                    "x": 18.69,
+                    "y": 33.51,
+                    "w": 14.07,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "Thank",
+                    "x": 35.91,
+                    "y": 33.51,
+                    "w": 14.35,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "you",
+                    "x": 51.84,
+                    "y": 33.51,
+                    "w": 8.61,
+                    "h": 2.68
+                  },
+                  {
+                    "text": "They",
+                    "x": 20.22,
+                    "y": 38.5,
+                    "w": 11.3,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "are",
+                    "x": 33.08,
+                    "y": 38.5,
+                    "w": 8.48,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "hens",
+                    "x": 43.11,
+                    "y": 38.5,
+                    "w": 11.3,
+                    "h": 2.84
+                  },
+                  {
+                    "text": "No",
+                    "x": 20.03,
+                    "y": 43.49,
+                    "w": 5.69,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "they",
+                    "x": 28.84,
+                    "y": 43.49,
+                    "w": 11.37,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "can",
+                    "x": 41.78,
+                    "y": 43.49,
+                    "w": 8.53,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "swim",
+                    "x": 51.87,
+                    "y": 43.49,
+                    "w": 12.08,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "They",
+                    "x": 80.17,
+                    "y": 43.49,
+                    "w": 11.37,
+                    "h": 2.95
+                  },
+                  {
+                    "text": "are",
+                    "x": 20.18,
+                    "y": 48.47,
+                    "w": 7.49,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "ducks",
+                    "x": 29.05,
+                    "y": 48.47,
+                    "w": 12.49,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "Farmer",
+                    "x": 5.81,
+                    "y": 58.55,
+                    "w": 17.48,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "Are",
+                    "x": 19.94,
+                    "y": 63.49,
+                    "w": 8.36,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "they",
+                    "x": 29.83,
+                    "y": 63.49,
+                    "w": 11.14,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "Farmer",
+                    "x": 5.71,
+                    "y": 68.42,
+                    "w": 17.26,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "They're",
+                    "x": 48.73,
+                    "y": 68.31,
+                    "w": 17.84,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "goats",
+                    "x": 68.06,
+                    "y": 68.31,
+                    "w": 13.62,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "They're",
+                    "x": 18.46,
+                    "y": 73.24,
+                    "w": 16.37,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "so",
+                    "x": 36.2,
+                    "y": 73.24,
+                    "w": 5.0,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "cute",
+                    "x": 42.57,
+                    "y": 73.24,
+                    "w": 10.0,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "Are",
+                    "x": 55.32,
+                    "y": 73.24,
+                    "w": 7.5,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "those",
+                    "x": 64.19,
+                    "y": 73.24,
+                    "w": 12.5,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "cows",
+                    "x": 78.07,
+                    "y": 73.24,
+                    "w": 10.87,
+                    "h": 3.06
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 22.54,
+                    "y": 78.55,
+                    "w": 8.12,
+                    "h": 2.63
+                  },
+                  {
+                    "text": "they",
+                    "x": 33.64,
+                    "y": 78.55,
+                    "w": 10.83,
+                    "h": 2.63
+                  },
+                  {
+                    "text": "are",
+                    "x": 45.96,
+                    "y": 78.55,
+                    "w": 8.12,
+                    "h": 2.63
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 5.71,
+                    "y": 83.27,
+                    "w": 12.08,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "White",
+                    "x": 19.49,
+                    "y": 83.27,
+                    "w": 15.17,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "Kids",
+                    "x": 38.07,
+                    "y": 83.27,
+                    "w": 10.99,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "do",
+                    "x": 52.47,
+                    "y": 83.27,
+                    "w": 6.19,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "you",
+                    "x": 60.36,
+                    "y": 83.27,
+                    "w": 9.29,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "like",
+                    "x": 71.36,
+                    "y": 83.27,
+                    "w": 9.6,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "the",
+                    "x": 82.66,
+                    "y": 83.27,
+                    "w": 9.29,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "animals",
+                    "x": 38.33,
+                    "y": 88.42,
+                    "w": 17.39,
+                    "h": 2.9
+                  },
+                  {
+                    "text": "Kids",
+                    "x": 6.12,
+                    "y": 93.62,
+                    "w": 9.81,
+                    "h": 2.63
+                  },
+                  {
+                    "text": "We",
+                    "x": 42.0,
+                    "y": 93.57,
+                    "w": 6.86,
+                    "h": 3.27
+                  },
+                  {
+                    "text": "like",
+                    "x": 50.47,
+                    "y": 93.57,
+                    "w": 9.05,
+                    "h": 3.27
+                  },
+                  {
+                    "text": "them",
+                    "x": 61.12,
+                    "y": 93.57,
+                    "w": 12.7,
+                    "h": 3.27
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Yes we do What are these How many ducks do you have No they aren't They're black and white Farmer Welcome to my farm Miss White Thank you They are hens No they can swim They are ducks Farmer Are they Farmer They're goats They're so cute Are those cows Yes they are Miss White Kids do you like the animals Kids We like them",
+          "answer": "官方《答案全解全析》P32（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p32.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p51",
+      "heading": "原书 P51 · Part B(2)Let's learnDraw and say",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p51-q1",
+          "title": "[P51] 三、选句子补全对话。(有一项多余）",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p51-q1.jpg",
+                "label": "三、选句子补全对话。(有一项多余）",
+                "words": [
+                  {
+                    "text": "What",
+                    "x": 18.53,
+                    "y": 22.85,
+                    "w": 13.27,
+                    "h": 7.96
+                  },
+                  {
+                    "text": "are",
+                    "x": 33.47,
+                    "y": 22.85,
+                    "w": 9.15,
+                    "h": 7.96
+                  },
+                  {
+                    "text": "these",
+                    "x": 44.3,
+                    "y": 22.85,
+                    "w": 15.25,
+                    "h": 7.96
+                  },
+                  {
+                    "text": "It's",
+                    "x": 70.68,
+                    "y": 22.85,
+                    "w": 9.45,
+                    "h": 7.96
+                  },
+                  {
+                    "text": "big",
+                    "x": 81.81,
+                    "y": 22.85,
+                    "w": 7.78,
+                    "h": 7.96
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 18.35,
+                    "y": 35.51,
+                    "w": 8.45,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "they",
+                    "x": 29.9,
+                    "y": 35.51,
+                    "w": 11.27,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "are",
+                    "x": 42.71,
+                    "y": 35.51,
+                    "w": 8.45,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "What's",
+                    "x": 60.18,
+                    "y": 35.51,
+                    "w": 16.62,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "this",
+                    "x": 78.35,
+                    "y": 35.51,
+                    "w": 10.0,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "This",
+                    "x": 25.08,
+                    "y": 55.35,
+                    "w": 9.82,
+                    "h": 7.18
+                  },
+                  {
+                    "text": "is",
+                    "x": 36.42,
+                    "y": 55.35,
+                    "w": 4.29,
+                    "h": 7.18
+                  },
+                  {
+                    "text": "my",
+                    "x": 42.24,
+                    "y": 55.35,
+                    "w": 6.5,
+                    "h": 7.18
+                  },
+                  {
+                    "text": "farm",
+                    "x": 50.26,
+                    "y": 55.35,
+                    "w": 12.04,
+                    "h": 7.18
+                  },
+                  {
+                    "text": "Are",
+                    "x": 62.49,
+                    "y": 72.45,
+                    "w": 9.76,
+                    "h": 6.53
+                  },
+                  {
+                    "text": "those",
+                    "x": 43.47,
+                    "y": 84.86,
+                    "w": 12.41,
+                    "h": 6.66
+                  },
+                  {
+                    "text": "horses",
+                    "x": 57.25,
+                    "y": 84.86,
+                    "w": 14.89,
+                    "h": 6.66
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "What are these It's big Yes they are What's this This is my farm Are those horses",
+          "answer": "官方《答案全解全析》P33（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p33.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p54",
+      "heading": "原书 P54",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p54-q1",
+          "title": "[P54] 六、选择合适的句子补全对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p54-q1.jpg",
+                "label": "六、选择合适的句子补全对话。",
+                "words": [
+                  {
+                    "text": "and",
+                    "x": 27.95,
+                    "y": 8.07,
+                    "w": 7.53,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "his",
+                    "x": 36.86,
+                    "y": 8.07,
+                    "w": 6.4,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "parents",
+                    "x": 44.64,
+                    "y": 8.07,
+                    "w": 17.57,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "are",
+                    "x": 63.59,
+                    "y": 8.07,
+                    "w": 7.53,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "at",
+                    "x": 72.5,
+                    "y": 8.07,
+                    "w": 5.02,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "farm",
+                    "x": 82.79,
+                    "y": 8.07,
+                    "w": 10.92,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "Mum",
+                    "x": 14.85,
+                    "y": 13.23,
+                    "w": 9.68,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "Honey",
+                    "x": 27.41,
+                    "y": 13.23,
+                    "w": 13.09,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "let's",
+                    "x": 43.38,
+                    "y": 13.23,
+                    "w": 10.73,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "go",
+                    "x": 55.55,
+                    "y": 13.23,
+                    "w": 5.23,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "to",
+                    "x": 62.22,
+                    "y": 13.23,
+                    "w": 5.23,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "Animal",
+                    "x": 68.89,
+                    "y": 13.23,
+                    "w": 14.26,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "Field",
+                    "x": 84.6,
+                    "y": 13.23,
+                    "w": 10.73,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "Great",
+                    "x": 29.97,
+                    "y": 18.81,
+                    "w": 14.53,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "Wow",
+                    "x": 47.7,
+                    "y": 18.81,
+                    "w": 10.75,
+                    "h": 3.32
+                  },
+                  {
+                    "text": "Mum",
+                    "x": 14.95,
+                    "y": 24.21,
+                    "w": 10.28,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "They're",
+                    "x": 28.28,
+                    "y": 24.21,
+                    "w": 18.19,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "cows",
+                    "x": 48.01,
+                    "y": 24.21,
+                    "w": 12.08,
+                    "h": 3.5
+                  },
+                  {
+                    "text": "They're",
+                    "x": 29.9,
+                    "y": 29.67,
+                    "w": 18.94,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "so",
+                    "x": 50.43,
+                    "y": 29.67,
+                    "w": 5.78,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "cute",
+                    "x": 57.81,
+                    "y": 29.67,
+                    "w": 11.57,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "Look",
+                    "x": 72.56,
+                    "y": 29.67,
+                    "w": 11.57,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "Mum",
+                    "x": 87.31,
+                    "y": 29.67,
+                    "w": 10.7,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "What",
+                    "x": 30.51,
+                    "y": 35.25,
+                    "w": 11.8,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "are",
+                    "x": 43.8,
+                    "y": 35.25,
+                    "w": 8.14,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "those",
+                    "x": 53.42,
+                    "y": 35.25,
+                    "w": 13.56,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "Mum",
+                    "x": 15.05,
+                    "y": 40.83,
+                    "w": 10.48,
+                    "h": 2.73
+                  },
+                  {
+                    "text": "Cool",
+                    "x": 30.01,
+                    "y": 45.88,
+                    "w": 10.27,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "I",
+                    "x": 43.47,
+                    "y": 45.88,
+                    "w": 1.59,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "like",
+                    "x": 46.65,
+                    "y": 45.88,
+                    "w": 8.97,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "horses",
+                    "x": 57.21,
+                    "y": 45.88,
+                    "w": 17.36,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "Dad",
+                    "x": 77.76,
+                    "y": 45.88,
+                    "w": 8.68,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "look",
+                    "x": 89.63,
+                    "y": 45.88,
+                    "w": 10.27,
+                    "h": 3.62
+                  },
+                  {
+                    "text": "over",
+                    "x": 30.71,
+                    "y": 51.63,
+                    "w": 10.66,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "there",
+                    "x": 42.84,
+                    "y": 51.63,
+                    "w": 13.33,
+                    "h": 2.79
+                  },
+                  {
+                    "text": "Dad",
+                    "x": 15.66,
+                    "y": 57.21,
+                    "w": 8.14,
+                    "h": 2.91
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 26.78,
+                    "y": 57.21,
+                    "w": 8.14,
+                    "h": 2.91
+                  },
+                  {
+                    "text": "they",
+                    "x": 37.89,
+                    "y": 57.21,
+                    "w": 10.85,
+                    "h": 2.91
+                  },
+                  {
+                    "text": "are",
+                    "x": 50.23,
+                    "y": 57.21,
+                    "w": 8.14,
+                    "h": 2.91
+                  },
+                  {
+                    "text": "Seven",
+                    "x": 49.06,
+                    "y": 62.37,
+                    "w": 14.08,
+                    "h": 3.44
+                  },
+                  {
+                    "text": "Dad",
+                    "x": 15.86,
+                    "y": 67.77,
+                    "w": 7.66,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "No",
+                    "x": 26.32,
+                    "y": 67.77,
+                    "w": 5.1,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "there",
+                    "x": 34.23,
+                    "y": 67.77,
+                    "w": 12.76,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "are",
+                    "x": 48.39,
+                    "y": 67.77,
+                    "w": 7.66,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "six",
+                    "x": 57.45,
+                    "y": 67.77,
+                    "w": 6.51,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "Look",
+                    "x": 66.77,
+                    "y": 67.77,
+                    "w": 10.21,
+                    "h": 3.2
+                  },
+                  {
+                    "text": "They're",
+                    "x": 23.56,
+                    "y": 74.07,
+                    "w": 18.65,
+                    "h": 3.15
+                  },
+                  {
+                    "text": "horses",
+                    "x": 43.77,
+                    "y": 74.07,
+                    "w": 17.09,
+                    "h": 3.15
+                  },
+                  {
+                    "text": "What",
+                    "x": 23.52,
+                    "y": 79.53,
+                    "w": 12.11,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "are",
+                    "x": 37.16,
+                    "y": 79.53,
+                    "w": 8.35,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "these",
+                    "x": 47.04,
+                    "y": 79.53,
+                    "w": 13.92,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "Are",
+                    "x": 23.65,
+                    "y": 84.93,
+                    "w": 8.25,
+                    "h": 2.85
+                  },
+                  {
+                    "text": "those",
+                    "x": 33.41,
+                    "y": 84.93,
+                    "w": 13.74,
+                    "h": 2.85
+                  },
+                  {
+                    "text": "ducks",
+                    "x": 48.66,
+                    "y": 84.93,
+                    "w": 13.74,
+                    "h": 2.85
+                  },
+                  {
+                    "text": "The",
+                    "x": 23.63,
+                    "y": 90.68,
+                    "w": 8.36,
+                    "h": 2.55
+                  },
+                  {
+                    "text": "white",
+                    "x": 33.53,
+                    "y": 90.68,
+                    "w": 13.66,
+                    "h": 2.55
+                  },
+                  {
+                    "text": "one",
+                    "x": 48.72,
+                    "y": 90.68,
+                    "w": 8.36,
+                    "h": 2.55
+                  },
+                  {
+                    "text": "is",
+                    "x": 58.62,
+                    "y": 90.68,
+                    "w": 4.32,
+                    "h": 2.55
+                  },
+                  {
+                    "text": "hen",
+                    "x": 68.79,
+                    "y": 90.68,
+                    "w": 8.36,
+                    "h": 2.55
+                  },
+                  {
+                    "text": "How",
+                    "x": 23.25,
+                    "y": 95.96,
+                    "w": 9.38,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "many",
+                    "x": 34.17,
+                    "y": 95.96,
+                    "w": 12.18,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "ducks",
+                    "x": 47.9,
+                    "y": 95.96,
+                    "w": 14.0,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "do",
+                    "x": 63.44,
+                    "y": 95.96,
+                    "w": 5.6,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "you",
+                    "x": 70.58,
+                    "y": 95.96,
+                    "w": 8.4,
+                    "h": 3.09
+                  },
+                  {
+                    "text": "see",
+                    "x": 80.52,
+                    "y": 95.96,
+                    "w": 8.4,
+                    "h": 3.09
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "and his parents are at farm Mum Honey let's go to Animal Field Great Wow Mum They're cows They're so cute Look Mum What are those Mum Cool I like horses Dad look over there Dad Yes they are Seven Dad No there are six Look They're horses What are these Are those ducks The white one is hen How many ducks do you see",
+          "answer": "官方《答案全解全析》P33（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p33.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g4b-unit-4-p56",
+      "heading": "原书 P56",
+      "questions": [
+        {
+          "id": "primary-english-g4b-unit-4-p56-q1",
+          "title": "[P56] 八、在农场上能发现许多植物和动物。选择合适的句子补全对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g4b-unit-4/assets/p56-q1.jpg",
+                "label": "八、在农场上能发现许多植物和动物。选择合适的句子补全对话。",
+                "words": [
+                  {
+                    "text": "Welcome",
+                    "x": 12.94,
+                    "y": 10.74,
+                    "w": 19.74,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "to",
+                    "x": 34.17,
+                    "y": 10.74,
+                    "w": 5.44,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "our",
+                    "x": 41.11,
+                    "y": 10.74,
+                    "w": 8.17,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "farm",
+                    "x": 50.78,
+                    "y": 10.74,
+                    "w": 11.84,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "Where",
+                    "x": 12.56,
+                    "y": 14.87,
+                    "w": 14.42,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "is",
+                    "x": 28.46,
+                    "y": 14.87,
+                    "w": 4.18,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "the",
+                    "x": 34.11,
+                    "y": 14.87,
+                    "w": 8.08,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "garden",
+                    "x": 68.2,
+                    "y": 14.87,
+                    "w": 16.17,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "This",
+                    "x": 35.78,
+                    "y": 19.3,
+                    "w": 9.3,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "way",
+                    "x": 46.51,
+                    "y": 19.3,
+                    "w": 8.77,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "please",
+                    "x": 58.16,
+                    "y": 19.3,
+                    "w": 14.53,
+                    "h": 2.37
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 13.1,
+                    "y": 27.87,
+                    "w": 8.09,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "they",
+                    "x": 24.15,
+                    "y": 27.87,
+                    "w": 10.78,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "are",
+                    "x": 36.41,
+                    "y": 27.87,
+                    "w": 8.09,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "What",
+                    "x": 12.43,
+                    "y": 32.01,
+                    "w": 10.8,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "are",
+                    "x": 24.6,
+                    "y": 32.01,
+                    "w": 7.45,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "those",
+                    "x": 33.42,
+                    "y": 32.01,
+                    "w": 12.41,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "orange",
+                    "x": 47.2,
+                    "y": 32.01,
+                    "w": 14.9,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "Wow",
+                    "x": 12.99,
+                    "y": 40.47,
+                    "w": 10.17,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "There",
+                    "x": 26.19,
+                    "y": 40.47,
+                    "w": 13.75,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "are",
+                    "x": 41.45,
+                    "y": 40.47,
+                    "w": 8.25,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "so",
+                    "x": 51.22,
+                    "y": 40.47,
+                    "w": 5.5,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "many",
+                    "x": 58.23,
+                    "y": 40.47,
+                    "w": 11.96,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "animals",
+                    "x": 71.7,
+                    "y": 40.47,
+                    "w": 17.74,
+                    "h": 2.67
+                  },
+                  {
+                    "text": "They",
+                    "x": 13.47,
+                    "y": 49.29,
+                    "w": 10.88,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "are",
+                    "x": 25.84,
+                    "y": 49.29,
+                    "w": 8.16,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "and",
+                    "x": 50.58,
+                    "y": 49.29,
+                    "w": 8.16,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "goats",
+                    "x": 60.23,
+                    "y": 49.29,
+                    "w": 13.59,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "We",
+                    "x": 13.49,
+                    "y": 57.81,
+                    "w": 6.66,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "have",
+                    "x": 21.71,
+                    "y": 57.81,
+                    "w": 11.33,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "forty",
+                    "x": 34.59,
+                    "y": 57.81,
+                    "w": 14.16,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "and",
+                    "x": 66.03,
+                    "y": 57.81,
+                    "w": 8.5,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "goats",
+                    "x": 13.9,
+                    "y": 62.2,
+                    "w": 13.79,
+                    "h": 2.97
+                  },
+                  {
+                    "text": "Wow",
+                    "x": 13.61,
+                    "y": 66.63,
+                    "w": 10.3,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "There",
+                    "x": 26.97,
+                    "y": 66.63,
+                    "w": 13.92,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "are",
+                    "x": 42.43,
+                    "y": 66.63,
+                    "w": 8.35,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "so",
+                    "x": 52.31,
+                    "y": 66.63,
+                    "w": 5.57,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "many",
+                    "x": 59.42,
+                    "y": 66.63,
+                    "w": 12.11,
+                    "h": 2.62
+                  },
+                  {
+                    "text": "What",
+                    "x": 17.77,
+                    "y": 72.93,
+                    "w": 12.26,
+                    "h": 2.17
+                  },
+                  {
+                    "text": "are",
+                    "x": 31.59,
+                    "y": 72.93,
+                    "w": 8.46,
+                    "h": 2.17
+                  },
+                  {
+                    "text": "those",
+                    "x": 41.6,
+                    "y": 72.93,
+                    "w": 14.1,
+                    "h": 2.17
+                  },
+                  {
+                    "text": "They",
+                    "x": 17.17,
+                    "y": 77.27,
+                    "w": 10.95,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "are",
+                    "x": 29.63,
+                    "y": 77.27,
+                    "w": 8.21,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "carrots",
+                    "x": 39.35,
+                    "y": 77.27,
+                    "w": 19.17,
+                    "h": 2.52
+                  },
+                  {
+                    "text": "How",
+                    "x": 17.34,
+                    "y": 81.2,
+                    "w": 9.43,
+                    "h": 3.12
+                  },
+                  {
+                    "text": "many",
+                    "x": 28.32,
+                    "y": 81.2,
+                    "w": 12.25,
+                    "h": 3.12
+                  },
+                  {
+                    "text": "and",
+                    "x": 57.75,
+                    "y": 81.2,
+                    "w": 8.45,
+                    "h": 3.12
+                  },
+                  {
+                    "text": "goats",
+                    "x": 67.75,
+                    "y": 81.2,
+                    "w": 14.08,
+                    "h": 3.12
+                  },
+                  {
+                    "text": "do",
+                    "x": 83.38,
+                    "y": 81.2,
+                    "w": 5.63,
+                    "h": 3.12
+                  },
+                  {
+                    "text": "you",
+                    "x": 17.89,
+                    "y": 85.74,
+                    "w": 8.28,
+                    "h": 2.87
+                  },
+                  {
+                    "text": "have",
+                    "x": 27.69,
+                    "y": 85.74,
+                    "w": 11.04,
+                    "h": 2.87
+                  },
+                  {
+                    "text": "It's",
+                    "x": 17.59,
+                    "y": 90.02,
+                    "w": 8.79,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "over",
+                    "x": 27.94,
+                    "y": 90.02,
+                    "w": 11.34,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "there",
+                    "x": 40.84,
+                    "y": 90.02,
+                    "w": 14.18,
+                    "h": 2.47
+                  },
+                  {
+                    "text": "Are",
+                    "x": 17.87,
+                    "y": 94.61,
+                    "w": 8.13,
+                    "h": 1.97
+                  },
+                  {
+                    "text": "these",
+                    "x": 27.49,
+                    "y": 94.61,
+                    "w": 13.56,
+                    "h": 1.97
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Welcome to our farm Where is the garden This way please Yes they are What are those orange Wow There are so many animals They are and goats We have forty and goats Wow There are so many What are those They are carrots How many and goats do you have It's over there Are these",
+          "answer": "官方《答案全解全析》P33（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g4b-unit-4/assets/ans-p33.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1925 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2024-06/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2024年6月大学英语四级真题（第2套）",
+  "source": "CET4 · 2024-06 · 第02套",
+  "sessionLabel": "2024年6月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is seeking students'opinions on whether university sports facilities should be open to the public.You are now to wri",
+  "readingPreview": "How to better work towards long-term goals",
+  "sections": [
+    {
+      "id": "cet4-2024-06-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is seeking students'opinions on whether university sports facilities should be open to the public.You are now to write an essay to express your view.You will have 30 minutesfor the task. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is seeking students'opinions on whether university sports facilities should be open to the public.You are now to write an essay to express your view.You will have 30 minutesfor the task. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2024-06-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section,you will hear three news reports.At the end ofeach news report,you will hear two or three questions.Both the news report and the questions will bespoken only once.Afier you hear a question,you must choose the best answer from the four choices marked A),B),C)andD).Then mark the corresponding letter on Answer Sheet I with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It hit a bird shortly after takeoff."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Its crew members went on strike."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It narrowly escaped a plane crash when turning around."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Its captain got slightly injured during the forced landing."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Panic."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Nervous."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Relieved."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Contented."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is now kept in a secure area."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He has escaped the zoo once again."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has been caught a second time."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He finally disappeared six days ago."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Squeezed"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Threatened."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Disappointed"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Frustrated."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is condemned as a crazy idea."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is enriching the city's night life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is questioned by local residents."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is giving rise to safety concerns."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Avoid entering one-way streets"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Ensure the safety of pedestrians."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Follow all the traffic rules drivers do."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Give way to automobiles at all times."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To ease the city's busy traffic."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To bring new life into the city."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To add a new means of transport."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To reduce the city's air pollution."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2024-06-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section,you will hear two long conversations.At the end ofeach conversation,you will hear four questions.Both the conversation and the questions will bespoken only once.After you hear a question,you ·2024年6月四级真题(第二套) · 10 must choose the best answerfrom thefour choices marked A),B),C)and D).Thenmarkthe corresponding letter onAnswer Sheet 1with a single line through the centre",
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Take it seriously."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Discuss it regularly."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Make it sound scary."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Talk about it openly."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are basedon the conversationyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Byshopping around for the best deals."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By making abstract sums relevant."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By citing concrete examples"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By visiting discount stores."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are basedon the conversationyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Paying their kids to help with housework"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Setting kids a good example by sharing chores"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Giving kidspocket money according to their needs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Urging kids to deposit some of their gift money."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are basedon the conversationyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The importance of cutting down family expenses.C)The delight in seeing their savings grow."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The need to learn important lessons from her elders.D)The necessity of saving into a pension."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are basedon the conversationyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is a successful businessman."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He reviews books on political affairs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has published a new bestseller."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He has worked in several banks."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The man's ideas about education"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The man's academic background."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The man's attempts at drawing public attention."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The man's proposals to solve economic problems"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To reduce students'financial burden."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To motivate all students to be successful."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To give students incentive to excel in economics."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To provide remedies for students'poor performance"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Improving school budgeting."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Increasing tuition fees."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Seeking donations."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Raising taxes."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section,you will hear three passages.At the end ofeach passage,you will hear three orfour questions.Both the passage and the questions will bespoken only once.After you hear a question,you must choose the best answer from thefour choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To show his sympathy towards people always being busy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To prevent people from complaining about being“busy”."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To call on busy people to take care of themselves."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To help busy people to sort out their priorities."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Avoid saying we are busy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Reflect on their true purpose"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Describeour schedule in detail."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Respond as most busy people do."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To show their achievements resulted fromgreat efforts."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To prove they stand out as accomplished professionals."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To cover up their failure to achieve some purpose"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To tell others a complete lie about their inability."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They will help one reduce fear"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They should become so popular."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will be less challenging after a time."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They should cover so many different types"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passageyou have just heard"
+        },
+        {
+          "id": "cet4-2024-06-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To break one's ultimate limits."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To stop being extremely afraid"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To avoid dangerous mistakes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To enjoy the sports to the full."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passageyou have just heard"
+        },
+        {
+          "id": "cet4-2024-06-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By allowing our motivation to be at an all-time high.C)By burning as many as 300 calories per hour."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By stopping us hurting the same muscles repeatedly.D)By enabling us to get an all-over workout"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passageyou have just heard"
+        },
+        {
+          "id": "cet4-2024-06-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It isnatural"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is instrumental."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is personal"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is vital."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To guard against being perceived negatively."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To prevent themselves from being isolated."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To conceal personality preferences."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To maintain workplace harmony."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It helps to enhance team spirit"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It stimulates innovative ideas"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It helps to resolve problems."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It facilitates policy-making."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "An innovative mind."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Corporate culture."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Mutual trust."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A healthy mentality."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions:In this section,there is a passage with ten blanks.You are required to select one wordfor each blank from a list ofchoices given in a word bankfollowing the passage.Read the passage through carefully before making your choices.Each choice in the bank is identified by a letter.Please mark the corresponding letterfor each item on Answer Sheet 2 with a single line through the centre.You may not use any ofthe words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "A team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.",
+            "To arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.",
+            "What is the ___32___ of this effect?The researchers suggest that power differences between the genders— that is,men having more power in society—might be a key determinant(决定因素).For instance,in a follow-up study conducted with a sample of 300 students,the researchers ___33___ power dynamics in an interpersonal setting to see if this would influence communicative abstraction.They found that participants in a high-power interviewer role were more likely to give abstract descriptions of behaviors than were participants in a low-power interviewee role.This suggests that communicating more abstractly does not reflect a ___34___ tendency of men or women but rather ___35___ within specific contexts."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "approximately"
+        },
+        {
+          "label": "B",
+          "word": "attaining"
+        },
+        {
+          "label": "C",
+          "word": "conclusion"
+        },
+        {
+          "label": "D",
+          "word": "difficult"
+        },
+        {
+          "label": "E",
+          "word": "emerges"
+        },
+        {
+          "label": "F",
+          "word": "fixed"
+        },
+        {
+          "label": "G",
+          "word": "ignored"
+        },
+        {
+          "label": "H",
+          "word": "legally"
+        },
+        {
+          "label": "I",
+          "word": "manipulated"
+        },
+        {
+          "label": "J",
+          "word": "recommended"
+        },
+        {
+          "label": "K",
+          "word": "refraining"
+        },
+        {
+          "label": "L",
+          "word": "signals"
+        },
+        {
+          "label": "M",
+          "word": "significantly"
+        },
+        {
+          "label": "N",
+          "word": "source"
+        },
+        {
+          "label": "O",
+          "word": "ultimate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nA team of researchers led by Priyanka Joshi examined the degree to which men and women relied on “communicative abstraction”to verbally convey their ideas and emotions.Communicative abstraction, according to the researchers,reflects the tendency of people to use“abstract speech that focuses on the broader picture and26 purpose of action rather than concrete speech focusing on details and the means of ___27___ action.”Interestingly,they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ ,the researchers examined the linguistic(语言的)patterns of men and women in over 600,000 blog posts written on websites.To do this,the researchers computed abstractness ratings for ___29___ 40,000 commonly used words in the English language.Words considered to be concrete ·2024年6月四级真题(第二套) · 12 could be easily visualized,such as “table”or“chair”.Words that were more ___30___ to visualize,for example, “justice”or“morality”were considered to be more abstract.They found that men used ___31___ more abstract language in their blog posts.\n\nWhat is the ___32___ of this effect?The researchers suggest that power differences between the gend",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2024-06-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section,you are going to read a passage with ten statements attached to it.Each statement contains information given in one of the paragraphs.Identify the paragraph from which the information is derived.You may choose a paragraph more than once.Each paragraph is marked with a letter.Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "How to better work towards long-term goals",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Hal Hershfield,a psychologist at the UCLA Anderson School ofManagement,wanted to know why people weren't saving for retirement.Across the board,people are living longer.Logically,they'll need more money to live comfortably in their post-work years.And yet,savings rates in the U.S.have gone down in recent decades,not up."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "To help explain this seemingly irrational behavior,Hershfield and his team scanned the brains of study participants while asking them to what degree various traits(特征)—like “honorable”or “funny”—applied to their current self,their future self,a current other,or a future other.As participants answered,Hershfield's team recorded which parts of their brains lit up.Unsurprisingly,people's brains were most active when thinking about their current selves and least active when thinking about a current other.But the team found that participants'brain activity while considering their future selves more closely resembled their brain activity while thinking about a current other rather than the current self."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Put in practical terms,when thinking of yourself in a month or a year or a decade,your brain registers that person in ways similar to how it would registerTaylor Swift or the mailman.Understood in that way,saving for retirement is the equivalentof giving money away to someone elseentirely"
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "In light of Hershfield's study,one simple question arises:Is it possible to make our present selves give a damn about our future selves?The answers are anything but simple."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Seen through the lens ofthe present self versus the future self,our self-defeating actions—like choosing to watch television rather than go to the gym—suddenly make perfect sense.We get to enjoy the very concrete, immediate benefits of our actions while someone else (namely,our future selves)suffers the hypothetical (假设的),far-off consequences.As a result,the decisions we make for our present selves often look very different from our decisions for our future selves.We believe that tomorrow.will be different.We believe that we will be different tomorrow;but in doing so,we prioritize our current mood over the consequences of our inaction for the future self."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Understanding our procrastination(拖延)through the lens of the present and future selves,we're left with three possible solutions:The first is to force your future selfto do whatever your present selfdoesn't want to do.The second is to convinceyour presentself that your future self is,in fact,still you.If the central problem is that we think of our future selves as other people,it follows that trying to identify more closely with our future selves will encourage us to make better long-term decisions."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "In a follow-up study,Hershfield wanted to explore ways to bridge the disconnect between the present and future selves and encourage people to save more for retirement.He and his team took photos of study participants,and then used image processing to visually age their faces.Participants were then placed in a virtual reality setting where they could look into a mirror and see their aged selves looking back at them. Participants who saw their aged selves said they would save 30%more oftheir salary for retirement than the control group."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Whatever your long-term goals may be—getting in better shape,launching your own business,writing a book—thinking about your deadline in terms of days rather than months or years can help you wrap your mind around how close the future really is."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "The third solution is to forget about your future self and use your present self's love of instant gratifcation (满足感)to your advantage.While the two tactics(手段)above can be effective in making better long-term choices,in the end,you're still struggling against human nature.Our brains are hardwired for instant gratification.Instead of fighting your present self's need for immediate rewards,why not use it to your advantage?When most of us set goals,we focus on long-term results we want to see— e.g.,losing weight,getting a promotion,retiring in comfort,etc.While those visions of our future selves can be inspiring,when it comes to actually doing the day-to-day work,it may be more effective to reframe activities in terms of their immediate,or at least very near-term,rewards."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Take writing this article,for instance.It's easy for me to imagine how amazing it will feel at the end of the workday to have this article done.This isn't just my opinion.Research partners Kaitlin Woolley of Cornell University and Ayelet Fishbach ofthe University of Chicago have made a career out of studying the differences between the goals that people achieve and the ones that fall to the wayside ·2024年6月四级真题(第二套) · 14"
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "“In onestudy,we asked people online about the goals they set at the beginning of the year.Most people set goals to achieve delayed,long-term benefits,such as career advancement,debt repayment,or improved health.We asked these individuals how enjoyable it was to pursue their goal,as well as how important their goal was.We also asked whether they were still working on their goals two months after setting them.We found that enjoyment predicted people's goal persistence two months after setting the goal far more than how important they rated their goal to be,”Woolley said."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "This pattern held true across a wide variety of goals from exercising to studying to eating healthier foods For example,people ate 50%more ofa healthy food when directed to focus on the good taste rather than the long-term health benefits.Other studies have shown a greater uptake of exercise in people who were told to think ofthe enjoyment of doing the exercise now rather than future health gains."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "These findings suggest that when it comes to achieving your goals,enjoying the process itself is more important than wanting the long-term benefits.In other words,present self trumps(战胜)future self.Who says instant gratification has to be a bad thing?By all means,set ambitiouslong-term goals for your future self,but when it comes to actually following through day-to-day,make sure your present selfknows what's in it for her too."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Our brains are genetically determined to satisfy immediate desires.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Taken in a practical way,saving for post-work years is like givingmoney away to others",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Research found that,as regards achievement of one's goals,it is important to focus more on enjoying the process than the long-termbenefits",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Regarding our future selves as still being ourselves will help us make better long-term decisions",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Savings rates in America have dropped in recent decades even though people's life expectancy has increased.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Researchers found that enjoyment rather than importance enabledpeople to persist in their goals.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. When making decisions,we give priority to our current frame of mind without thinking much of the consequences.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. People ate more of a healthy food when they focused on its good taste instead ofits long-term benefits",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. As was expected,when people thought of their present selves,their brains were observed to become more active",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Researchers found that participants who saw the images oftheir aged selves would save more for their later years than those whodidn't.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section.Each passage is followed bysome questions or unfinished statements.For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the correspondingletter on Answer Sheet 2 with a single line through thecentre",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.",
+            "Willpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.",
+            "The best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.",
+            "The art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What does the author say we need to do to strengthen our willpower?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Keep it under control."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Apply it continuously."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Learn from entrepreneurs"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Aim at success determinedly."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.\n\nWillpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.\n\nThe best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.\n\nThe art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+        },
+        {
+          "id": "cet4-2024-06-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. How are almost half of ourdaily actions performed according to the passage?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Out of habit."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "With determination."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Like muscle building."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By self-discipline"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.\n\nWillpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.\n\nThe best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.\n\nThe art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+        },
+        {
+          "id": "cet4-2024-06-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What will help people stick to doing something constructive automatically?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Practising it on a day-to-day basis"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Associating it with improving health."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Possessing a reasonable amount of talent"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Foreseeing the desired outcome it will yield."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.\n\nWillpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.\n\nThe best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.\n\nThe art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+        },
+        {
+          "id": "cet4-2024-06-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. How does the art of self-control help us succeed?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By allowing us to remain clear-headed permanently.C)By enabling us to takepositive actions"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By enabling us to alter our behaviors constantly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By allowing us toavoid taking risks."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.\n\nWillpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.\n\nThe best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.\n\nThe art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+        },
+        {
+          "id": "cet4-2024-06-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. Why can it be difficult for us to maintain self-control?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Most of us are not in the habit of exercising self-control."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "We may not get immediate rewards from self-control."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Self-control tends to be associated with pains."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Self-control only brings about small benefits ·2024年6月四级真题(第二套) · 16"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "People often wonder why some entrepreneurs have greater success than others.Is it habits,connections, luck,work ethic or any other behavior?I believe the key to success is willpower.Willpower is the ability to control yourself.It is a strong determination that allows you to do something difficult.It is a behavior we are bornwith more than onewe learn;however,it is possible to not only learn it,but also strengthen it with constant exercise.\n\nWillpower isjust like a muscle;to keep it strong you need to constantly exercise it.People with a great amount of willpower have the discipline to develop positive,successful habits.Even with an incredible amount of talent,without the discipline and motivation to create positive habits,it can be difficult to achieve success. Willpower and habits go hand in hand.It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success.Almost half of our daily actions are part of our habits and not decisions,so once the correct habits are in place,you will automatically perform those tasks on a day-today basis.\n\nThe best way to create and stick to a habit is to have strong motivation.It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids,or if your business is something you're passionate about.Having a valuable outcome associated with a habit will help you stick to that habit permanently.\n\nThe art of self-control is one that most successful individuals have mastered.Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do. Because there is a delayed satisfaction associated with self-control,it can be easy to get off track.However if you work on sticking to those small positive habits one day at a time,it becomes easier to stay strong and achieve that delayed reward.Once a reward is achieved,it is much easier to continue sticking to your habits"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.",
+            "Funding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the passage mainly discuss regarding scientific research?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Its foundation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Its rewards."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Its prospect"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Itsfunding"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.\n\nFunding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+        },
+        {
+          "id": "cet4-2024-06-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What do we learn from the passage about researchers like birdwatchers and rock collectors?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They have little access to government funding."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They can do research with limited resources."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They can do amateur work in their own fields."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have no means for large-scale research."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.\n\nFunding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+        },
+        {
+          "id": "cet4-2024-06-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What would scientific studies look like in a perfect world according to the author?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They would be totally unbiased."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They would be independently funded."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They would be responsibly conducted."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They would be strictly supervised."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.\n\nFunding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+        },
+        {
+          "id": "cet4-2024-06-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What does the author say about companies and special interest groups?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They try hard to pull down the safeguards for research."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They make extra efforts to research their own products."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They provide valuable resources for scientific research."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They reap the most benefits from scientific research"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.\n\nFunding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+        },
+        {
+          "id": "cet4-2024-06-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the author think of research funded by industry or special interest groups?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Its recommendations should be examined for feasibility."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Its misleading results should be corrected in time."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Its validity should be checked with additional care."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Its hidden biases should be identified independently."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Today,most scientific research is funded by government grants,companies doing research and development,and non-profit foundations.As a society,we reap the rewards from this science,but we also help pay for it.You indirectly support science through taxes you pay,products and services you purchase,and donations you make.\n\nFunding for science has changed with the times.Historically,science has been largely supported through private patronage(资助),church sponsorship,or simply paying for the research yourself.Today,researchers are likely to be funded by a mix of grants from various government agencies,institutions,and foundations.Other research is funded by private companies.Such corporate sponsorship is widespread in some fields.Almost 75% of U.S.clinical trials in medicine are paid for by private companies.And,ofcourse,some researchers today still fund small-scale studies out oftheir own pockets.Most of us can't afford to do nuclear research as a private hobby,but birdwatchers,rock collectors,and others can do real research on a limited budget. In a perfect world,money wouldn't matter—all scientific studies would be completely objective.But in the real world,funding may introduce biases.Drug research sponsored by the pharmaceutical(制药的)industry is more likely to end up favoring the drug under consideration than studies sponsored by government grants or charitable organizations.Similarly,nutrition research sponsored by the food industry is more likely to end up favoring the food under consideration than independently funded research. So what should we make of all this?Should we ignore any research funded by companies or special interest groups?Certainly not.These groups provide invaluable funding for scientific research.Furthermore,science has many safeguards in place to catch instances of bias that affect research outcomes.Ultimately,misleading results will be corrected as science proceeds;however,this process takes time.Meanwhile,it pays to examine studies funded by industry or special interest groups with extra care.Are the results consistent with other independently funded studies?What do other scientists have to say about this research?A little examination can go a long way towards identifying bias associated with the funding source."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part,you are allowed 30 minutes to translate a passage from Chinese into English.You should write your answer on Answer Sheet 2.",
+      "translationSource": "农历(the lunar calendar)起源于数千年前的中国，根据太阳和月亮的运行规律制定。长期以来，农历在农业生产和人们日常生活中发挥着重要作用。古人依据农历记录日期、安排农活，以便最有效地利用自然资源和气候条件，提高农作物的产量和质量。中国的春节、中秋节等传统节日的日期都基于农历。农历是中国传统文化的重要组成部分，当今依然广为使用。·2024年6月四级真题(第二套) · 18",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2024-06-02.mp3",
+    "duration": "23:36",
+    "note": "",
+    "transcriptImages": [
+      "/data/papers/cet4/2024-06/02/assets/transcript-p01.jpg",
+      "/data/papers/cet4/2024-06/02/assets/transcript-p02.jpg",
+      "/data/papers/cet4/2024-06/02/assets/transcript-p03.jpg"
+    ],
+    "transcript": "2024年6月大学英语四级考试真题第二套听力原文译文\nSection A\nNewsReportOne\n[1]周日上午，捷蓝航空公司一架从西棕榈滩飞往纽约的飞机在撞上一只鸟后被迫掉头降落。这架\n从棕榈滩国际机场飞往拉瓜迪亚机场的飞机在起飞几分钟后就因撞上鸟而掉头。\n飞机上没有人员伤亡报告。在距第一次起飞尝试7.5小时之后，航班再次起飞。乘客布莱恩·希\n利说：“那就像一瞬间的恐慌·…造成飞机上乘客的紧张反应。[2]人们完全安静了下来，当飞机停稳\n后才松了一口气。”捷蓝航空公司的一封电子邮件写道：“我们的团队正在努力为后续航班的乘客提供\n便利。”\nNews Report Two\n一条致命的蛇在逃离动物园后终于被找到，但它又第二次溜走了。上周，当工作人员发现这条毒蛇\n失踪后，该景点（动物园）被迫关闭。\n经过六天的拼命搜寻，工作人员终于找到了它，并将其安置在一个据说安全的区域。[3]不过，这\n条蛇似乎并不喜欢动物园，因为它再一次出逃了。[4这条蛇对动物园来说是新来者，但它已经让动物\n园的工作人员感到挫败了。工作人员认为，它是从蛇屋内新安装的节能灯泡周围的缝隙中挤出来的。它\n第一次被找到是因为工作人员带来了一台特殊的机器，在一个墙洞中追踪到了它。\n这种蛇是野外最致命和最具毒性的一种蛇，体长可达3至5米。\nNews Report Three\n自本月初杰克逊维尔市中心推出为期一年的电动自行车试点项目以来，电动自行车在市中心掀起\n了一股热潮。[5]但它们也引发了安全担忧，主要是在夜间，一些骑行者不遵守道路交通规则。\n随着夜幕降临，人们经常看到成群结队的骑行者在街道和人行道上向各个方向骑行。这就增加了\n发生危险事故的概率。\n[6]电动自行车骑行者必须遵守和开车一样的规则。这意味着不能闯红灯，也不能在单行道上逆行。\n[7]市议员安娜·坎伯在将电动自行车引入杰克逊维尔，为市中心带来新的活力方面发挥了重要\n作用。她也意识到了人们的担忧。坎伯说：“人们可以享受乐趣，但司机和骑行者都有责任在路上\n集中注意力。千万不要以为司机会停车或看到你。”\nSectionB\nConversationOne\n男：教孩子们如何存钱和消费的最佳方法是什么？\n女：18你应该把钱作为一个经常讨论的话题。最好从小就开始讨论，这样钱就是一个本能的而不是可\n怕的话题了。\n男：在我们家，我们会公开讨论假期预算、税收如何减少收入以及如何货比三家以获得最佳优惠等问题。\n女：的确如此。[9]通过实际例子让孩子们真正了解钱也很重要。比如，算出我们使用披萨折扣券能省\n多少钱，这比抽象的金额更有意义。\n男：[10]我们也会给孩子们零花钱，他们得到的零花钱数额与家务劳动挂钩，比如倒垃圾桶和清空洗\n碗机。\n女：[10]我们也是这么做的，而且是根据他们的年龄支付的。每年增加两英镑，这样他们就能看到钱的\n数额在增长。\n男：教他们存钱很重要。我们在他们小的时候就为他们开设了储蓄账户。过完生日和圣诞节后，他们就\n会去一家分行把红包钱存进去。\n女：哦，我还没考虑过这样做。我们家里有透明的存钱罐让他们放零钱，这样他们就能看到自己的存款\n在增长。\n男：时机成熟时，我会开始和孩子们讨论投资的问题，让他们看看为他们升学所存的钱是如何增长的。\n女：[11]我经常跟我的大女儿谈论储蓄养老金的重要性。她刚刚开始一份兼职工作，正考虑不缴纳养老\n金。幸运的是，我说服了她。\n男：是的，这是非常重要的一课。\nConversationTwo\n女：欢迎来到《书评》。[12]我们今天的嘉宾是约翰·班克斯，他是畅销新书《奖励成功》的作者。\n男：很高兴来到这里，简。\n女：您的书已经卖出了200万册，但在我们讨论它为何受到如此多的关注之前，让我们先来谈谈您的背\n景。您是一位经济学家，并在大学里教了20年书？\n男：实际上，我当了25年的教授。然后，在过去的10年里，我一直在做政治顾问，就我们国家的问题\n向国家层面的政治家提供建议。\n女：您在书中讨论了其中的三个问题，即改善公共教育、减轻国家医疗负担和增加个人储蓄。[13]但您\n关于教育的观点是最有争议的。\n男：当然。很多人认为我在试图惩罚成绩不好的学生，[14]而实际上我的目标是给所有学生更多成功的\n动力。\n女：我不太同意您的观点。您提出给取得好成绩的学生支付现金奖励的建议就是一个特别的问题。那成\n绩不好的学生呢？您似乎在责怪他们没有取得成功，而学习成绩差并不是孩子的错。\n男：但我的建议不仅仅是奖励成绩好的学生，还包括有所进步的学生。\n女：好吧，对该方案的另一个批评是现金奖励本身。钱从哪里来？\n男：如果学生表现得更好，我们花在学校教育上的钱就会减少。所以，到头来，奖励的钱会自己给自己\n买单。\n女：那现在呢？在此期间，我们如何为奖励提供资金？\n男：嗯，[15]通过增加税收或将预算中其他方面的资金转入教育。\nSection C\nPassage One\n实说，我从我遇到的大多数人那里听到了同样的答案。于是我开始思考：“你猜怎么着？每个人都很忙！”\n我很忙，你很忙，大家都很忙。所以，你忙碌并没有让我产生任何同情心。因为“忙碌”就是这个世界\n的现状。\n[16]因此，我发起了一场运动，让人们停止抱怨“忙碌”。这听起来可能很残酷，但事实是，没\n有人在乎。在一个忙碌的世界里，“忙碌”并不会脱颖而出，也不意味着有成效、有创造力、有成就或\n很专业。\n史蒂夫·马拉波利曾经说过：“当有人告诉你他们太“忙”的时候，这并不是他们日程安排的反映，\n而是反映了你在他们日程安排中的位置。”唐娜·林恩·霍普也说过：“忙碌并不意味着更好。我从不\n美慕忙碌的人一—那些喜欢向他人炫耀自己的忙碌生活的人。”\n事实是，没有人真的太忙一—只是事情的轻重缓急而已。[17]所以，下次有人问你过得怎么样时，\n也许可以换一种方式回答。[18]根据我的经验，“我很忙”这个回答其实是在掩盖一个事实，那就是他\n们并没有实现自己真正的目标。而“忙碌”则是他们对自己说的一个谎言，用来解释为什么他们无法实\n现目标。\nPassageTwo\n越来越多的人开始参与极限运动，如滑雪板运动、滑板运动、山地自行车等。为什么这些运动变得如\n此受欢迎？\n极限运动可能优于其他任何运动的一点就是帮助你消除恐惧。[19]说它们的主要功能是减少恐惧，听\n起来可能有些奇怪。但一段时间后，你对生活中其他事物的恐惧反应就会大大降低。毕竞，如果你能从飞\n机或桥上跳下，那么你就能轻松面对其他任何事情。\n[20]在进行极限运动时，你必须变得更加专注。你会被推到极限，如果你不集中注意力，你就会犯下\n危险的错误。在享受极限运动的过程中学会专注，将有助于你在工作中保持专注，使你更加高效，最终取\n得更大的成功。\n保持身体健康固然很好，但常规的锻炼方式和体育运动只是反复锻炼同一块肌肉。[21]在极限运动中，\n你会锻炼到完全不同的肌肉，这意味着你将得到全面的锻炼。极限运动也比其他运动消耗更多的卡路里。\n例如，滑板每小时可消耗多达500卡路里的热量。而篮球运动在相同时间内可消耗约300卡路里。\n当你发现自己可以克服极限运动中的身体或心理挑战时，你会感到自己是个超人，自信心也会达到前\n所未有的高度。\nPassageThree\n[22]我们中的大多数人都曾在团队或组织中，围绕我们正在讨论的想法或决策，与一起工作的人\n发生过冲突。冲突是正常的。我们每个人都带着不同的生活和工作经历。我们都有不同的个性偏好和\n倾向。对于如何处理政策、计划或问题，我们的想法也不尽相同。\n[23]但是，我们往往会陷入这样一种境地，即我们认为冲突是不好的一一我们想要避免冲突，以\n保持工作场所的和谐。这可能是因为有些人想要不惜一切代价避免冲突，毕竞他们还要一起工作。但\n是这种人为的和谐并不能解决问题。\n[24]富有成效的冲突是那些想要推进和做更多事情的团队和组织的一个重要组成部分。没有冲突，\n我们往往会陷入这种人为的和谐之中，人们因为害怕与他人发生冲突而不敢表达潜在的创新想法。\n[25]但是，如果你处于一个有信任基础的地方，冲突可以非常富有成效。它可以提高团队的创新\n能力和信任度。冲突这个过程可能让人不自在，但是好的领导者和健康的团队都会认识到，富有成效\n和正常合理的冲突是团队运作的一个重要组成部分。"
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2024-06/02/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    }
+  ]
+}

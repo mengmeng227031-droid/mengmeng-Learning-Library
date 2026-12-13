@@ -1,0 +1,2039 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2026-06/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2026年6月大学英语四级真题（第1套）",
+  "source": "CET4 · 2026-06 · 第01套",
+  "sessionLabel": "2026年6月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose the university newspaper is inviting submissions from the students for its coming edition on future applications of robots on campus",
+  "readingPreview": "The Star Quality of New Zea land 's Great Barrier Island",
+  "sections": [
+    {
+      "id": "cet4-2026-06-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose the university newspaper is inviting submissions from the students for its coming edition on future applications of robots on campus. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose the university newspaper is inviting submissions from the students for its coming edition on future applications of robots on campus. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+      "questions": [],
+      "writingSample": "The Application of Robots in Future Campus Life\n\nConcerning the application of robots in future campus life, individuals may hold differing views, but my\n\nimpressions can be detailed as follows.\n\nOn the one hand, due to the advance in the information technology revolution and the great popularity of\n\nvarious digital devices, intelligent robots are no longer a luxury for schools. Various types of service 1 obots have\n\nemerged one after another, which makes campus life more convenient and efficient. For example, they can help\n\ncarry heavy books and answer common questions. On the other hand, we should not overlook the potential\n\nproblem: if students become over-dependent on robots for learning, how can we expect them to develop\n\nindependent thinking and problem-solving skills? If they rely too much on machines, there is a str ong possibility\n\nthat their creativity will be weakened.\n\nAccordingly, joint efforts must be made by educators and technology developers to ensure that robots serve as\n\nassistants rather than replacements. As for us college students, it is a wise choice to use robots wisely w hi le\n\nkeeping our own initiative in le arming instead of letting machines think for us."
+    },
+    {
+      "id": "cet4-2026-06-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He had bought meals with his online food ordering account."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "His son had used his cell phone to pay for playing a game."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "His son had ordered food from s ever al restaurants."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He had dined out at a famous five-star restaur ant."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "T each his son a lcss on."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Change his password."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Ask his ncighb ors for help."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Buy a big ger refrigerator."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They examined how visitors affected animal behaviour in zoos."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They stu died when the best time to feed animals in public was."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They stu died how animals adapted themselves to life in zoos."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They examined what behaviours indicated animal bore dom."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They social ise with zoo keepers as well as with each other."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They show good adaptability to living with humans."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They have been kept as pets by humans."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have been born and raised in zoos."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Adjusting it."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Suspending it."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Re evaluating it."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Expanding it."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They could buy an electric bike for $400 in April."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They could buy their first electric bike at a discount."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They could enjoy free after-sale service for their purchase."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They could get $1,200 from government funds if they qualified. 2026年6月大学英语四级考试真题（第1套）2"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2026-06-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Put 400 more electric bikes on its streets."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Increase the program funding by 8 percent."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Resume its electric bike incentive program."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Invest millions of dollars into the local economy."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "C"
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2026-06-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear tuo long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The coin collection."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The primitive too ls."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The ancient ornaments."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The 2,000-year-old clothes."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is charming with narrow but beautiful streets."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It attracts visitors from every corner of the w or ld."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has flowers displayed around the Trevi Fountain."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is more attractive than the pictures in guide books."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is covered with wild grass."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is very famous and pretty."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is located away from an old church."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is surrounded by Span ish-style houses."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Ask K at hy what her plan is."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Tell K at hy Mike will join them."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Ask K at hy if she'd like to see the square."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Tell K at hy Mike would like to have a change."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "How to fit into the big ger picture."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "How to get on with colleagues."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "How to create a solid first impression."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "How to succeed in a new job."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Get familiar wit hall the details of his job description."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Learn about the relations within the organization."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Recognize his own limitations and weaknesses."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Unders tand his role from various perspectives."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Learning history."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Meeting his boss."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Creating reports for other departments to use."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Leaving his cow or kers in the present company."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Get to know the decision-makers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Acquire decision-making authority."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Promote its products and services."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Observe its overall management."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard.",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. Al the end of each passage, you will hear three or question, you must choose the best an suer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They do not tell marketers their feeling about a product."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They do not compare competing brands and prices."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are not hesitant to contradict themselves."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are not sure what they really like to buy. 2026年6月大学英语四级考试真题（第1套）3"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Consumers are often attracted by new products."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Consumers tend to make decisions on the spot."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Consumers find it hard to resist temptation. +D) Consumers are actually driven by emotion."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Draw consumers' attention to the luxury goods symbolizing quality life."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Leave consumers the impression they are do ing nothing man i pul at i ve."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Highlight the emotional response it will trigger in the consumer."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Remind consumers of the wide connections it can help to build."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are ta king in a lot of plastic."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are polluting the environment."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They consume much processed food."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They make everything with plastics."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Beer, salts and added sugars."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Tap water and take-away food."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Food packages and plastic bags."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Air, bottled water and sea food."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "How much plastic there is in the remaining 85%of Americans' typical diet."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "What harm micro plastics may actually do to the average Americans."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "How many ways there are for micro plastics to get into food and air."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They plan ned to adopt a pet animal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They kept not only a dog but a cat."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They had at least one pet."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They liked cats more than dogs."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A sense of pride."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A sense of duty."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A sense of purpose."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A sense of security."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A few problems with keeping big animals."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Some disadvantages related to pet ownership."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A few cases of get ting attacked by pet animals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Some conflicts with neighb ors due to pet keeping."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Reduce as many symptoms of depression as medical help."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Improve people's health as much as physical activities."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Lower older people's stress as effectively as exercising."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Bring many of the same benefits as human social support."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "paragraphs": [
+            "You may not use any of the words in the bank more than once.",
+            "One of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.",
+            "Today's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether there was rapid or slow economic growth during lhe Industrial Revolution. Instead, they have decided to ___34___ how the Industrial Revolution was affected by other events. They have deter nined that the Industrial Revolution had an overall positive  ___35___ , but it quite possibly was neutralized by negative events such as wars, high taxes, and rapid population growth."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "available"
+        },
+        {
+          "label": "B",
+          "word": "deteriorating"
+        },
+        {
+          "label": "C",
+          "word": "earned"
+        },
+        {
+          "label": "D",
+          "word": "effect"
+        },
+        {
+          "label": "E",
+          "word": "enhance"
+        },
+        {
+          "label": "F",
+          "word": "exactly"
+        },
+        {
+          "label": "G",
+          "word": "exhausting"
+        },
+        {
+          "label": "H",
+          "word": "experience"
+        },
+        {
+          "label": "I",
+          "word": "increased"
+        },
+        {
+          "label": "J",
+          "word": "interpret"
+        },
+        {
+          "label": "K",
+          "word": "occurred"
+        },
+        {
+          "label": "L",
+          "word": "peculiar"
+        },
+        {
+          "label": "M",
+          "word": "probably"
+        },
+        {
+          "label": "N",
+          "word": "squeezed"
+        },
+        {
+          "label": "O",
+          "word": "typically"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "N"
+        },
+        {
+          "id": "cet4-2026-06-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "I"
+        },
+        {
+          "id": "cet4-2026-06-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "K"
+        },
+        {
+          "id": "cet4-2026-06-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "F"
+        },
+        {
+          "id": "cet4-2026-06-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "O"
+        },
+        {
+          "id": "cet4-2026-06-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "G"
+        },
+        {
+          "id": "cet4-2026-06-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "J"
+        },
+        {
+          "id": "cet4-2026-06-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "You may not use any of the words in the bank more than once.\n\nOne of the big gest controversies over the Industrial Revolution is how it affected the w or king class. The oldest debates were over whether the s tan dards of living rose or fell. Those that believed they fell claimed that the cap it a lists ___26___ 6 every ounce of surplus they could from thew or king class. Those that believed the s ___27___ to the w or king class everyy ear.\n\nToday's historians agree that overall, the s tan dards of living  ___28___ . They do not agree, however, on when this improvement t29 2026年6月大学英语四级考试真题（第1套）4 In an effort to solve this controversy, historians have at templed to define  ___30___ what “s tan dard of living” means. They all seem to agree that it should mean happiness, but happiness is impossible lo measure. Instead, historians use“real income”as the measure for the s tan dards of living. Real income is money ___32___ and then adjusted according to the cosl of living. However, it does not take into account un employ me nl, pollution, health, life expectancy, or free time. 开下 A fler ___33___ debale and analysis of the average income, historians have agreed to disagree on whether th",
+          "collectible": true,
+          "answer": "D"
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2026-06-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a let ler. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "The Star Quality of New Zea land 's Great Barrier Island",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "I was glad I hads uch terrible jet lag. Wide awake at 3:30 am wit hour nine-year-old daughter on our lodge balcony, I stared for hours at the most incredible night sky I've ever seen before the dawn slowly started to rub out thes tars on the horizon and the multiple shootings tars faded away."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "We were going to my w if e's big family reunion in A uck land, New Zea land, but when we found out that Great Barrier Island, just off the coast, had been recently awarded Dark Sky Sanctuary status a would be the perfect place to relax before our busy schedule. It's the first island and only the fourth location in thew or ld to achieve this status."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "After a 28-hour flight with two travel-sick children.our heartss ank when we saw the tiny twin engine 10-s eater that was to take us the 90 km across the Hauraki Gulf to Great Barrier Island. But we need n't havew or ried. Whether it was the gravity force of the plane climbing or the noise of the engine, it put our three-year-old daughter instantly to sleepuntil we bumped down on the grass at Clar is Airport. Our first empty sick bag against all the odds... Things were looking up."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Great Barrier Island has no public facilities and the 950 people living there(though only about half permanently) rely on solar and wind energy, and bottled gas for cooking. There are no s treet lights. There are no cash machines or banks. The police force comprises a husband and wife, and there's one postman. It's not just the lack of light but the lack of noise that's so delightful on this unique and gorgeous scene. It was first discovered by East Polynesi ans about 7o0 y ears ago and the Ma or i name for the island is A otea. Captain Cook gave the island its European name, because it acts as a barrier between the Pacific and the Hauraki Gulf. 2026年6月大学英语四级考试真题（第1套）5"
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "The climate here is sub tropical(亚热带的)like A uck land 's. The island boasts a beautiful wilder mess with dense forests, glorious, un spoilt s andy beaches and plenty of bays and a few mountainous areas +where there are good wal king tracks among the wet lands and v all eys. You can birdw at ch, dive, surf and boat. The best beaches are on the easterns i de of the island where the surf is better, too. The sheltered we sterm side is where you'll find the best diving and boating. Lots of people come here for the fantastic fishing spots around the island. Like a lot of spots in New Zea land, there are whalew at chin gt rips and you might just catch sight of sharks."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "It's rare to find an island that really does feel un discovered—but this is it. When one of myw if e's relations, who comes here regularly, found out that we'd been there, he whispered to us, only halfjoking:“Shh—don't tell anyone!\"The locals are a relaxed and friendly bunch—a lot of them told us that it's like what Wai he ke Island(now in effect a suburb of A uck land)was in the 1970 s when it was a commune of artists and people wanting to escape the city."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Our guide for some of our stay was the i nest im able Hi lde H oven, a Dark Sky ambassador who runs Good Heavens with Deb or ah Kil gallon and Orla Cum is ky. They bring their Do bs on i an telescope and bean bags (it's hard work staring up wide-eyed in wonder without neck support) and, our elder daughter was glad to hear, hot chocolate to where ver you are on the island.“It's odd but when the light readings were done,\" said Hi lde, explaining how the island was awarded its special status,“they found there was more light pollution on the northern side coming from Fiji, which is about 3,0 oo km away, than A uck land to the so uth. It's pretty dark!\"\""
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Beginning their astronomical Power Point demonstration using a green laser pointer, Hi lde and Orla s howed us the Mess i er 4 spherical cluster(星团)with white dwarf s tars(白矮星), Saturn and its rings, the Sou thern Cross and the Milky Way, which stretched across thes ky. Our daughter was especially taken with Hi lde's nar rating of the Ma or i myth of Maui's fish hook to explain the shape of Sc or pi us. In the fable, Maui hauled the North Island of New Zea land from the bottom of the ocean with his hook."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "We stayed at Mount St Paul's Estate, a luxurious lodge run by the friendly Chr is and T ear a, both from Canada. T ear a used to be a chef at the L ang ham in A uck land and so dinner, eat en around a huge circular t able (made of one of the most ancient trees in the w or ld), was every bit as mouth-watering great way to start the day."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Another highlight was an hour-long walk to Ka it oke hot pools in the centre of the island, through wet lands and a forest, where wew hi led away a good hour s it ting in the pools shaded from the heat by layers of delicate umbrella-like plants."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "We also loved visiting the pot ter(陶艺家)Sarah Harr is on, who s howed us round her studio at Shoal Bay harbour, and her many pots and jugs, plates and bowls and col our ful mosaics (马赛克). In her work, she also uses a lot of materials found on the beach. Our elder daughter loved the gorgeous hi dden pool at Med lands beach where the water is separated from the sea in a privater ock pool. Other high points were the ancient po hut ukawa trees and the incredible views of Ok i wi Basin and Wh an gap oua beach from the top of Windy Cany on, just a 10-minute hike through a narrow v all ey up some steep woodens teps on the easterns i de of the island."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Apparently the island council turned down famous musician Paul Mc Cart ney's application to buy a property at Great Barrier Island because of the un welcome attention he would have br ought. You can see why he wanted to come here; equally, the island knows exactly what kind of star w at ching it preferg 2026年6月大学英语四级考试真题（第1套）6"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. The author's daughter slept throughout the last leg of their flight to Great Barrier Island.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. The lodge where the authors tayed provided very delicious food.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "I"
+        },
+        {
+          "id": "cet4-2026-06-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Many people are attracted to Great Barrier Island because of the incredible fishing sites around it.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "E"
+        },
+        {
+          "id": "cet4-2026-06-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Awell-know R artist failed to purchase a house on Great Barrier Island.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "L"
+        },
+        {
+          "id": "cet4-2026-06-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Un able to fall asleep after a long flight, the author was pleased to enjoy the most gorgeous view of the night sky in his life.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Great Barrier Island is compared to another island which attracted alot of artists and people who",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "F"
+        },
+        {
+          "id": "cet4-2026-06-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. One most memorable part of the author's visit to Great Barrier Island was a one-hour walk to its centre's hot springs.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "J"
+        },
+        {
+          "id": "cet4-2026-06-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Great Barrier Island has officially been recognized for its extraordinary starry nights.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Great Bar ricr Island is notc on nccted to any public powcr supplyl in cs.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. It is strange that light pollution on Great Barrier Island mainly comes from a far away island to the north.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "collectible": true,
+          "answer": "G"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is folloued by some questions or un finished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.",
+            "often trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.",
+            "The use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.",
+            "On the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.",
+            "Organic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.",
+            "2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What is the classic grocery store dilemma?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Whether or not one should eat organic food."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Whether or not one can stretch their wallet far."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Organic food costs more but it certainly tastes better."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "One wants the best food but their budget is limited."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.\n\noften trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.\n\nThe use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.\n\nOn the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.\n\nOrganic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.\n\n2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What do we learn about organic food from science?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Whether it is any better remains uncertain."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Whether it is healthier is under consideration."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Whether it is more nutritious than conventional food is arguable."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Whether it is going to replace conventional food is st ill uncle ar."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.\n\noften trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.\n\nThe use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.\n\nOn the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.\n\nOrganic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.\n\n2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What does the passage say about organic and non-organic products as far as food safety is concerned?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their difference is the conventions us ed to test them."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They differ in how much pesticide remains on them."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "One relies on pesticides whereas the other does not."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "There is no substantial difference between the two."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.\n\noften trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.\n\nThe use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.\n\nOn the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.\n\nOrganic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.\n\n2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2026-06-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What does the author say about organic farming?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may be blamed for the shrinking bee populations in the w or ld."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It minimizes the use of controversial pesticides in its operations."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It may impact the environment less than conventional farming."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It contaminates ground water as much as conventional farming."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.\n\noften trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.\n\nThe use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.\n\nOn the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.\n\nOrganic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.\n\n2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What do advocates of organic farming argue about its yields and efficiency?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They would increase quickly with the emergence of new technologies."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They would improve remark a bly with more rese arch and investment."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They would be achieved along with enormous health benefits."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They would considerably lower the cost to the environment."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner t able deserves only the best. On the other hand, your wallet can only stretch so far. Whether or not to buy organic is a personal decision, said Mike von Mass ow, professor of Food Agriculture.\n\noften trade-offs(权衡) and answers become less definitive depending on the product under consideration. One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products. Organic products don't necessarily have fewer pesticides (杀虫剂)—in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Te sting s hows little if any pesticide remains on conventionally grown products. variety of insect-killers. Chemical pesticides generally kill a much wider range of pests(害虫) than any single natural pesticide.\n\nThe use of animal was te in organic agriculture can also be a factor in the spread of bacteria like products, proportionally, than for conventional products.\n\nOn the who le, organic agriculture may have a smaller environmental foot print. That's mostly because the risk of ground water contamination from organic farming is lower. Organic farmers never used ne on i cs, the controversial pesticides that have been linked to shrinking bee populations worldwide. Traditional agriculture has been making “dramatic improvements” to reduce its impact on the environment. It isn't a black-and-white picture, though.\n\nOrganic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.\n\n2026年6月大学英语四级考试真题（第1套）7 On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much rese arc hand money to organic farming as it does conventional agriculture."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.",
+            "Some evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.",
+            "Yet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.",
+            "It see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.",
+            "2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.",
+            "According to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2026-06-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What is the finding of one recent study about being selfish?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may bring certain benefits in the short term."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It usu ally yields more disadvantages than advantages."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It serves individual interest rather than a collective's."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It may give way to cooperating in the long run."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.\n\nSome evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.\n\nYet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.\n\nIt see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.\n\n2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.\n\nAccording to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What have researchers found by stu dying identical and non-identical twins?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are overwhelmingly different in the amounts of genes."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "One's behavior is largely determined by their genetic traits."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "One's biological roots can be identified by their genes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They differ from each other in their behavior patterns."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.\n\nSome evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.\n\nYet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.\n\nIt see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.\n\n2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.\n\nAccording to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2026-06-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What did the author and colleagues identify in their recent rese arch?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A gene-related selfish behavior in pre school children."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Key factors that determine one's altruistic behavior."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A specific gene associated with altruistic behavior."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Roles played by genes in sha ping one's character."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.\n\nSome evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.\n\nYet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.\n\nIt see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.\n\n2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.\n\nAccording to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2026-06-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What do we learn from evolutionary scientists about cooperative behavior?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It may have caused the divers if i cat ion of communities."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It helps to build relationships among blood-related people."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It guarantees the achievement of goals otherwise un attain able."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.\n\nSome evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.\n\nYet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.\n\nIt see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.\n\n2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.\n\nAccording to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2026-06-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What can we infer from the last paragraph?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Cooperative behavior is evident among identical twins."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "One is born either cooperative or non-cooperative."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Genes determine one's tendency to cooperate."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "It is st ill controversial whether we are fundamentally generous or selfish and whether these tendencies ares haped by our genes or environment.\n\nSome evidence points to humans being born cooperative. At later stages in life we routinelyw ork together to reach goals and help out int im es of need.\n\nYet instances of selfish behavior are also plenty. One recent study tested people's willing ness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study s howed that players who cooperated did better in the long run.\n\nIt see ms that human nature supports both pro-social and selfish traits(特征). Genetic stu dies have made some progress to ward identifying their biological roots. By comparing identical twins, who share nearly 1o0 percent of their genes, andnon-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twins tu dies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such stu dies often also rely on careful psychological assessments and DNA analysis.\n\n2026年6月大学英语四级考试真题（第1套）8 Other w ork highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic(利他的)behavior and found that a particular vari ant of it was associated with more selfish behavior in pre schoolers.\n\nAccording to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the c on tinu at ion of their genetic line. As communities divers if i ed, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are un attain able to less cooperative groups. Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and selfishly is unique to each individual and depends on a variety of genetic and environmental influences.",
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2026-06-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "D) Cooperative behavior may be cultivated. PartV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "中国有句老话：“一日为师，终身为父”。在中国人的观念里，老师不仅传授知识，更教给学生做人的道理。在古代，学生初次见老师时要举行隆重的仪式，足见老师地位之高。为弘扬尊师的优良传统，中国从1985年开始将每年的9月10日定为教师节。在这一天，学生以各种方式表达对老师的敬意。尊师是中华民族的传统美德，在当今社会得到了发扬光大。2026年6月大学英语四级考试真题（第1套）9",
+      "questions": [],
+      "translationSample": "There is an old Chinese saying:\"One day as a teacher, a lifetime as a father.\" In the minds of the Chinese people, teachers not only impart knowledge but also t each students the principles of life. In ancient t im es, students teachers. To carry forward the fine tradition of respecting teachers, China has designated Septem ber 1 oth as teachers is a traditional virtue of the Chinese nation, which has been widely carried forward in today 's so ciety."
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2026-06-01.mp3",
+    "duration": "18:21",
+    "note": ""
+  },
+  "answerKey": {
+    "1": "C",
+    "2": "B",
+    "3": "A",
+    "4": "D",
+    "5": "B",
+    "7": "C",
+    "8": "A",
+    "9": "A",
+    "10": "B",
+    "11": "C",
+    "12": "D",
+    "13": "D",
+    "14": "B",
+    "15": "A",
+    "16": "B",
+    "17": "D",
+    "18": "C",
+    "19": "A",
+    "20": "D",
+    "21": "A",
+    "22": "C",
+    "23": "C",
+    "24": "B",
+    "25": "D",
+    "26": "N",
+    "27": "A",
+    "28": "I",
+    "29": "K",
+    "30": "F",
+    "31": "O",
+    "32": "C",
+    "33": "G",
+    "34": "J",
+    "35": "D",
+    "36": "C",
+    "37": "I",
+    "38": "E",
+    "39": "L",
+    "40": "A",
+    "41": "F",
+    "42": "J",
+    "43": "B",
+    "44": "D",
+    "45": "G",
+    "46": "D",
+    "47": "A",
+    "48": "D",
+    "49": "C",
+    "51": "A",
+    "52": "B",
+    "53": "C",
+    "54": "A",
+    "55": "D"
+  },
+  "answerSummary": "1. C　2. B　3. A　4. D　5. B　7. C　8. A　9. A　10. B　11. C　12. D　13. D　14. B　15. A　16. B　17. D　18. C　19. A　20. D　21. A　22. C　23. C　24. B　25. D　26. N　27. A　28. I　29. K　30. F　31. O　32. C　33. G　34. J　35. D　36. C　37. I　38. E　39. L　40. A　41. F　42. J　43. B　44. D　45. G　46. D　47. A　48. D　49. C　51. A　52. B　53. C　54. A　55. D",
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    },
+    {
+      "page": 19,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p19.jpg",
+      "label": "解析第 19 页"
+    },
+    {
+      "page": 20,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p20.jpg",
+      "label": "解析第 20 页"
+    },
+    {
+      "page": 21,
+      "image": "/data/papers/cet4/2026-06/01/assets/ans-p21.jpg",
+      "label": "解析第 21 页"
+    }
+  ]
+}

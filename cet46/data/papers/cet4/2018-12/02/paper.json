@@ -1,0 +1,1902 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2018-12/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2018年12月大学英语四级真题（第2套）",
+  "source": "CET4 · 2018-12 · 第02套",
+  "sessionLabel": "2018年12月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "For this part, you are allowed 30 minutes to write a short essay on the challenges of studying abroad. You should write at least120 words bu",
+  "readingPreview": "How a Poor, Abandoned Parisian Boy Became a Top Chef",
+  "sections": [
+    {
+      "id": "cet4-2018-12-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to write a short essay on the challenges of studying abroad. You should write at least120 words but no more than 180 words. ___________________________________________________________________________________________________ ___________________________________________________________________________________________________ ___________________________________________________________________________________________________",
+      "writingPrompt": "For this part, you are allowed 30 minutes to write a short essay on the challenges of studying abroad. You should write at least120 words but no more than 180 words. ___________________________________________________________________________________________________ ___________________________________________________________________________________________________ ___________________________________________________________________________________________________",
+      "questions": []
+    },
+    {
+      "id": "cet4-2018-12-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A man was pulled to safety after a building collapse."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A beam about ten feet long collapsed to the ground."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A rescue worker got trapped in the basement."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A deserted 100-year-old building caught fire."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He suffered a fatal injury in an accident."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He once served in a fire department."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He was collecting building materials."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He moved into his neighbor’s old house."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Improve the maths skills of high school teachers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Change British people’s negative view of maths."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Help British people understand their paychecks."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Launch a campaign to promote maths teaching."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Children take maths courses at an earlier age."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The public sees the value of maths in their life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "British people know how to do elementary calculations."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Primary school teachers understand basic maths concepts."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He owns a fleet of aircraft."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is learning to be a pilot."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He regards his royal duties as a burden."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He held a part-time job for over 20 years."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He can demonstrate his superior piloting skills."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He can change his focus of attention and relax."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He can show his difference from other royalty."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He can come into closer contact with his people."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They enjoyed his company."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They liked him in his uniform."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They rarely recognised him."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were surprised to see him."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2018-12-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions ：In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They were skilled carpenters themselves."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It didn’t need much capital to start with."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Wood supply was plentiful in Romania."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They saw a business opportunity there."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Provide quality furniture at affordable prices."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Attract foreign investment to expand business."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Enlarge their company by hiring more workers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Open some more branch companies in Germany."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are from her hometown."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are imported from Germany."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They all come from Romania."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They come from all over the continent."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "All across Europe."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Throughout the world."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Mostly in Bucharest."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "In Romania only."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Go to a concert with him and his girlfriend."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Try out a new restaurant together in town."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Go with him to choose a pearl for Susan."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Attend the opening of a local restaurant."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is sponsored by local restaurants."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It specializes in food advertizing."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is especially popular with the young."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It provides information on local events."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They design a special set of menus for themselves."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They treat themselves to various entertainments."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They go to eat at different stylish restaurants."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They participate in a variety of social events."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "More restaurants will join Restaurant Week."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "This year’s Restaurant Week will start soon."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Bigger discounts will be offered this Restaurant Week."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "More types of food will be served this Restaurant Week."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-12-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Rewarding them for eating vegetables."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Exposing them to vegetables repeatedly."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Improving the taste of vegetable dishes for them."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Explaining the benefits of eating vegetables to them."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They were disliked most by children."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They were considered most nutritious."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were least used in Belgian cooking."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were essential to children’s health."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Vegetables differ in their nutritional value."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Children’s eating habits can be changed."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Parents watch closely what children eat."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Children’s choices of food vary greatly."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Space exploration has serous consequences."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "India has many space exploration programs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "There is quite a lot to learn about the moon."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A lot of garbage has been left on the moon."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is costly to bring back."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is risky to destroy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is of no use on Earth."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is damaged by radiation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Record details of space exploration."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Monitor the change of lunar weather."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Study the effect of radiation and vacuum on its materials."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Explore the possibility of human settlement on the moon."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is likely to remain a means of business communication."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is likely to be a competitor of various messaging apps."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It will gradually be replaced by social media."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It will have to be governed by specific rules."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Save the message in their file."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make a timely response."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Examine the information carefully."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "See is any action needs to be taken."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is to be passed on."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is mostly junk."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It requires no reply."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It causes no concern."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2018-12-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Make it as short as possible."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Use simple and clear language."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Adopt an informal style of writing."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Avoid using capitals for emphasis."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-12-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2",
+      "passages": [
+        {
+          "paragraphs": [
+            "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.",
+            "First of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the ___33___ situation or your own preferences; for example, a handwritten note might seem more personal than voice-mail. How do you decide on the best choice for the difficult message you've got to deliver? “My ___34___ concern is: How can I soften or civilize this message?” says etiquette expert Dana Casperson. “So when I apologize, I usually choose in-person first, or a phone conversation as my top alternative, and maybe a handwritten note next. Apologizing by email is something I now totally ___35___ .”"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "avoid"
+        },
+        {
+          "label": "B",
+          "word": "convenience"
+        },
+        {
+          "label": "C",
+          "word": "effectively"
+        },
+        {
+          "label": "D",
+          "word": "escape"
+        },
+        {
+          "label": "E",
+          "word": "intimate"
+        },
+        {
+          "label": "F",
+          "word": "particularly"
+        },
+        {
+          "label": "G",
+          "word": "primary"
+        },
+        {
+          "label": "H",
+          "word": "prompt"
+        },
+        {
+          "label": "I",
+          "word": "reward"
+        },
+        {
+          "label": "J",
+          "word": "silent"
+        },
+        {
+          "label": "K",
+          "word": "specific"
+        },
+        {
+          "label": "L",
+          "word": "surveyed"
+        },
+        {
+          "label": "M",
+          "word": "unfriendly"
+        },
+        {
+          "label": "N",
+          "word": "warning"
+        },
+        {
+          "label": "O",
+          "word": "witnessed"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "with a single line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. Have you ever used email to apologize to a colleague? Delivered a ___26___ to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for ___27___ and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best— ___28___ when the message to be delivered is bad or unwelcome news for the recipient? We've ___29___ business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for ___30___ using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most ___31___ . Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most ___32___ is email. Some of these may change order according to the __",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2018-12-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "How a Poor, Abandoned Parisian Boy Became a Top Chef",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "The busy streets in Paris were uneven and caked in thick mud, but there was always a breathtaking sight to see in the shop windows of Patisserie de la Rue de la Paix. By 1814, people crowded outside the bakery, straining for a glimpse of the latest sweet food created by the young chef who worked inside."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "His name was Marie-Antoine Carême, and he had appeared, one day, almost out of nowhere. But in his short lifetime, which ended exactly 184 years ago today, he would forever revolutionize French gourmet food （美食）, write best-selling cook books and think up magical dishes for royals and other important people."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Carême's childhood was one part tragedy, equal part mystery. Born the 16th child to poor parents in Paris in either 1783 or 1784, a young Carême was suddenly abandoned at the height of the French Revolution. At 8 years old, he worked as a kitchen boy for a restaurant in Paris in exchange for room and board. By age 15, he had become an apprentice （学徒） to Sylvain Bailly, a well-known dessert chef with a successful bakery in one of Paris's most fashionable neighborhoods."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Carême was quick at learning in the kitchen. Bailly encouraged his young apprentice to learn to read and write. Carême would often spend his free afternoons at the nearby National Library reading books on art and architecture. In the back room of the little bakery, his interest in design and his baking talent combined to work wonders—he shaped delicious masterpieces out of flour, butter and sugar."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "In his teenage years, Carême fashioned eatable copies of the late 18th century's most famous buildings—cookies in the shape of ruins of ancient Athens and pies in the shape of ancient Chinese palaces and temples. Sylvain Bailly, his master, displayed these luxuriant creations—often as large as 4 feet tall—in his bakery windows."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Carême's creations soon captured the discriminating eye of a French diplomat, Charles Maurice de Talleyrand-Périgord. Around 1804, Talleyrand challenged Carême to produce a full menu for his personal castle, instructing the young baker to use local, seasonal fruits and vegetables and to avoid repeating main dishes over the course of an entire year. The experiment was a grand success and Talleyrand's association with French nobility would prove a profitable connection for Carême."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "French Emperor Napoleon Bonaparte was known to be unimpressed by the declining taste of early 18th century cooking, but under pressure to entertain Paris's high society, he too called Carême to his kitchen at Tuileries Palace. In 1810, Carême designed the extraordinary cake for the wedding of Napoleon and his second bride, Marie-Louise of Austria. He became one of the first modern chefs to focus on the appearance of his table, not just the flavor of his dishes. “I want order and taste. A well-displayed meal is enhanced one hundred percent in my eyes,” he later wrote in one of his cook books."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "In 1816, Carême began a culinary (烹饪的) journey which would forever mark his place as history's first top chef. He voyaged to England to cook in the modern Great Kitchen of the prince regent (摄政王)，George Ⅳ, and crossed continents to prepare grand banquets for the tables of Tsar Alexander Ⅰof Russia. Never afraid to talk up his own accomplishments, a boastful Carême made a fortune as wealthy families with social ambitions invited him to their kitchens. Later, in his cook books, he would often include a sketch of himself, so that people on the street would be able to recognize—and admire—him."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Carême's cooking displays became the symbol of fine French dining; they were plentiful, beautiful and imposing. Guests would fall silent in wonder as servants carried Carême's fancy creations into the dining hall. For a banquet celebrating the Grand Duke Nicholas of Russia's visit to George Ⅳ's Brighton Pavillion on Jan. 18, 1817, the menu featured 120 different dishes, highlighting eight different soups, 40 main courses, and 32 desserts."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "As he traveled through the homes of early 19th century nobility, Carême forged the new art of French gourmet food. Locked in hot kitchens, Carême created his four “mother sauces.” These sauces—béchamel, velouté, espagnole and allemande—formed the central building blocks for many French main courses. He also perfected the soufflé—a baked egg dish, and introduced the standard chef's uniform—the same double-breasted white coat and tall white hat still worn by many chefs today. The white clothing conveyed an image of cleanliness, according to Carême—and in his realm, appearance was everything."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Between meals, Carême wrote cook books that would be used in European kitchens for the next century. His manuals including The Royal Parisian Baker and the massive five-volume Art of French Cooking Series (1833-1847, completed after his death) first systematized many basic principles of cooking, complete with drawings and step-by-step directions. Long before television cooking shows, Carême walked readers through common kitchen tasks, instructing them to “try this for yourself, at home” as famous American Chef Julia Child might do, many years later. L）In the end, however，it was the kitchen that did Carême in. Decades of working over coal fires in tight, closed spaces with little fresh air (to ensure his dishes would not get cold) had fatally damaged his lungs. On Jan. 12, 1833, Carême died just before he turned 50. M）But in his lifetime, Carême, ever confident, could see beyond his short domination in the kitchen. He wanted to “set the standard for beauty in classical and modern cooking, and prove to the distant future that the French chefs of the 19th century were the most famous in the world,” as he wrote in his papers. N）Decades later, chef Auguste Escoffier would build upon Carême's concept of French cuisine （烹饪）. But in the very beginning, there was just Carême, the top chef who elevated dining into art."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Carême was among the first chefs who stressed both the appearance and flavor of dishes.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Carême wanted to show to later generations that French chefs of his time were most outstanding in the world.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Carême benefited greatly from serving a French diplomat and his connections.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Carême learned his trade from a famous dessert chef in Paris.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Carême's creative works were exhibited in the shop windows by his master.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Carême's knowledge of art and architecture helped him create extraordinary desserts out of ordinary ingredients.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Many people in Paris were eager to have a look at the latest sweet food made by Carême.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Carême became extremely wealthy by cooking for rich and socially ambitious families.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Carême's writings dealt with fundamental cooking principles in a systematic way.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2018-12-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Carême's contribution to French cooking was revolutionary.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-12-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Questions 46 and 50 are based on the following passage.",
+            "Roughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”",
+            "Post wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.",
+            "However, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. For what reason may your friends feel reluctant to visit your home?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The security camera installed may intrude into their privacy."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They don’t want their photos to be circulated on the Internet."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The security camera may turn out to be harmful to their health."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They may not be willing to interact with your family members."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nRoughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”\n\nPost wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.\n\nHowever, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+        },
+        {
+          "id": "cet4-2018-12-02-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What does Lizzie Post say is new territory?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The effect of manners advice on the public."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Cost of applying new technologies at home."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The increasing use of home security devices."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Etiquette around home security cameras."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nRoughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”\n\nPost wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.\n\nHowever, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+        },
+        {
+          "id": "cet4-2018-12-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What is Lizzie Post mainly discussing with regard to the use of home security cameras?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Legal rights."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Moral issues"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Likes and dislikes of individuals."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The possible impact on manners."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nRoughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”\n\nPost wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.\n\nHowever, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+        },
+        {
+          "id": "cet4-2018-12-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What is a host’s responsibility regarding security cameras, according to Lizzie Post?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Making their guests feel at ease."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Indicating where they are."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Turning them off in time."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Ensuring their guests’ privacy."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nRoughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”\n\nPost wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.\n\nHowever, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+        },
+        {
+          "id": "cet4-2018-12-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. In what way can the home security camera benefit visitors to your home?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It can satisfy their curiosity."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It can prove their innocence."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It can help them learn new technology."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It can make their visit more enjoyable."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 46 and 50 are based on the following passage.\n\nRoughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together? “It's certainly new territory, especially as home security cameras become easier to install,” says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. “I think it will be very interesting to see what etiquette （礼仪）emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.”\n\nPost wants to make clear that she's not talking about legal rights, but rather personal preferenc. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners. When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. “I'm always a fan of being open and honest.” For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.\n\nHowever, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. “If anything does go wrong while they're in the house, they don't want to be blamed for it,” she says. “In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.”"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-12-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.",
+            "The maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.",
+            "“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”",
+            "PepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2018-12-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. Why is PepsiCo making a policy change?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To win support from the federal government."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To be more competitive in the global market."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To satisfy the growing needs for healthy foods."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To invest more wisely in the soft drink industry."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.\n\nThe maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.\n\n“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”\n\nPepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+        },
+        {
+          "id": "cet4-2018-12-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What does PepsiCo think it will have to do in the future?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Invest more to develop new snacks."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Reduce levels of obesity in the US."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Change consumers’ eating habits."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Keep on improving its products."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.\n\nThe maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.\n\n“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”\n\nPepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+        },
+        {
+          "id": "cet4-2018-12-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. Why does PepsiCo plan to alter its products, according to Indra Nooyi?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To ensure the company’s future development."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To adapt to its customers’ changed taste."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To help improve its consumers’ lifestyles."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To break the trade-off in its product design."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.\n\nThe maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.\n\n“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”\n\nPepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+        },
+        {
+          "id": "cet4-2018-12-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What does Indra Nooyi say about the obesity epidemic?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is mainly caused by overconsumption of snacks."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It results from high sugar and salt consumption."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is attributable to people’s changed lifestyles."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has a lot to do with longer working hours."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.\n\nThe maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.\n\n“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”\n\nPepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+        },
+        {
+          "id": "cet4-2018-12-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What has PepsiCo been doing to achieve its objective?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Studying WHO’s guidelines."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Increasing its research funding."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Expanding its market overseas."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Cutting its production costs."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic （流行 病）.\n\nThe maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go. Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US. Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers’ lifestyles have changed significantly, with many people being more sedentary （久坐不动的）not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.\n\n“Society has to change its habits,” she added. “We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.”\n\nPepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025. PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was “committed to sustaining investment”, adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2018-12-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "越来越多的中国人现在的确离不开手机了。他们中的许多人，包括老年人，都使用手机应用程序(apps)保持联系并拓宽朋友圈。他们也用手机购物、查找信息，因为手机便于携带。此外，使用手机应用程序通信比传统电话便宜。然而，这种新趋势导致人们在社交时过度依赖手机。事实上，一些年轻人已经变得十分上瘾，以至于忽视了与家人和朋友面对面的交流。",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2018-12-02.mp3",
+    "duration": "23:47",
+    "note": ""
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2018-12/02/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    }
+  ]
+}

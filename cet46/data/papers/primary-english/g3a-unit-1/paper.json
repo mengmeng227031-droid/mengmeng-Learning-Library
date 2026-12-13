@@ -1,0 +1,876 @@
+{
+  "schemaVersion": "1.0",
+  "id": "primary-english/g3a-unit-1",
+  "moduleId": "primary-english",
+  "kind": "subject",
+  "title": "三年级上册 · Unit 1 Making friends（对话与匹配精选）",
+  "source": "5·3天天练 三年级上册(RP) · Unit 1 Making friends",
+  "backPath": "/primary-english-library",
+  "backLabel": "小学英语目录",
+  "sections": [
+    {
+      "id": "primary-english-g3a-unit-1-p2",
+      "heading": "原书 P2 · Part A Let's talk Role-play",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-1-p2-q2",
+          "title": "[P2] 二、请你仔细观察,判断校园宣传视频中的台词与画面是(√)否(×)匹配。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p2-q2.jpg",
+                "label": "二、请你仔细观察,判断校园宣传视频中的台词与画面是(√)否(×)匹配。",
+                "words": [
+                  {
+                    "text": "Hello",
+                    "x": 44.96,
+                    "y": 38.05,
+                    "w": 6.58,
+                    "h": 9.38
+                  },
+                  {
+                    "text": "Hi",
+                    "x": 75.5,
+                    "y": 55.51,
+                    "w": 3.21,
+                    "h": 11.76
+                  },
+                  {
+                    "text": "My",
+                    "x": 79.86,
+                    "y": 55.51,
+                    "w": 4.87,
+                    "h": 11.76
+                  },
+                  {
+                    "text": "name",
+                    "x": 85.03,
+                    "y": 59.19,
+                    "w": 6.8,
+                    "h": 6.25
+                  },
+                  {
+                    "text": "is",
+                    "x": 91.83,
+                    "y": 59.19,
+                    "w": 2.42,
+                    "h": 6.25
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 14.72,
+                    "y": 68.75,
+                    "w": 4.54,
+                    "h": 9.93
+                  },
+                  {
+                    "text": "to",
+                    "x": 19.96,
+                    "y": 68.75,
+                    "w": 2.56,
+                    "h": 9.93
+                  },
+                  {
+                    "text": "meet",
+                    "x": 23.22,
+                    "y": 68.75,
+                    "w": 5.56,
+                    "h": 9.93
+                  },
+                  {
+                    "text": "you",
+                    "x": 29.48,
+                    "y": 68.75,
+                    "w": 3.84,
+                    "h": 9.93
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Hello Hi My name is Nice to meet you",
+          "answer": "官方《答案全解全析》P1（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p1.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-1-p2-q3",
+          "title": "[P2] 三、根据情景,选择恰当的选项补全同学们交友时的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p2-q3.jpg",
+                "label": "三、根据情景,选择恰当的选项补全同学们交友时的对话。",
+                "words": [
+                  {
+                    "text": "Hi",
+                    "x": 10.94,
+                    "y": 27.66,
+                    "w": 2.63,
+                    "h": 7.34
+                  },
+                  {
+                    "text": "I'm",
+                    "x": 14.49,
+                    "y": 27.66,
+                    "w": 4.15,
+                    "h": 7.34
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 39.92,
+                    "y": 26.56,
+                    "w": 4.62,
+                    "h": 8.44
+                  },
+                  {
+                    "text": "to",
+                    "x": 45.26,
+                    "y": 26.56,
+                    "w": 2.6,
+                    "h": 8.44
+                  },
+                  {
+                    "text": "meet",
+                    "x": 48.58,
+                    "y": 26.56,
+                    "w": 5.66,
+                    "h": 8.44
+                  },
+                  {
+                    "text": "you",
+                    "x": 54.96,
+                    "y": 26.56,
+                    "w": 3.91,
+                    "h": 8.44
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 70.71,
+                    "y": 41.88,
+                    "w": 4.24,
+                    "h": 8.28
+                  },
+                  {
+                    "text": "to",
+                    "x": 75.61,
+                    "y": 41.88,
+                    "w": 2.39,
+                    "h": 8.28
+                  },
+                  {
+                    "text": "meet",
+                    "x": 78.65,
+                    "y": 41.88,
+                    "w": 5.2,
+                    "h": 8.28
+                  },
+                  {
+                    "text": "you",
+                    "x": 84.51,
+                    "y": 41.88,
+                    "w": 3.59,
+                    "h": 8.28
+                  },
+                  {
+                    "text": "too",
+                    "x": 88.75,
+                    "y": 41.88,
+                    "w": 3.59,
+                    "h": 8.28
+                  },
+                  {
+                    "text": "Hi",
+                    "x": 71.11,
+                    "y": 55.78,
+                    "w": 2.37,
+                    "h": 9.69
+                  },
+                  {
+                    "text": "My",
+                    "x": 87.73,
+                    "y": 55.78,
+                    "w": 3.6,
+                    "h": 9.69
+                  },
+                  {
+                    "text": "name's",
+                    "x": 72.23,
+                    "y": 72.19,
+                    "w": 7.95,
+                    "h": 7.19
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Hi I'm Nice to meet you Nice to meet you too Hi My name's",
+          "answer": "官方《答案全解全析》P1（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p1.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-1-p2-q4",
+          "title": "[P2] 四、蓓蓓家隔壁搬来了新邻居。读一读，选择恰当的选项补全她们的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p2-q4.jpg",
+                "label": "四、蓓蓓家隔壁搬来了新邻居。读一读，选择恰当的选项补全她们的对话。",
+                "words": [
+                  {
+                    "text": "Nice",
+                    "x": 15.8,
+                    "y": 76.0,
+                    "w": 5.01,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "to",
+                    "x": 21.59,
+                    "y": 76.0,
+                    "w": 2.82,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "meet",
+                    "x": 25.19,
+                    "y": 76.0,
+                    "w": 6.14,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "you",
+                    "x": 32.11,
+                    "y": 76.0,
+                    "w": 4.24,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "too",
+                    "x": 37.12,
+                    "y": 76.0,
+                    "w": 4.24,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 54.58,
+                    "y": 76.0,
+                    "w": 5.1,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "to",
+                    "x": 60.47,
+                    "y": 76.0,
+                    "w": 2.87,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "meet",
+                    "x": 64.13,
+                    "y": 76.0,
+                    "w": 6.25,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "you",
+                    "x": 71.16,
+                    "y": 76.0,
+                    "w": 4.31,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "Hello",
+                    "x": 16.51,
+                    "y": 88.0,
+                    "w": 5.86,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "My",
+                    "x": 23.94,
+                    "y": 88.0,
+                    "w": 3.36,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "name's",
+                    "x": 28.08,
+                    "y": 88.0,
+                    "w": 8.43,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "Hi",
+                    "x": 52.15,
+                    "y": 88.0,
+                    "w": 2.21,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "My",
+                    "x": 64.79,
+                    "y": 88.0,
+                    "w": 3.36,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "name",
+                    "x": 68.93,
+                    "y": 88.0,
+                    "w": 6.21,
+                    "h": 6.88
+                  },
+                  {
+                    "text": "is",
+                    "x": 75.93,
+                    "y": 88.0,
+                    "w": 2.21,
+                    "h": 6.88
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Nice to meet you too Nice to meet you Hello My name's Hi My name is",
+          "answer": "官方《答案全解全析》P1（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-1-p5",
+      "heading": "原书 P5 · Part B Let's talk Look and match",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-1-p5-q1",
+          "title": "[P5] 一、班级文化墙上记录了同学们友好相处的日常。请将它们与相应的对话连线。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p5-q1.jpg",
+                "label": "一、班级文化墙上记录了同学们友好相处的日常。请将它们与相应的对话连线。",
+                "words": [
+                  {
+                    "text": "Oh",
+                    "x": 15.29,
+                    "y": 73.21,
+                    "w": 3.37,
+                    "h": 7.59
+                  },
+                  {
+                    "text": "no",
+                    "x": 19.59,
+                    "y": 73.21,
+                    "w": 3.37,
+                    "h": 7.59
+                  },
+                  {
+                    "text": "We",
+                    "x": 44.39,
+                    "y": 72.77,
+                    "w": 2.93,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "can",
+                    "x": 48.01,
+                    "y": 72.77,
+                    "w": 3.75,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "share",
+                    "x": 52.45,
+                    "y": 72.77,
+                    "w": 6.24,
+                    "h": 7.44
+                  },
+                  {
+                    "text": "Bye",
+                    "x": 73.61,
+                    "y": 73.51,
+                    "w": 4.45,
+                    "h": 7.59
+                  },
+                  {
+                    "text": "It's",
+                    "x": 13.0,
+                    "y": 88.24,
+                    "w": 6.39,
+                    "h": 6.25
+                  },
+                  {
+                    "text": "OK",
+                    "x": 20.53,
+                    "y": 88.24,
+                    "w": 4.12,
+                    "h": 6.25
+                  },
+                  {
+                    "text": "Thank",
+                    "x": 44.5,
+                    "y": 87.35,
+                    "w": 6.65,
+                    "h": 8.18
+                  },
+                  {
+                    "text": "you",
+                    "x": 51.88,
+                    "y": 87.35,
+                    "w": 3.99,
+                    "h": 8.18
+                  },
+                  {
+                    "text": "Bye",
+                    "x": 72.13,
+                    "y": 88.1,
+                    "w": 5.27,
+                    "h": 7.44
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Oh no We can share Bye It's OK Thank you Bye",
+          "answer": "官方《答案全解全析》P3（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p3.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-1-p5-q4",
+          "title": "[P5] 四、天天在非遗体验中结交了一位新朋友。选择恰当的选项补全他们的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p5-q4.jpg",
+                "label": "四、天天在非遗体验中结交了一位新朋友。选择恰当的选项补全他们的对话。",
+                "words": [
+                  {
+                    "text": "Hi",
+                    "x": 20.48,
+                    "y": 18.89,
+                    "w": 2.16,
+                    "h": 7.07
+                  },
+                  {
+                    "text": "My",
+                    "x": 24.17,
+                    "y": 18.89,
+                    "w": 3.27,
+                    "h": 7.07
+                  },
+                  {
+                    "text": "name's",
+                    "x": 28.21,
+                    "y": 18.89,
+                    "w": 8.21,
+                    "h": 7.07
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 33.42,
+                    "y": 32.47,
+                    "w": 4.83,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "to",
+                    "x": 39.0,
+                    "y": 32.47,
+                    "w": 2.72,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "meet",
+                    "x": 42.47,
+                    "y": 32.47,
+                    "w": 5.92,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "you",
+                    "x": 49.15,
+                    "y": 32.47,
+                    "w": 4.09,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "Oh",
+                    "x": 21.96,
+                    "y": 58.97,
+                    "w": 3.43,
+                    "h": 7.47
+                  },
+                  {
+                    "text": "no",
+                    "x": 26.33,
+                    "y": 58.97,
+                    "w": 3.43,
+                    "h": 7.47
+                  },
+                  {
+                    "text": "My",
+                    "x": 30.71,
+                    "y": 58.97,
+                    "w": 4.03,
+                    "h": 7.47
+                  },
+                  {
+                    "text": "ink",
+                    "x": 35.68,
+                    "y": 58.97,
+                    "w": 4.37,
+                    "h": 7.47
+                  },
+                  {
+                    "text": "We",
+                    "x": 32.66,
+                    "y": 72.69,
+                    "w": 3.1,
+                    "h": 6.39
+                  },
+                  {
+                    "text": "can",
+                    "x": 36.49,
+                    "y": 72.69,
+                    "w": 3.96,
+                    "h": 6.39
+                  },
+                  {
+                    "text": "share",
+                    "x": 41.17,
+                    "y": 72.69,
+                    "w": 6.59,
+                    "h": 6.39
+                  },
+                  {
+                    "text": "Thank",
+                    "x": 57.94,
+                    "y": 71.74,
+                    "w": 7.39,
+                    "h": 7.61
+                  },
+                  {
+                    "text": "you",
+                    "x": 66.14,
+                    "y": 71.74,
+                    "w": 4.43,
+                    "h": 7.61
+                  },
+                  {
+                    "text": "Hi",
+                    "x": 75.3,
+                    "y": 71.74,
+                    "w": 2.29,
+                    "h": 7.61
+                  },
+                  {
+                    "text": "I'm",
+                    "x": 79.22,
+                    "y": 71.74,
+                    "w": 3.62,
+                    "h": 7.61
+                  },
+                  {
+                    "text": "It",
+                    "x": 57.67,
+                    "y": 85.05,
+                    "w": 2.02,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "OK",
+                    "x": 63.14,
+                    "y": 85.05,
+                    "w": 2.6,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 69.92,
+                    "y": 85.05,
+                    "w": 4.62,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "to",
+                    "x": 75.26,
+                    "y": 85.05,
+                    "w": 2.6,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "meet",
+                    "x": 78.58,
+                    "y": 85.05,
+                    "w": 5.66,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "you",
+                    "x": 84.96,
+                    "y": 85.05,
+                    "w": 3.91,
+                    "h": 7.2
+                  },
+                  {
+                    "text": "too",
+                    "x": 89.58,
+                    "y": 85.05,
+                    "w": 3.91,
+                    "h": 7.2
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Hi My name's Nice to meet you Oh no My ink We can share Thank you Hi I'm It OK Nice to meet you too",
+          "answer": "官方《答案全解全析》P3（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-1-p6",
+      "heading": "原书 P6 · Part B Let's learn Listen and chant",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-1-p6-q1",
+          "title": "[P6] 一、观察天天与朋友日常相处的片段,匹配相应的交友行为。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p6-q1.jpg",
+                "label": "一、观察天天与朋友日常相处的片段,匹配相应的交友行为。",
+                "words": [
+                  {
+                    "text": "help",
+                    "x": 85.12,
+                    "y": 32.29,
+                    "w": 5.26,
+                    "h": 11.67
+                  },
+                  {
+                    "text": "share",
+                    "x": 84.72,
+                    "y": 51.04,
+                    "w": 6.82,
+                    "h": 9.79
+                  },
+                  {
+                    "text": "listen",
+                    "x": 84.8,
+                    "y": 68.75,
+                    "w": 7.03,
+                    "h": 10.0
+                  },
+                  {
+                    "text": "smile",
+                    "x": 84.93,
+                    "y": 87.5,
+                    "w": 6.51,
+                    "h": 8.75
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "help share listen smile",
+          "answer": "官方《答案全解全析》P3（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-1-p13",
+      "heading": "原书第 13 页",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-1-p13-q1",
+          "title": "[P13] 八、天天和同学们在科技馆认识了一个新朋友。看图,选择恰当的选项补全他们的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-1/assets/p13-q1.jpg",
+                "label": "八、天天和同学们在科技馆认识了一个新朋友。看图,选择恰当的选项补全他们的对话。",
+                "words": [
+                  {
+                    "text": "It's",
+                    "x": 20.0,
+                    "y": 25.18,
+                    "w": 4.6,
+                    "h": 5.24
+                  },
+                  {
+                    "text": "OK",
+                    "x": 25.41,
+                    "y": 25.18,
+                    "w": 2.97,
+                    "h": 5.24
+                  },
+                  {
+                    "text": "I",
+                    "x": 30.01,
+                    "y": 25.18,
+                    "w": 0.82,
+                    "h": 5.24
+                  },
+                  {
+                    "text": "can",
+                    "x": 31.65,
+                    "y": 25.18,
+                    "w": 4.45,
+                    "h": 5.24
+                  },
+                  {
+                    "text": "help",
+                    "x": 36.91,
+                    "y": 25.18,
+                    "w": 5.27,
+                    "h": 5.24
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 58.71,
+                    "y": 25.55,
+                    "w": 4.94,
+                    "h": 4.69
+                  },
+                  {
+                    "text": "to",
+                    "x": 64.42,
+                    "y": 25.55,
+                    "w": 2.78,
+                    "h": 4.69
+                  },
+                  {
+                    "text": "meet",
+                    "x": 67.97,
+                    "y": 25.55,
+                    "w": 6.06,
+                    "h": 4.69
+                  },
+                  {
+                    "text": "you",
+                    "x": 74.79,
+                    "y": 25.55,
+                    "w": 4.18,
+                    "h": 4.69
+                  },
+                  {
+                    "text": "too",
+                    "x": 79.73,
+                    "y": 25.55,
+                    "w": 4.18,
+                    "h": 4.69
+                  },
+                  {
+                    "text": "Hello",
+                    "x": 20.17,
+                    "y": 34.19,
+                    "w": 6.21,
+                    "h": 5.15
+                  },
+                  {
+                    "text": "My",
+                    "x": 28.04,
+                    "y": 34.19,
+                    "w": 3.56,
+                    "h": 5.15
+                  },
+                  {
+                    "text": "name",
+                    "x": 32.43,
+                    "y": 34.19,
+                    "w": 6.59,
+                    "h": 5.15
+                  },
+                  {
+                    "text": "is",
+                    "x": 39.86,
+                    "y": 34.19,
+                    "w": 2.35,
+                    "h": 5.15
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 59.42,
+                    "y": 34.1,
+                    "w": 5.1,
+                    "h": 5.42
+                  },
+                  {
+                    "text": "to",
+                    "x": 65.31,
+                    "y": 34.1,
+                    "w": 2.87,
+                    "h": 5.42
+                  },
+                  {
+                    "text": "meet",
+                    "x": 68.97,
+                    "y": 34.1,
+                    "w": 6.25,
+                    "h": 5.42
+                  },
+                  {
+                    "text": "you",
+                    "x": 76.01,
+                    "y": 34.1,
+                    "w": 4.31,
+                    "h": 5.42
+                  },
+                  {
+                    "text": "We",
+                    "x": 68.04,
+                    "y": 51.19,
+                    "w": 3.49,
+                    "h": 3.95
+                  },
+                  {
+                    "text": "are",
+                    "x": 71.54,
+                    "y": 51.19,
+                    "w": 4.46,
+                    "h": 3.95
+                  },
+                  {
+                    "text": "lost",
+                    "x": 75.99,
+                    "y": 51.19,
+                    "w": 5.28,
+                    "h": 3.95
+                  },
+                  {
+                    "text": "Hi",
+                    "x": 12.5,
+                    "y": 88.79,
+                    "w": 2.2,
+                    "h": 4.5
+                  },
+                  {
+                    "text": "I'm",
+                    "x": 21.6,
+                    "y": 88.79,
+                    "w": 3.48,
+                    "h": 4.5
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "It's OK I can help Nice to meet you too Hello My name is Nice to meet you We are lost Hi I'm",
+          "answer": "官方《答案全解全析》P7（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-1/assets/ans-p7.jpg"
+        }
+      ]
+    }
+  ]
+}

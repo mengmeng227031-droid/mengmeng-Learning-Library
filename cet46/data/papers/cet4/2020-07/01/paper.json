@@ -1,0 +1,1971 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2020-07/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2020年7月大学英语四级真题（第1套）",
+  "source": "CET4 · 2020-07 · 第01套",
+  "sessionLabel": "2020年7月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "For this part, you are allowed 30 minutes to write an essay on the use of translation apps. You can start your essay with the sentence \"The ",
+  "readingPreview": "How to Eat Well",
+  "sections": [
+    {
+      "id": "cet4-2020-07-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to write an essay on the use of translation apps. You can start your essay with the sentence \"The use of translation apps is becoming increasingly popular. \" You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "For this part, you are allowed 30 minutes to write an essay on the use of translation apps. You can start your essay with the sentence \"The use of translation apps is becoming increasingly popular. \" You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2020-07-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section , you will hear three news reports . At the end of each news report , you will hear two or three questions . Both the news report and the questions will be spoken only once . After you hear a question , you must choose the best answer from the four choices marked A ), B ), C ) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre . Questions l and 2 are based on the news report you have just heard.",
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "watch the weather forecast."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Evacuate the area with the orange alert."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "avoid travel on Wednesday."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Prepare enough food and drink."
+            }
+          ],
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Pay more attention to the roads."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Stay at a safer Place."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Bring more mobile Phones."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Take a train home."
+            }
+          ],
+          "collectible": true,
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "There is only one ecosystem in Europe."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Romania's wetlands thrive again."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The wildlife in Romania isn't well Protected."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "There are 200 species of birds in Romania's wetlands."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Block the waterways."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Restore the fishing ban."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Use monitoring equipment."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Prohibit fishing in the next 10 years."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He had a car accident."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He attended his graduation ceremony."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He had a heart attack."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He gave a Performance in the auditorium."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "what happened to him."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "what date it was."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "when the graduation ceremony was."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "where he was."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He was really touched by his classmates."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He didn't know what happened at all."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He couldn't remember what to say."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His Parents wore caps and gowns."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard.",
+          "answer": "A"
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2020-07-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section , you will hear two long conversations . At the end of each conversation , you will hear four questions . Both the conversation and the questions will be spoken only once . After you hear a question , you must choose the best answer from the four choices Marked A ), B ), C ) and D ). Then ｍark the corresponding letter on Answer Sheet 1 with a single line through the centre .",
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Her children's disruption."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "quiet atmosphere."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A sense of isolation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Longer working hours."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It doesn't offer coffee."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It's too quiet."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It doesn't have free Wi-Fi."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It lacks the material he needs."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The sense of being out in the world."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The coffee it provides."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The coffee table."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The comfortable working condition."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "People don't order anything."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "People bring their laptops and paperwork."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "People occupy valuable table space in quiet times."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "People of two occupy a table for six. Questions l2 to l5 are based on the conversation you have just heard."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She is not satisfied with the salary."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She is not capable of the job."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She often works overtime."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She's received a job offer from another company."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They may be considered as less loyal. She might have to do extra work everyday."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They won't get the promotion opportunities. She might not get a pay rise."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They should take more responsibility at work. She might not get enough vacation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They will be given hiring priority. She might not gain more experience."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Experience."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Confidence."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Fortune."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Opportunity."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard.",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2020-07-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section , you will hear three passages . At the end of each passage , you will hear three or four questions . Both the passage and the questions will be spoken only once . After you hear a question ,you must choose the best answer from the four choices marked A ), B ), C ) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre . Questions l6 to l8 are based on the passage you have just heard.",
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It's a horrible feeling."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It can be a blessing."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It's boring and dangerous."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It's the most comfortable state."
+            }
+          ],
+          "collectible": true,
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To be active."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To meet up with your friends."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To travel abroad."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To seek advice from others."
+            }
+          ],
+          "collectible": true,
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It provides a chance for people to think deeply."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It makes us treasure the time."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It enables one to identify true friends."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It helps us take care of problems more efficiently. Questions l9 to 2l are based on the passage you have just heard."
+            }
+          ],
+          "collectible": true,
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is a harsh person."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is mean to others."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He is very demanding in his work."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He usually works very late."
+            }
+          ],
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He moved out and divorced."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It was plagued by drugs and gang violence."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He lived there for 20 years."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His parents would move into his new house."
+            }
+          ],
+          "collectible": true,
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He was only responsible for unloading food."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He had to sign his name on every label."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was a hard and tedious job."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He was required to work at Friday night."
+            }
+          ],
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By recording the time people spend on TV."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "By tracking people's living habits."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "By using memory and fluency tests."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By scanning people's brains."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "watching television for hours."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Playing video games."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Reading books and magazines."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Surfing the Internet."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Television viewing may be a potential factor for Alzheimer's disease."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Alzheimer's patients tend to watch television more than 3 hours a day."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Some research has confirmed the link between them."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Television watching is beneficial to Alzheimer's patients."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "watch television no more than 3 hours each day."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Balance television viewing with other contrasting activities."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "watch some educational TV programs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Take more physical exercise."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard.",
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2020-07-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section , there is a passage with ten blanks . You are required to select one word for each blank from a list of choices given in a word bank following the passage . Read the passage through carefully before making your choices . Each choice in the bank is identified by a letter . Please mark the corresponding letter for each item on Answer Sheet 2 with a",
+      "passages": [
+        {
+          "paragraphs": [
+            "single line through the centre . You may not use any of the words in the bank more than once .",
+            "Questions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.",
+            "As a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.",
+            "More than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at UK universities. Data shows us the ___32___ to success gets harder for women to climb the further up they go. Although women make up the majority of undergraduates in our universities, just under half of academic staff are female. At ___33___ levels,only a quarter of professors are women, and black women make up less than 2% of all female academic staff.",
+            "There are also stark differences in pay across grades. The gender pay gap based on median salaries across the sector in 2016 - 2017 was 13.7% , ___34___ there is still some way to go to ensure women are rising through the ranks to higher grade positions and being paid ___35___ ."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "accessible"
+        },
+        {
+          "label": "B",
+          "word": "Accounted"
+        },
+        {
+          "label": "C",
+          "word": "Adaptation"
+        },
+        {
+          "label": "D",
+          "word": "Appropriately"
+        },
+        {
+          "label": "E",
+          "word": "Considerable"
+        },
+        {
+          "label": "F",
+          "word": "Effective"
+        },
+        {
+          "label": "G",
+          "word": "Ladder"
+        },
+        {
+          "label": "H",
+          "word": "Misread"
+        },
+        {
+          "label": "I",
+          "word": "Nomination"
+        },
+        {
+          "label": "J",
+          "word": "Overlooked"
+        },
+        {
+          "label": "K",
+          "word": "Promoting"
+        },
+        {
+          "label": "L",
+          "word": "Senior"
+        },
+        {
+          "label": "M",
+          "word": "Submission"
+        },
+        {
+          "label": "N",
+          "word": "Suggesting"
+        },
+        {
+          "label": "O",
+          "word": "thankfully"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "J"
+        },
+        {
+          "id": "cet4-2020-07-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "O"
+        },
+        {
+          "id": "cet4-2020-07-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "K"
+        },
+        {
+          "id": "cet4-2020-07-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "E"
+        },
+        {
+          "id": "cet4-2020-07-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "G"
+        },
+        {
+          "id": "cet4-2020-07-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "L"
+        },
+        {
+          "id": "cet4-2020-07-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "N"
+        },
+        {
+          "id": "cet4-2020-07-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "single line through the centre . You may not use any of the words in the bank more than once .\n\nQuestions ___26___ to ___35___ are based on the following passage. “Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be ___26___ to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DN Ａ—were sadly ___27___ in her lifetime.\n\nMore than 60 years after Franklin's death, we are ___28___ living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and ___29___ gender equality. In the past decade, we have seen a ___30___ increase in England in the number of women accepted on to full-time undergraduate degrees in science,technology, engineering and maths(Stem subjects). And in the last academic year, women ___31___ for more than half of all Stem postgraduates at ",
+          "collectible": true,
+          "answer": "D"
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2020-07-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived . You may choose a paragraph more than once . Each paragraph is marked with a letter . Answer the questions by marking the corresponding letter on Answer Sheet 2 .",
+      "passageTitle": "How to Eat Well",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Why do so many Americans eat tons of processed food, the stuff that is correctly called junk (垃圾) and should really carry warning labels?"
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "It's not because fresh ingredients are hard to come by. Supermarkets offer more variety than ever, and there are over four times as many farmers' markets in the US as there were 20 years ago. Nor is it for lack of available information. There are plenty of recipes (食谱) , how-to videos and cooking classes available to anyone who has a computer, smart phone or television. If anything, the information is overwhelming."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "And yet we aren't cooking. If you eat three meals a day and behave like most Americans,you probably get at least a third of your daily calories (卡路里) outside the home. Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily calories from snacks. So we're eating out or taking in, and we don't sit down ＿or we do, but we hurry."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Shouldn't preparing＿and consuming＿food be a source of comfort, pride, health, well-being, relaxation, sociability? Something that connects us to other humans? Why would we want to outsource (外包) this basic task, especially when outsourcing it is so harmful?"
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "When I talk about cooking, I'm not talking about creating elaborate dinner parties or three-day science projects. I'm talking about simple,easy,everyday meals. My mission is to encourage green hands and those lacking time or money to feed themselves. That means we need modest, realistic expectations,and we need to teach people to cook food that's good enough to share with family and friends."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Perhaps a return to real cooking needn't be far off. A recent Harris poll revealed that 79% of Americans say they enjoy cooking and 30% \"love it\"; 14% admit to not enjoying kitchen work and just 7% won't go near the stove at all. But this doesn't necessarily translate to real cooking, and the result of this survey shouldn't surprise anyone: 52% of those 65 or older cook at home five or more times per week; only a third of young people do."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Back in the 1950s most of us grew up in households where mom cooked virtually every night. The intention to put a home-cooked meal on the table was pretty much universal. Most people couldn't afford to do otherwise"
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Although frozen dinners were invented in the '40s, their Popularity didn't boom until televisions became Popular a decade or so later. Since then, Packaged, pre-prepared meals have been what's for dinner. The microwave and fast-food chains were the biggest catalysts (催化剂), but the big food companies—which want to sell anything except the raw ingredients that go into cooking—made the home cook an endangered species."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Still,I find it strange that only a third of young People report preparing meals at home regularly. Isn't this the same crowd that rails against Processed junk and champions craft cooking? And isn't this the generation who say they're concerned about their health and the well-being of the Planet? If these are truly the values of many young People, then their behavior doesn't match their beliefs."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "There have been half-hearted but well-Publicized efforts by some food companies to reduce calories in their Processed foods, but the Standard American Diet is still the Polar opposite of the healthy, mostly Plant- based diet that just about every expert says we should be eating. Considering that the government's standards are not nearly ambitious enough, the Picture is clear: by not cooking at home, we're not eating the right things, and the consequences are hard to overstate."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "To help quantify (量化) the costs of a Poor diet,I recently tried to estimate this impact in terms of a most famous food, the burger (汉堡包). I concluded that the Profit from burgers is more than offset (抵消) by the damage they cause in health Problems and environmental harm."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Cooking real food is the best defense—not to mention that any meal you're likely to eat at home contains about 200 fewer calories than one you would eat in a restaurant."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "To those Americans for whom money is a concern,my advice is simple: Buy what you can afford,and cook it yourself. The common Prescription is to Primarily shop the grocery store, since that's where fresh Produce, meat and seafood, and dairy are. And to save money and still eat well you don't need local, organic ingredients; all you need is real food. I'm not saying local food isn't better; it is. But there is Plenty of decent food in the grocery stores."
+          ]
+        },
+        {
+          "label": "N",
+          "paragraphs": [
+            "The other sections you should get to know are the frozen foods and the canned goods. Frozen Produce is still Produce; canned tomatoes are still tomatoes. Just make sure you're getting real food without tons of added salt or sugar. Ask yourself , would Grandma consider this food? Does it look like something that might occur in nature? It's Pretty much common sense: you want to buy food, not unidentifiable food like objects."
+          ]
+        },
+        {
+          "label": "O",
+          "paragraphs": [
+            "You don't have to hit the grocery store daily, nor do you need an abundance of skill. Since fewer than half of Americans say they cook at an intermediate level and only 20% describe their cooking skills as advanced, the crisis is one of confidence. And the only remedy for that is Practice. There's nothing mysterious about cooking the evening meal. You just have to do a little thinking ahead and redefine what qualifies as dinner. Like any skill,cooking gets easier as you do it more; every time you cook,you advance your level of skills. Someday you won't even need recipes. Ｍ y advice is that you not Pay attention to the number of steps and ingredients, because they can be deceiving."
+          ]
+        },
+        {
+          "label": "P",
+          "paragraphs": [
+            "Time,I realize,is the biggest obstacle to cooking for most People. You must adjust your Priorities to find time to cook. For instance, you can move a TV to the kitchen and watch your favorite shows while you're standing at the sink. No one is asking you to give up activities you like,but if you're watching food shows on TV, try cooking instead."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Cooking benefits People in many ways and enables them to connect with one another.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Abundant information about cooking is available either online or on TV.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. Young people do less cooking at home than the elderly these days.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "F"
+        },
+        {
+          "id": "cet4-2020-07-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Cooking skills can be improved with practice.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "O"
+        },
+        {
+          "id": "cet4-2020-07-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. 1n the mid-20th century, most families ate dinner at home instead of eating out.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "G"
+        },
+        {
+          "id": "cet4-2020-07-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. Even those short of time or money should be encouraged to cook for themselves and their family.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "E"
+        },
+        {
+          "id": "cet4-2020-07-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Eating food not cooked by ourselves can cause serious consequences.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "J"
+        },
+        {
+          "id": "cet4-2020-07-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. To eat well and still save money, people should buy fresh food and cook it themselves.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "M"
+        },
+        {
+          "id": "cet4-2020-07-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. We get a fairly large portion of calories from fast food and snacks.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. The popularity of TV led to the popularity of frozen food.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "collectible": true,
+          "answer": "H"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2020-07-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section . Each passage is followed by some questions or unfinished statements . For each of them there are four choices Marked A ), B ),C ) and D ). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a sing1e 1ine through the centre .",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?",
+            "But I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What is happening to the wallet?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is disappearing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is being fattened."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is becoming costly."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is changing in style."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?\n\nBut I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. How are business transactions done in big modern stores?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Individually."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Electronically."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "In the abstract."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Via a cash register."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?\n\nBut I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer.",
+          "answer": "B"
+        },
+        {
+          "id": "cet4-2020-07-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What makes the author feel uncomfortable nowadays?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Saving money is becoming a thing of the past."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The pleasing Friday-night feeling is fading."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Earning money is getting more difficult."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Spending money is so fast and easy."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?\n\nBut I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. Why does the author choose to write about what's happening to the wallet?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It represents a change in the modern world."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has something to do with everybody's life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It marks the end of a time-honoured tradition."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is the concern of contemporary economists."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?\n\nBut I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What can we infer from the passage about the author?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is resistant to social changes."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is against technological progress."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He feels reluctant to part with the traditional wallet."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He feels insecure in the ever-changing modern world."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The wallet is heading for extinction. As a day-to-day essential,it will die off with the generation who read print newspapers. The kind of shopping—where you hand over notes and count out change in return—now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores—Victoria Beckham on Dover Street, for instance—you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with iPads to take your payment while you relax on a sofa. Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe 1'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a b1ink ( 眨眼) of an eye ? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing , promising fatness—represent something that matters ?\n\nBut I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smart phone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebb1e (鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. 1t may not be here much longer.",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2020-07-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Questions 5l to 55 are based on the following passage.",
+            "It's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.",
+            "It might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.",
+            "While we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.",
+            "This shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.",
+            "Robert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2020-07-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What is scientists' finding about dreaming?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It involves disconnected, weird images."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It resembles fragments of science fiction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Dreaming about a learned task betters its performance."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Dreaming about things being learned disturbs one's sleep."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 5l to 55 are based on the following passage.\n\nIt's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.\n\nIt might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.\n\nWhile we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.\n\nThis shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.\n\nRobert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What happens when one enters a dream state?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The body continues to act as if the sleeper were awake."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The neural activity of the brain will become intensified."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The brain behaves as if it were playing a virtual reality video game."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The brain once again experiences the learning activities of the day."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 5l to 55 are based on the following passage.\n\nIt's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.\n\nIt might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.\n\nWhile we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.\n\nThis shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.\n\nRobert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight.",
+          "answer": "D"
+        },
+        {
+          "id": "cet4-2020-07-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What does the brain do while we are sleeping?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It systematizes all the data collected during the day."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It substitutes old information with new data."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It processes and absorbs newly acquired data."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It classifies information and places it in different files."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 5l to 55 are based on the following passage.\n\nIt's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.\n\nIt might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.\n\nWhile we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.\n\nThis shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.\n\nRobert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight.",
+          "answer": "C"
+        },
+        {
+          "id": "cet4-2020-07-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What does Robert Stickgold suggest about enhancing learning?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Having a little sleep after studying in the day."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Staying up late before going to bed."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Having a dream about anything."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Thinking about the odds of dreaming about the material."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 5l to 55 are based on the following passage.\n\nIt's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.\n\nIt might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.\n\nWhile we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.\n\nThis shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.\n\nRobert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight.",
+          "answer": "A"
+        },
+        {
+          "id": "cet4-2020-07-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What can be inferred about dreaming from the passage?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "We may enhance our learning through dreaming."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Dreaming improves your language ability."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "All sleepwalkers perform dance moves when they are sleeping."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Taking a nap after learning can help you find the way through the maze."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Questions 5l to 55 are based on the following passage.\n\nIt's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.\n\nIt might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding,organizing and retaining what we learn.\n\nWhile we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neura1 (神经的) virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept. Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.\n\nThis shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 20l0 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze (迷宫) task they had learned showed a l0-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.\n\nRobert Stickgold , one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight.",
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2020-07-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part , you are allowed 30 minutes to translate a passage from Chinese into English . You should write your answer on Answer Sheet 2 .",
+      "translationSource": "在中国，火锅已有2,000 多年的历史，最早流行于最寒冷的地区，然后在很多地区盛行，出现了具有地方特色的种类。吃火锅时，家人和朋友围坐在桌边，桌子中间放着热腾腾的火锅。吃火锅时，人们可以根据自己的口味放肉、海鲜、蔬菜和其他配料，自己烹饪。人们可以一边尽情地聊天,一边享受美餐。",
+      "questions": []
+    }
+  ],
+  "answerKey": {
+    "1": "C",
+    "2": "A",
+    "3": "B",
+    "4": "D",
+    "5": "A",
+    "6": "B",
+    "7": "A",
+    "8": "C",
+    "9": "B",
+    "10": "A",
+    "11": "D",
+    "12": "A",
+    "13": "A",
+    "14": "B",
+    "15": "A",
+    "16": "B",
+    "17": "A",
+    "18": "D",
+    "19": "C",
+    "20": "B",
+    "21": "C",
+    "22": "C",
+    "23": "A",
+    "24": "A",
+    "25": "B",
+    "26": "A",
+    "27": "J",
+    "28": "O",
+    "29": "K",
+    "30": "E",
+    "31": "B",
+    "32": "G",
+    "33": "L",
+    "34": "N",
+    "35": "D",
+    "36": "D",
+    "37": "B",
+    "38": "F",
+    "39": "O",
+    "40": "G",
+    "41": "E",
+    "42": "J",
+    "43": "M",
+    "44": "C",
+    "45": "H",
+    "46": "A",
+    "47": "B",
+    "48": "D",
+    "49": "A",
+    "50": "C",
+    "51": "C",
+    "52": "D",
+    "53": "C",
+    "54": "A",
+    "55": "A"
+  },
+  "answerSummary": "1. C　2. A　3. B　4. D　5. A　6. B　7. A　8. C　9. B　10. A　11. D　12. A　13. A　14. B　15. A　16. B　17. A　18. D　19. C　20. B　21. C　22. C　23. A　24. A　25. B　26. A　27. J　28. O　29. K　30. E　31. B　32. G　33. L　34. N　35. D　36. D　37. B　38. F　39. O　40. G　41. E　42. J　43. M　44. C　45. H　46. A　47. B　48. D　49. A　50. C　51. C　52. D　53. C　54. A　55. A"
+}

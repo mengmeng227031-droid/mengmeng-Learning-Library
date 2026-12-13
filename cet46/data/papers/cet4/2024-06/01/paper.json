@@ -1,0 +1,1921 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2024-06/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2024年6月大学英语四级真题（第1套）",
+  "source": "CET4 · 2024-06 · 第01套",
+  "sessionLabel": "2024年6月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is seeking students'opinions on whether university libraries should be open to the public.You are now to write an es",
+  "readingPreview": "Why DoAmericans Work So Much?",
+  "sections": [
+    {
+      "id": "cet4-2024-06-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is seeking students'opinions on whether university libraries should be open to the public.You are now to write an essay to express your view.You will have 30 minutesfor the task.You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is seeking students'opinions on whether university libraries should be open to the public.You are now to write an essay to express your view.You will have 30 minutesfor the task.You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2024-06-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section,you will hear three news reports.At the end ofeach news report,you will hear two or three questions.Both the news report and the questions will bespoken only once.Afier you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Due to a fire alarm in their apartments."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Because of the smoke and heat damage"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Due to the water used to extinguish the flames."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Becauseofthe collapse ofthe three-story building."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Investigating the cause of the incident."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Helping search for the suspect of the crime."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Rescuing the businessmen trapped in the building."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Checking town records for the property developer."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It plays a less important role in one's health than nutrient intake."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It impacts people's health to a lesser degree than sun exposure."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is associated with people's mental health conditions"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is linked with older adults'symptoms ofdepression"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was indefinite"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It was systematic."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was straightforward."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It was insignificant."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has helped solve several murder cases."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has become a star police dog in Beijing"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has surpassed its mother in performance."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has done better than naturally born dogs."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To speed up investigation into criminal cases."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To test the feasibility of cloning technology."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To cut down training expenses"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To reduce their training time."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Cloning is too complicated a process"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The technology is yet to be accepted"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Cloning is ethically controversial."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The technology is too expensive."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2024-06-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section,you will hear two long conversations.At the end ofeach conversation,you will hear four questions.Both the conversation and the questions will bespoken only once.After you hear a question,you must choose the best answerfrom thefour choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He read it somewhere online."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He heard about it from a coworker."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He read an article reviewing it."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He watched a TV series based on it."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "His publications."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "His first book."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "His address"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "His name."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Collect a lot more data."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Relax a bit less often."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Clarify many new concepts"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Read more reference books."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Find out the show's most interesting episodes"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Watch the series together with the woman."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Get an e-Copy of the book to read."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Check to see when the show starts."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To check the prices of his farm produce."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To ask the way to the Newcastle City Hall."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To inquire about the vegetarian food festival."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To seekthe man's help with her work on the farm."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Bakers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Vendors"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Vegetarians."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Organisers"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The issuing of certificates to vendors."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The completion of the baking task."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The festival they are organising."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The deadline for application."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The closing date of submission."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The website of his company."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The details of the ceremony"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The organiser'saddress"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section,you will hearthre passages.At the end ofeach passage,you will hear three or four questions.Both the passage and the questions will be spoken only once.Afteryou hear a question,you must choose the bestanswer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre",
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Most scenic sites have been closed."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Access to official campsites is limited"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Health experts advise going outdoors."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "People have more time during the summer."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you havejust heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is strongly opposed by nearby residents"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It leads to much waste of public money"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has caused environmental concerns"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has created conflicts among campers."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you havejust heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Look for open land in Scotland"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Leave no trace of their camping"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Avoid getting close to wilderness."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Ask for permission from authorities."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you havejust heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They outcompete mythical creatures."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They usually mind their own business. ·2024年6月四级真题(第一套) ·"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They truly exist in the Amazonregion"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They resemble alarmingly large snakes 2"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Scar tissue from dolphins'fighting."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Skin infection from water pollution."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Unhealed wounds from snake bites."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Swimming along in seasonal floods."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It has been shrinking at an astonishing pace."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It has been placed under international protection."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It has been appealing to both freshwater and sea dolphins"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It has been abandoned as a battleground for male dolphins."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "About 58%of young adults call parental support the new normal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Most adult children enjoy increasing sources of financial support"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A full 70%of the young adults cannot afford to buy a car by themselves."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Most early adults cannot sustain their lifestyles without parental support"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passageyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It renders them dependent."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It causes them to lose dignity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It makes them mentally immature."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It hinders them from getting ahead."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passageyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It challenges one's willpower"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It results from education."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It calls for due assistance."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It defines adulthood."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passageyou have just heard."
+        },
+        {
+          "id": "cet4-2024-06-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Current lifestyles"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Poor budgeting."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "College loans"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Emergency expenses"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passageyou have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section,there is a passage with ten blanks.You are required to select one wordfor each blank from a list of choices given in a word bank following the passage.Read the passage through carefully before making your choices.Each choice in the bank is identified by a letter:Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre.You may not use any ofthe words in the bank",
+      "passages": [
+        {
+          "paragraphs": [
+            "more than once.",
+            "It's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.",
+            "Before ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.Some favoured higher intensity,others low,while seven studies found that intensity made no ___34___ to mood benefits.",
+            "In relation to the intensity of anaerobic exercise,however,the results were far clearer—the optimum (最佳选择)for improving mood is ___35___ intensity,perhaps because low intensity is too dull while high intensity is too unpleasant"
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "constitutes"
+        },
+        {
+          "label": "B",
+          "word": "contradictory"
+        },
+        {
+          "label": "C",
+          "word": "decision"
+        },
+        {
+          "label": "D",
+          "word": "detailed"
+        },
+        {
+          "label": "E",
+          "word": "difference"
+        },
+        {
+          "label": "F",
+          "word": "dipping"
+        },
+        {
+          "label": "G",
+          "word": "distinction"
+        },
+        {
+          "label": "H",
+          "word": "falling"
+        },
+        {
+          "label": "I",
+          "word": "involves"
+        },
+        {
+          "label": "J",
+          "word": "moderate"
+        },
+        {
+          "label": "K",
+          "word": "notified"
+        },
+        {
+          "label": "L",
+          "word": "partly"
+        },
+        {
+          "label": "M",
+          "word": "required"
+        },
+        {
+          "label": "N",
+          "word": "traditionally"
+        },
+        {
+          "label": "O",
+          "word": "vigorous"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "more than once.\n\nIt's well known that physical exercise is beneficial not just to physical health but also to mental health.Yet whereas most countries have ___26___ evidence-backed guidelines on the type and intensity of exercise ___27___ for various physical health benefits,such guidelines do not yet exist for exercise and mood. This is ___28___ due to a lack of necessary evidence.However,a new systematic review brings us usefully upto-date on the current findings in this area.\n\nBefore ___29___ into some of the key take-aways,an important ___30___ made in the review is between aerobic exercise and anaerobic.The former ___31___ such things as walking,jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy.In contrast,anaerobic exercise—such as lifting heavy weights—is of such ___32___ intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles. Beginning first with the influence of exercise intensity on the mood benefits of aerobic exercise,the researchers,led by John Chan at Shenzhen University,found ___33___ resultsfrom 19 relevant studies.So",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2024-06-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section,you are going to read a passage with ten statements attached to it.Each statement contains information given in one of the paragraphs.Identify the paragraph from which the information is derived.You may choose a paragraph more than once.Each paragraph is marked with a letter.Answer the questions by markingthe corresponding letter on Answer Sheet 2.",
+      "passageTitle": "Why DoAmericans Work So Much?",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "How will we all keep busy when we only have to work 15 hours a week?That was the question that worried the British economist John Maynard Keynes when he wrote his short essay“Economic Possibilities for Our Grandchildren”in 1930.Over the next century,he predicted,the economy would become so productive that people would barely need to work at all.For a while,it looked like Keynes was right.In 1930 the average working week was 47 hours in the United States.But by 1970,the number ofhours Americans worked on average had fallen to slightly less than 39."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "But then something changed.Instead of continuing to decline,the duration of the working week remained stable.It has stayed at just below 40 hours for nearly five decades.So what happened?Why are people workingjust as much today as in 1970?"
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "There would be no mystery in this if Keynes had been wrong about the power of technology to increase the economy's productivity,which he thought would lead to a standard ofliving “between four and eight times as high as it is today.”But Keynes got that right:Technology has made the economy massively more productive. According to Benjamin M.Friedman,an economistat Harvard,the U.S.economy is right ontrack to reach Keynes's eight-fold(八倍)multiple by2029.That is a century after the last data Keynes wouldhave had access to."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "In a new paper,Friedman tries to figure out why that increased productivity has not translated into increased leisure time.Perhaps people just never feel materially satisfied,always wanting more money to buy the next ·2024年6月四级真题(第一套) · 4 new thing.This is a theory that appeals to many economists.“This argument is,at best,far from sufficient,” he writes.If that were the case,why did the duration of the working week decline in the first place?"
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "Another theory Friedman considers is that,in an era of ever fewer settings that provide effectiveopportunities for personal connections and relationships,people may place more value on the socializing that happens at work.There is support for this theory.Many people today consider colleagues as friends.But Friedman argues that the evidence for this theory is far from conclusive.Many workers report that they would like to spend more time with family,rather than at work.Furthermore,this theory cannot explain the change in trend in the U.S.working week in the 1970s."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "A third possibility proves more convincing for Friedman.That is:American inequality means that the gains of increasing productivity are not widely shared by everyone.In other words,most Americans are too poor to work less.Unlike the other two explanations Friedman considers,this one fits chronologically(按年代). Inequality declined in America during the period following World War II,along with the duration of the working week.But since the early 1970s it has risen dramatically."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "Keynes's prediction of a shorter working week rests on the idea that the standard of living would continue rising for everyone.But Friedman says that this is not what has happened.Although Keynes's eight-fold figure holds up for the economy as a whole,it is not at all the case for the median(中位数的)American worker.For them,output by 2029 is likely to be around 3.5 times what it was when Keynes was writing.This is a bit below his four-to eight-fold predicted range"
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "This can be seen in the median worker's income over this time period,complete with a shift in 1973 that fits in precisely with when the working week stopped shrinking.According to Friedman,between 1947 and 1973 the average hourly wage for normal workers (those who were not in management roles)in private industries other than agriculture nearly doubled in terms of what their money could buy.But by 2013 the average hourly wage for ordinary workers had fallen 5 percent from the 1973 level in terms of actual purchasing power.Thus,though American incomes may have gone up since 1973,the amount that American workers can actually buy with their money has gone down.For most Americans,then,the magic of increasing productivity stopped working around 1973.Thus,they had to keep working just as much in order to maintain their standard of living"
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "What Keynes predicted was a very optimistic version of what economists call technological unemployment. This is the idea that less labor will be necessary because machines can do somuch.In Keynes's vision,the resulting unemployment would be distributed more or less evenly across society in the form of increased leisure.But Friedman says that,for Americans,reality is much darker.Americans now have a labor market in which millions of people—those with fewer skills and less education—are seeking whatever poorly paid work they can get.This is confirmed by a recent poll that found that,for half of hourly workers,their top concern is not that they work too much but that they work too little.This is most likely not because they like their jobs so much.Rather,we can assume it is because they need the money."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "This explanation leaves an important question.If the very rich—the workers who have reaped above-average gains from the increased productivity since Keynes's time—can afford to work less,why do they continue to work so much?(Indeed,research has shown that the highest earners in America tend to work the most.) Friedman believes that for many top earners,work is a labor oflove.They are doing work they care about and are interested in,and doing more of it is not necessarily a burden.For them,it may even be a pleasure.These top earners derive meaning from their jobs and work is an important part ofhow they think ofthemselves. And,of course,they are compensated for it at a level that makes it worth their while."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "Friedman concludes that the prosperity(繁荣)Keynes predicted is here.After all,the economy as a whole has grown even more brilliantly than he expected.But for most Americans,that prosperity is nowhere to be seen.And,as a result,neither are those shorter working weeks."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Some people view socializing at the workplace as a chance to develop personal relationships.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. As ordinary American workers'average hourly pay had decreased despite increasing productivity,they had to work just as manyhours as before to keep their living standards.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. American workers'average weekly workingtime has not changed for nearly halfa century.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Friedman believes inequality in the U.S.largely explains why increasing productivity has not resulted in reduced working hours.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Many economists assume people's thirst for material things has prevented them from enjoying more leisure time.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. An economist'sprediction about a shorter average working week seemed to be correct for a time in the 20th century.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. In the U.S.labor market,the primary concern ofpeople with less schooling and fewer skills is to secure any employment even if it is low-paid.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Keynes was right in predicting that technology would make the economy much more productive.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Many ofthe highest earners have a keen interest in and love for what they are doing",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2024-06-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. According to Keynes,there would be a shorter working week with everyone's standard of living continuing torise.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions:There are 2 passages in this section.Eachpassage is followed by some questions or unfinished statements.For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter onAnswer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?",
+            "Unfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.",
+            "This need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.",
+            "As you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What can we conclude from Lao Zi's quotation?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "We should seethrough otherpeople's attempt to make a prisonerof us."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "We can never really please other people even if we try as hard as we can."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "We can never be truly free if taking to heart others'opinion of us."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "We should care about other people's view as much as they care about our own."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?\n\nUnfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.\n\nThis need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.\n\nAs you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+        },
+        {
+          "id": "cet4-2024-06-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What will happen if we base our self-worth on other people's approval?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Our desire to be loved will be fulfilled."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Our life will be unfruitful and exhausting"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Our identity as social beings will be affected."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Our sense of self will be sharpened and enhanced."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?\n\nUnfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.\n\nThis need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.\n\nAs you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+        },
+        {
+          "id": "cet4-2024-06-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What may account for our need to be liked or approved of?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Our desperate longing for interactions with others.C)Our knowledge about the pain of abandonment."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Our understanding of the workings of the world."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Our early childhood fear of being deserted."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?\n\nUnfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.\n\nThis need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.\n\nAs you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+        },
+        {
+          "id": "cet4-2024-06-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What can we do when we become better able to provide ourselves with the desired approval?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Enjoy a happier life."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Exercise self-restraint."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Receive more external validation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Strengthen our power of imagination."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?\n\nUnfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.\n\nThis need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.\n\nAs you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+        },
+        {
+          "id": "cet4-2024-06-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What does the author advise us to do in the last paragraph?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Embrace life for ourselves and for others."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Base our worth on others'opinions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "See our experiencesas assets."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Love ourselves as we are"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Lao Zi once said,“Care about what other people think and you will always be their prisoner.” People-pleasing,or seeking self-worth through others'approval,is unproductive and an exhausting way to go through life.Why do we allow what others think of us to have so much power over how we feel about ourselves?If it's true that you can't please all people all of the time,wouldn't it make sense to stop trying?\n\nUnfortunately,sense often isn't driving our behavior.For social beings who desire love and belonging, wanting to be liked,and caring about the effect we have on others,is healthy and allows us to make connections. ·2024年6月四级真题(第一套) · 6 However,where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.\n\nThis need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate,they are alsotrying to learn how the world works.We learn about who we are and what is expected of us based on interactions with others so,to a four-year-old,if Mommy or Daddy doesn't like him or her,there is the danger that they will abandon them.We need to understand that when we desperately want someone to approveof us,it's being driven by that little kid part of us that is still terrified of abandonment.\n\nAs you become more capable of providing yourself with the approval you seek,your need for external validation will start to vanish,leaving you stronger,more confident,and yes,happier in your life.Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked. If we base our worth on the opinions of others,we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves,becauseultimately,there is no difference.So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.",
+            "Throughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.",
+            "Of course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.",
+            "In fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.",
+            "A desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2024-06-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What do some people think of aging adults?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Their wisdom grows as time goes by."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Their memory gradually deteriorates"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They can benefit from late-in-life learning."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are likely to have mental health issues."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.\n\nThroughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.\n\nOf course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.\n\nIn fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.\n\nA desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+        },
+        {
+          "id": "cet4-2024-06-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What can we conclude from Geoffrey Raisman's finding?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Brain damage seriously hinders one'slearning."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Brain power weakens slower than we imagine"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Brains can refresh and improve with learning."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Brains forge connections under new conditions"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.\n\nThroughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.\n\nOf course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.\n\nIn fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.\n\nA desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+        },
+        {
+          "id": "cet4-2024-06-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What is one thing that helps maintain the health of our brain even as it shrinks?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Doing daily routines by conventional means."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Avoiding worrying about our mental durability."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Imitating old dogs'way of learning new tricks"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Approaching everyday tasks in novel ways."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.\n\nThroughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.\n\nOf course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.\n\nIn fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.\n\nA desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+        },
+        {
+          "id": "cet4-2024-06-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What does the author say can contribute to the improvement of brain function?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Being curious and desiring knowledge."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Being eager to pass brain tests at an old age."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Rising to life's challenges and avoiding risks."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Boosting immunity to serious mental diseases"
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.\n\nThroughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.\n\nOf course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.\n\nIn fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.\n\nA desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+        },
+        {
+          "id": "cet4-2024-06-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What is the finding of the 2012 study in the journal Psychology and Aging?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Wishing to solve puzzles enhances one's reasoning power."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Playingnumber games unexpectedly stimulates one's memory. ·2024年6月四级真题(第一套) · 8"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Desiring new experiences can help to renovate thebrain."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Learning new tricks shouldnot beconfined to old dogs only."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom.However,a growing body of research suggests that late-in-life learning is possible.In reality,education does an aging brain good.\n\nThroughout life,people's brains constantly renovate themselves.In the late 1960s,British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections.This meant brains may change every time a person learns something new.\n\nOf course,that doesn't mean the brain isn't affected by the effects of time.Just as height usually declines over the years,so does brain volume:Humans lose about 4 percent every decade starting in their 40s.But that reduction doesn't necessarily make people think slower;as long as we are alive and functioning,we can alter our brains with new information and experiences.\n\nIn fact,scientists now suspect accumulating novel experiences,facts,and skills can keep people's minds more flexible.New pathways can strengthen our ever-changing mental structure,even as the brain shrinks. Conventional fixes like word puzzles and brain-training apps can contribute to mental durability.Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.\n\nA desire for new life challenges can further boost brainpower.Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease.Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests.Some folks are born with this take-in-the-world atitude,but those who aren't as genetically gifted aren't necessarily out of luck.While genes can encourage an interest in doing new things,a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences,which can,in turn,refresh the brain.That's why brain scientist Richard Kennedy says “It's not that old dogs can't learn new tricks.It's that maybe old dogs don't realize why they should.”"
+        }
+      ]
+    },
+    {
+      "id": "cet4-2024-06-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part,you are allowed 30 minutes to translate a passage from Chinese into English.You should write your answer on AnswerSheet 2.",
+      "translationSource": "四合院(siheyuan) 是中国一种传统的住宅建筑，其特点是房屋建造在一个院子的四周，将院子合围在中间。四合院通常冬暖夏凉，环境舒适，尤其适合大家庭居住。四合院在中国各地有多种类型，其中以北京的四合院最为典型。如今，随着现代城市的发展，传统的四合院已逐渐减少，但因其独特的建筑风格，四合院对中国文化的传承和中国历史的研究具有重要意义。",
+      "questions": []
+    }
+  ],
+  "audio": {
+    "src": "/data/audio/cet4/2024-06-01.mp3",
+    "duration": "23:30",
+    "note": "",
+    "transcriptImages": [
+      "/data/papers/cet4/2024-06/01/assets/transcript-p01.jpg",
+      "/data/papers/cet4/2024-06/01/assets/transcript-p02.jpg",
+      "/data/papers/cet4/2024-06/01/assets/transcript-p03.jpg"
+    ],
+    "transcript": "2024年6月大学英语四级考试真题第一套听力原文译文\nSectionA\nNews Report One\n官员们说，周六主街上的一栋建筑发生火灾后，六人不得不从家中搬到另一个地方。据诺沃克消防\n局副局长亚当·马科维茨称，因为有报告称建筑物起火，消防员在下午1点刚过就赶到了这栋三层建筑。\n马科维茨说，消防人员到达现场时发现二楼冒出浓烟。由大约25名消防员组成的消防队随后花了\n大约25分钟灭火。据官方描述，该建筑是一栋多功能建筑，其建筑特色是一楼为商用，二楼和三楼为\n居民住宅。\n城镇记录显示，该建筑内有四套公寓。[1]官员们说，由于烟雾和高温的破坏，这四套公寓被宣布\n无法居住，六名居民不得不搬到其他地方。这起火灾无人员伤亡报告。[2]诺沃克消防局局长正在调查\n起火原因。\nNews Report Two\n一项新的研究对过去研究提出了质疑，过去研究表明，一个人出生的季节或月份与某些心理健康状\n况的风险增加有关。新研究调查了欧洲7万多名老年人的焦虑和抑郁症状。[3]过去的一些研究发现了\n出生季节与精神健康诊断之间的联系。\n研究人员认为，这种联系可能源于多方面的因素。这些因素包括营养摄入、日晒、气候以及疾病接\n触在一年中的变化。然而，依据是复杂的。最近更多的研究表明，与出生月份相比，社会阶层或经济背\n景等因素与这些（精神健康）诊断有更大的关系。\n[4]总体而言，新研究发现，参与者的出生月份与他们的抑郁或焦虑症状之间不存在显著的关系。\n一些国家的情况有所不同。在波兰，抑郁症状随出生月份的不同而略有波动。在捷克共和国，焦虑症状\n也是如此。但总体来说，没有发现系统性的模式。\nNews Report Three\n中国的基因研究人员克隆了一只明星警犬。克隆犬于12月在北京的一个实验室诞生。试验表明，\n克隆犬和它母亲的基因几乎完全相同。母犬曾帮助破获多起谋杀案和其他许多犯罪案件。[5]在多项测\n试中，克隆犬的表现已经优于传统饲养的警犬。\n[6]如果克隆犬继续保持预期的良好表现，那就意味着警犬的训练时间将大大缩短，训练警犬通\n常需要五年左右的时间。科学家们的终极目标是培育出几个月就能训练好的而不是几年才能训练好的\n克隆天才警犬。[7]然而，由于目前的技术成本，这一目标还不可能实现。\n这已经不是第一次克隆明星警犬了。在韩国，六只克隆犬已于2008年开始跟警方一起行动。\nSection B\nConversation One\n女：汤姆，你在网上看到关于根据《三体》一书改编的新电视剧的文章了吗？\n男：[8]有同事提到过这本书，但我一直忙着写论文，好几个月都没有读书消遣了。\n女：好吧，听起来如果你要读什么书消遣的话，就是这本书了。这本书是一位中国科幻小说家写的。\n[9]我不记得他的名字了，但他一共写了三本书，《三体》是这个系列的第一本。我不想说太多，\n以免剧透，但这本书里面确实有一些令人惊叹的科技和社会学概念。\n男：听起来确实很符合我的口味，但如果他们现在要根据它拍电视剧，我不知道是该先看书还是先看电\n视剧。\n女：我觉得还是先看书比较好。很少有电视剧或电影比书好看的。如果剧拍得不好看，你就会自己毁了\n这本书。\n男：这部剧什么时候开播？[10]我还需要收集大量的数据来完成我的论文，有点忙不过来。但我有时\n还是需要放松一下。\n女：我记不清了。很快就会开播，而且剧集会很长。一共有24集。[11]嗯，也许你可以下载这本书\n的电子版，尽量在开播前读完。\n男：[11]这是个好主意。然后，也许我们可以一起看这部电视剧。谢谢你的建议，爱丽丝。\n女：不客气。\nConversationTwo\n女：你好，下午好。[12]我要咨询一个问题，是关于你们将于8月19日在纽卡斯尔市政厅举办的素食节。\n男：是的，当然。我叫菲利普。有什么可以帮您？\n女：[13]你们的网站上说你们仍在寻找供应商，我在自己的农场里种植有机蔬菜，同时还自己在家烘焙。\n我可以在素食节上销售蔬菜和用蔬菜烘焙的食品吗？\n男：这正是我们正在寻找的类型。[14]不过，我们的截止日期快到了。您更喜欢在网上填写申请表，还\n是打印出来手写，然后邮寄给我们？请记住，在填写表格时，您必须准备好所有证书，因为我们的\n标准很高。在活动开始前，我们会仔细检查任何人的证书，这样他们才能在活动中出售产品。\n女：我在你们的网站上填写就可以了，而且我已经有了所有证书，因为我们还经营着一家小农场商店。\n不过，您能把您的详细信息告诉我吗？\n男：当然可以，请寄到诺森布里亚纽卡斯尔皇后大道112号的有机组织供应商申请处。邮编是NU29\n3LJ。[15]请记住，截止日期是下周二，6月28日。\n女：这真是太好了。非常感谢您的帮助。再见。\nSection C\nPassageOne\n一股热潮，越来越多的游客在英国任何一块他们喜欢的土地上搭起帐篷。[16]这在一定程度上反映了这\n样一个事实，即官方露营地已经全部关闭或部分关闭，或者在出国人数减少的夏季，官方露营地人满为患。\n此外，在许多人担心经济前景的时候，这也是一种成本低廉的选择。但这也可能表示人们对户外活动的\n渴望一对数月隔离封锁的回应。\n关于野外露营热潮的大部分报道都是负面的。[17]由于露营者将垃圾、人体排泄物甚至帐篷丢弃在\n草地上，8月和9月上旬英国已禁止在公共公园露营。甚至苏格兰也采取了类似的行动，在苏格兰通常\n允许人们在大部分开阔的土地上露营。\n显然，必须要有规则。野外露营者需要征得土地所有者的许可才能露营，这是合情合理的，尤其是\n在苏格兰以外的地区，那些地方的法律限制要严格得多。[18]按照常理，人们应该使用小型帐篷，并且\n在游玩后不留下任何痕迹。他们被一片如此接近荒野的土地所吸引，那么他们就有责任保持这片土地的\n原貌。\nPassageTwo\n想象一下，你乘船在亚马逊河上航行，一边忙着自己的事情，一边平静而警惕地留意着大得惊人的巨\n蛇，这时，一只奇特的粉红河豚似乎在你旁边游来游去。[19]虽然它可能看起来像是神话中的生物，但在\n亚马逊地区，粉红河豚确实存在。\n亚马逊河豚是其物种中的巨人。它可以长达2米，重约204公斤。亚马逊河豚的与众不同之处不仅仅\n是体型。在南美的河流和季节性洪水造成的临时湖泊中繁衍生息的这种淡水豚，有时会惊人地呈现粉红色。\n雄性河豚虽然出生时是灰色的，但进入成年期后会呈现出明显的粉红色，很容易辨认。[20]河豚不同\n寻常的颜色被认为是在打斗时留下的疤痕组织一无论是嬉戏打斗还是争夺配偶的严肃竞争。粉红色越深，\n雄性河豚被认为越有吸引力，而且年龄越大，粉红色就越深。\n还有一种理论认为，这种颜色有助于河豚更容易融入周围的环境。下大雨时，亚马逊雨林沿岸的河流\n会变成粉红色，雄性河豚就更难被发现了。[21]由亚马逊河提供水源的亚马逊湿地系统是粉红河豚繁殖的\n重要区域，自2018年起，该湿地系统已被授予国际保护地位。\nPassageThree\n[22]在美林集团和年龄浪潮（AgeWave）合作的一项新调查中，整整70%的年轻成年人表示，\n他们在过去一年里从父母那里获得了经济支持，58%的人表示如果没有父母的经济支持，他们无法负\n担目前的生活方式。最常见的经济支持方式包括手机套餐、食物、学费和汽车费用。年龄浪潮首席执\n行官肯·迪奇瓦尔德表示，父母对年轻成年人的经济支持是“新常态”。\n[23]但是，64%的受访年轻成年人表示，父母给25至34岁的子女提供经济支持是“一件坏事”，\n因为这会让这些子女产生依赖性。相比之下，只有29%的人认为给18至24岁的成年男性和女性提供\n经济支持是坏事；其余71%的人认为这种援助“帮助成年子女获得成功”。\n迪奇瓦尔德认为，受访的年轻男女表示，到了25岁，年轻成年人应该经济独立。[24]事实上，\n受访者表示，经济独立定义了成年。迪奇瓦尔德说：“经济独立是他们苦苦挣扎、面临挑战的问题，这\n让他们有点害怕。”[25]他们苦苦挣扎的一个重要原因是大学贷款，平均贷款额高达37，000美元。许\n多父母也为孩子承担了大学贷款，有时会以牺牲他们自己的财务为代价。在调查中，60%的年轻成年\n人将经济成功定义为没有背负债务。至于这是否可能，甚至能否在短期内实现，谁也说不准。"
+  },
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    },
+    {
+      "page": 16,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p16.jpg",
+      "label": "解析第 16 页"
+    },
+    {
+      "page": 17,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p17.jpg",
+      "label": "解析第 17 页"
+    },
+    {
+      "page": 18,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p18.jpg",
+      "label": "解析第 18 页"
+    },
+    {
+      "page": 19,
+      "image": "/data/papers/cet4/2024-06/01/assets/ans-p19.jpg",
+      "label": "解析第 19 页"
+    }
+  ]
+}

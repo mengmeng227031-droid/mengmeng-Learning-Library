@@ -1,0 +1,1925 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2023-06/01",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2023年6月大学英语四级真题（第1套）",
+  "source": "CET4 · 2023-06 · 第01套",
+  "sessionLabel": "2023年6月",
+  "setLabel": "第1套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university is conducting a survey to collect students' opinions of online classes. You are to write a response to the survey ab",
+  "readingPreview": "The spoken web",
+  "sections": [
+    {
+      "id": "cet4-2023-06-01-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university is conducting a survey to collect students' opinions of online classes. You are to write a response to the survey about their advantages and disadvantages, and what improvements can be made. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+      "writingPrompt": "Suppose your university is conducting a survey to collect students' opinions of online classes. You are to write a response to the survey about their advantages and disadvantages, and what improvements can be made. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2023-06-01-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B),C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She was involved in a conflict with bird lovers."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She was charged with mistreating animals."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She was on bad terms with her neighbors."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She was accused of violating a city law."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It will take time to solve the rat problem."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "All wild animals should be well protected."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The woman was not to blame for the situation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "No one should go unpunished for violating law."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Communicate with astronauts in Mars Dune Alpha."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Work in an environment resembling Mars."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Build a Martian habitat in Houston."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Send in applications before Friday."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard,"
+        },
+        {
+          "id": "cet4-2023-06-01-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Ready-made food."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Food that is organic."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Food they grow."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Potatoes mostly."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard,"
+        },
+        {
+          "id": "cet4-2023-06-01-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He apologized for scratching an athlete's gold medal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He was asked to present a gold medal to Miu Goto."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He bit a softball player's Olympic gold medal."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He attracted public attention at a media event."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Have another picture taken with the Olympic medalist."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Apologize to the International Olympic Committee."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Get the damaged medal repaired."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Pay for the cost of a new medal."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Allow no one to touch them."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "See them as symbols of honor."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Treat them as treasures."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Keep them in a safe place. 2023 年6 月四级真题第1 套 第1 页，共8 页"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2023-06-01-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She covered its screen with a plastic sheet."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She connected it with her smartphone."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She decorated it with colorful stickers."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She bought some new software for it."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may not be simply blue."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It includes unnatural light."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is more harmful to young people."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It induces people to fall asleep."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He has had much trouble falling asleep."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He has had some sort of health problems."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has stayed up playing computer games."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He has been burdened with excessive work."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Exposure to blue light is the chief cause of obesity."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Sleep may be more important than people assumed."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Sleep may also be negatively affected by natural light."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Overuse of electronic devices may cause heart disease."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "What they wanted to be when grown up."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "What their favorite cartoon character was."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "What they learned from computer games."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "What they liked to do most after school."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A stock broker."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A pop singer."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A mechanical engineer."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A basketball player."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Ambitious."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Sensible."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Imaginative."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Practical."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Relax their strict control of their kids."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Help their kids understand themselves."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Impose their own dreams on their kids."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Dismiss their high expectations of their kids."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-01-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Set up company branches."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Improve its infrastructure."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Introduce iPhones into its markets."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Promote Internet-ready phones."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They cater to Africans' needs."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are more expensive models."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They are more powerful and capable."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They boast the longest battery life."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A large touchscreen."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "An old-school keypad."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A voice-response device."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A digitally-designed system."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It ensured sustainable economic growth."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It was strongly opposed by manufacturers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It was cheaper than using fossil fuel plastic. 2023 年6 月四级真题第1 套 第2 页，共8 页"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It satisfied consumer demands on the whole."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The capacity to mass produce it."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The U.S. federal government's regulations."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A boom in market demand for clear plastic bottles."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A rapid increase in U.S. petroleum chemical production."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Require companies to use 30% of new plastic."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Increase the supply of new plastic in the market."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Reduce the amount of plastic pollution in local areas."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Take measures to promote the use of recycled plastic."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It studies dreams."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It rents a place for nap-takers."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is a hotel for business people."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is a nap research institute."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To find out creative people's work performance."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To see how many people can go without napping."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To understand the obvious importance of napping."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To feel how difficult it is to get his idea across."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They decline due to pointless meetings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They depend on his ability to concentrate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They enable him to enjoy a creative career."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They are affected by the overuse of social media."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2023-06-01-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Some bosses associate napping with laziness."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Many office workers nap during work hours."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Some bosses can concentrate without napping."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Many of his friends daydream in the office."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-01-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the",
+      "passages": [
+        {
+          "paragraphs": [
+            "words in the bank more than once.",
+            "You probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.",
+            "Clean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.",
+            "Called \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from  ___34___  the demands of cotton production. Cotton doesn't have to go, since it is, 2023 年6 月四级真题第1 套 第3 页，共8 页 after all, one of the most useful cash crops across the globe. However, as water supplies  ___35___ , farmers and consumers need to be more conscious of the effect that these products have on the environment as a whole."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "abstracts"
+        },
+        {
+          "label": "B",
+          "word": "abundant"
+        },
+        {
+          "label": "C",
+          "word": "awareness"
+        },
+        {
+          "label": "D",
+          "word": "conscience"
+        },
+        {
+          "label": "E",
+          "word": "exact"
+        },
+        {
+          "label": "F",
+          "word": "increasingly"
+        },
+        {
+          "label": "G",
+          "word": "intense"
+        },
+        {
+          "label": "H",
+          "word": "mend"
+        },
+        {
+          "label": "I",
+          "word": "nearly"
+        },
+        {
+          "label": "J",
+          "word": "reckoning"
+        },
+        {
+          "label": "K",
+          "word": "reducing"
+        },
+        {
+          "label": "L",
+          "word": "sew"
+        },
+        {
+          "label": "M",
+          "word": "shrink"
+        },
+        {
+          "label": "N",
+          "word": "statistics"
+        },
+        {
+          "label": "O",
+          "word": "textile"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "sharedPassage": "words in the bank more than once.\n\nYou probably haven't taken the time to think of all the work that went into creating the shirt on your back. I mean, how hard it could be to create fabric and  ___26___  it into a shirt shape. Don't machines do all that? Well, creating fabric from cotton, which is the most  ___27___  clothing material, is actually a process that involves a lot of water, 2,700 liters per shirt to be  ___28___ .Take a look at the video below from National Geographic for some more mind-blowing  ___29___  about cotton clothing production.\n\nClean water is  ___30___  becoming one of the most sought-after resources in the world. Given how large the  ___31___  and cotton industries are, they take up a lot of our fresh water demands across the world, according to The Huffington Post. The video from National Geographic was created to spread ___32___  of how environmentally harmful cotton is. But the situation can be made better. Through better water management and farming practices, water usage in cotton production can be cut down by ___33___  40 percent.\n\nCalled \"Better Cotton\", this environmentally conscious product will save millions of liters of water a year simply from",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2023-06-01-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "The spoken web",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "We're growing more used to chatting to our computers, phones and smart speakers through voice assistants like Amazon's Alexa, Apple's Siri and Microsoft's Cortana. Blind and partially sighted people have been using text-to-speech converters for decades."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "Out of these assistants, Siri is the most well-known. The assistant uses voice inquiries and a natural-language user interface ( 界面) to answer questions. The software adapts to users' individual language usages, searches, and preferences, with continuing use."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Some think voice could soon take over from typing and clicking as the main way to interact online. But what are the challenges of moving to \"the spoken web\"?"
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "What use is written online content if you can't read? That is the situation facing illiterate (不识字的) African farmers. They are often denied crucial information the web offers many others. With a literacy rate in some parts of Africa at only 22.6%, farmers are often \"underpaid for their produce because they might be unaware of the prevailing prices,\" says Francis Dittoh, a researcher behind Mr Meteo, a speech-based weather information service."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "\"The most frequently heard complaint is about rainfall predictions,\" says Mr Dittoh, who lives in Tamale, northern Ghana. \"They tell us the methods their forefathers used to predict the weather don't seem to work as well these days.\" This is down to climate change, he believes. Yet knowing when it's going to rain is vital for farmers wanting to sow seeds, irrigate crops or take their animals out to the fields to feed on grass."
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "Mr Dittoh says the idea of converting online weather reports into speech came from the farmers themselves, after a workshop in the village of Guabuligah. \"They came up with this,\" he says. Mr Meteo takes the online weather forecast, converts it to a short recording in the appropriate language and makes it available on a basic phone. Farmers ring up to receive the information. The local language Dagbani is spoken by 1.2 million people but is not served by any online translation applications. The service was designed to be cheap and easy to run, says Mr Dittoh. He plans to begin field tests this month, working 2023 年6 月四级真题第1 套 第4 页，共8 页 with Tamale's Savanna Agricultural Research Institute."
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "The spoken web could also help the one-in-five adults in Europe and the U.S. with poor reading skills. But building the spoken web—web-to-voice and voice-to-web—isn't straightforward. For software to understand pizza is served at Italian restaurants is easy. To cover multiple domains and to be able to have a conversation with users on every single topic is still a long way off."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "So although many computer assistants can answer simple questions about the weather and play music for us, anything resembling a wide-ranging human conversation is decades away. Artificial intelligence just isn't smart enough yet. Even turning your voice into text—automatic speech recognition—is one of the hardest problems to solve, as there are as many ways to pronounce things as there are people on the planet."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Siri has often been praised for its ability to interpret our casual language and deliver very specific and accurate results, sometimes even providing additional information. But it is still somewhat restricted, particularly when the language moves away from stiffer commands into more human interactions. In one example, the phrase \"Send a text to Jason, Clint, Sam, and Lee saying we're having dinner at Silver Cloud restaurant\" was interpreted as sending a message to Jason only, containing the text \"Clint Sam and Lee saying we're having dinner at Silver Cloud restaurant\". It has also been noted that Siri lacks a proper editing function, as saying \"Edit message to say: we're at Silver Cloud restaurant and you should come find us\" generates \"Clint Sam and Lee saying we're having dinner at Silver Cloud restaurant to say we're at Silver Cloud restaurant and you should come find us\"."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Using voice interaction feels far more intimate than surfing the net the old-fashioned way. This is intentional as the informal tone of the assistant helps create an emotional attachment. But if something speaks, it must also listen. Our phones are always near us and they are collecting data about us all the time. This has already raised privacy concerns. The American Civil Liberties Union has stated that digital assistants create a threat to privacy from hackers. Some people have other concerns. They worry assistants will one day be used to deliver advertising directly to us."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "But digital voices need more personality to make them popular. Robots are not yet witty, Siri is boring. The benefits of using voice instead of tapping fingers obviously depend on the context. Doctors completing online forms about their patients by speech, for example, can dictate 150 words a minute, three times faster than typing on a keyboard. This enables them to spend less time on administration and more time with patients."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Last year, speech recognition company Nuance helped a doctors' surgery in Dukinfield, near Manchester, set up a speech system for the practice's six doctors. Now they can dictate notes on a patient's health condition and treatment and a smart assistant automatically enters the information into the right fields on a web form. Previously, the doctors made voice recordings that were then transcribed by secretaries—a process that was costly and likely to cause delays. The new system means letters to patients now have more detail."
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "Using voice also makes sense when you're doing other things with your hands. Think about when you're cooking, and you just want to know what the next step in the recipe is. Your hands are covered with oil; you're not going to get on the iPad, so it's a lot more natural to talk. And speech obviously makes sense when you're driving. In the U.S., 29% of drivers admit they surf behind the wheel, according to insurance firm State Farm. This is up from 13% in 2009. No wonder using mobile phones while driving causes more crashes a year than drink driving, says the U.S. National Safety Council. 2023 年6 月四级真题第1 套 第5 页，共8 页"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. According to Francis Dittoh, their speech-based weather information service was meant to be inexpensive and easy to use.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. Using voice instead of typing enables doctors to spend more time taking care of patients.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. It is extremely difficult to convert voice into text because of different pronunciations.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. African farmers unable to read often don't have access to important information conveyed online.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Some phone users worry advertisers will take advantage of voice assistants to send ads directly to them.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. The spoken web is helpful when one's hands are occupied.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Some people believe online interaction would soon depend mainly on voice.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Setting up a spoken web is by no means an easy task.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. Weather information is extremely important to farmers.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2023-06-01-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Some people are concerned about privacy because their phones are constantly collecting their personal information.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-01-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.",
+            "This is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?",
+            "I believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What are big houses promoted to be in the United States? 2023 年6 月四级真题第1 套 第6 页，共8 页",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A luxury for the homeless."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A reward for industriousness."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "An abundant source of comforts."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "An absolute necessity for happiness."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.\n\nThis is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?\n\nI believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        },
+        {
+          "id": "cet4-2023-06-01-q47",
+          "number": 47,
+          "questionType": "choice",
+          "title": "47. What is one of the consequences of living big?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Many Americans' quality of life has become lower."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "People from diverse backgrounds no longer socialize."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "People no longer have access to public swimming pools."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Many Americans' private life has been negatively affected."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.\n\nThis is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?\n\nI believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        },
+        {
+          "id": "cet4-2023-06-01-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. What questions arise from living big?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Questions related to moral principles."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Questions having to do with labor cost."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Questions about what lifestyle to promote."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Questions concerning housing development."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.\n\nThis is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?\n\nI believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        },
+        {
+          "id": "cet4-2023-06-01-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What kind of social system does the author think is unacceptable?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "One in which the wealthy exploit the low-wage laborers building their houses."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "One in which the rich purchase amenities at an increasingly unjustifiable price."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "One in which the upper classes deprive the lower classes of affordable housing."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "One in which the affluent enjoy a more comfortable life at the expense of the poor."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.\n\nThis is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?\n\nI believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        },
+        {
+          "id": "cet4-2023-06-01-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What does the author advocate for people to live well?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Finding ways to turn private spaces into public ones."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Building more houses affordable to those less affluent."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "More public spaces created for everyone to enjoy."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "All amenities made accessible to the rich and the poor alike."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound （充裕), and homelessness remains a persistent problem. Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities (便利设施). Big houses are advertized as a reward for hard work and diligence, turning housing from a basic necessity into a luxury.\n\nThis is reflected in our homes. The average single-family home built in the United States before 1970was less than 1,500 square feet in size. By 2016, the average size of a new, single-family home was 2,422 square feet. What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces; bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages. There are consequences of living big. As middle-class houses have grown larger, two things have happened. First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order. Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many. Take swimming pools. While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million. At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim. The trend for bigger housing thus poses ethical questions. Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others? Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?\n\nI believe neither is acceptable. We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces. A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-01-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.",
+            "Overall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.",
+            "One major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.",
+            "Ambitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2023-06-01-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What does the author think of most entrepreneurs?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are more willing to risk their own lives."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are more ambitious than ordinary people."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They achieve greater nonconventional success."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They have more positive qualities than most of us."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.\n\nOverall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.\n\nOne major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.\n\nAmbitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        },
+        {
+          "id": "cet4-2023-06-01-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What does the author imply by saying \"this isn't always the case\" (Line 1, Para. 3)?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Ambitious people may not have a greater chance of success."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Ambitious people may not have more positive qualities."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Entrepreneurs' ambition does as much good as harm."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Entrepreneurs are more naturally driven to success."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.\n\nOverall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.\n\nOne major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.\n\nAmbitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        },
+        {
+          "id": "cet4-2023-06-01-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What does the author say is of extreme importance for one to become a successful entrepreneur?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Holding on to one's original vision."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Being able to adapt to new situations."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Focusing determinedly on one particular goal."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Avoiding radical change in one's career direction."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.\n\nOverall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.\n\nOne major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.\n\nAmbitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        },
+        {
+          "id": "cet4-2023-06-01-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. How do the most ambitious entrepreneurs regard failure in their endeavor?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It will awaken them to reality."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is a lesson they have to learn."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It means the end of their career."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It will result in a slow recovery."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.\n\nOverall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.\n\nOne major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.\n\nAmbitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        },
+        {
+          "id": "cet4-2023-06-01-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What does the author advise us to do concerning ambition?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Distinguish between conventional success and our life goal."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Follow the example of the most ambitious entrepreneurs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Avoid taking unnecessary risks when starting a business."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Prioritize health and happiness over material success."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition. Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them.\n\nOverall, this is a positive quality, especially for people trying to build their own businesses. Apparently, if you're more naturally driven to set goals, you are more likely to succeed. Actually, this isn't always the case. In fact, in some cases, extreme ambition may end up doing more harm than good.\n\nOne major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal. This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur. If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision. If you have too much ambition, you'll find this hard, if not impossible. Few people are successful when they try to build their first brand. Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from. It's a clear departure from the intended plan toward the intended goal. For people with limited ambition, however, failure is viewed as something closer to reality. Remember, failure is inevitable, and every failure you survive is a learning experience.\n\nAmbitious people tend to be more materialistically successful than their non-ambitious 2023 年6 月四级真题第1 套 第7 页，共8 页 counterparts. However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives. This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness-and if you don't have health and happiness, what else could possibly matter? Clearly, some amount of ambition is good for your motivation. Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life. But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2023-06-01-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "中国越来越重视终身教育,发展继续教育是构建终身教育体系的有效途径。高校作为人才培养的基地,拥有先进的教学理念和优越的教学资源,理应成为继续教育的办学主体。因此,近年来许多高校适应社会需求,加强与用人单位沟通，努力探索一条符合中国国情的继续教育发展新路,以使继续教育在国家发展战略中发挥更大的作用。2023 年6 月四级真题第1 套 第8 页，共8 页",
+      "questions": []
+    }
+  ],
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2023-06/01/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    }
+  ]
+}

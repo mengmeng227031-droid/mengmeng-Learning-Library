@@ -1,0 +1,1882 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cet4/2021-12/02",
+  "moduleId": "cet4",
+  "kind": "exam",
+  "renderMode": "structured",
+  "title": "2021年12月大学英语四级真题（第2套）",
+  "source": "CET4 · 2021-12 · 第02套",
+  "sessionLabel": "2021年12月",
+  "setLabel": "第2套",
+  "backPath": "/cet4",
+  "backLabel": "返回目录",
+  "writingPreview": "Suppose your university student union is planning to hold a speech contest. You are now to write a proposal for organizing the contest. The ",
+  "readingPreview": "How to not be boring",
+  "sections": [
+    {
+      "id": "cet4-2021-12-02-writing",
+      "sectionType": "writing",
+      "heading": "Part I",
+      "subheading": "Writing",
+      "tag": "(30 minutes)",
+      "directions": "Directions: Suppose your university student union is planning to hold a speech contest. You are now to write a proposal for organizing the contest. The proposal may include the topic, aim , procedure and selection of contestants. You will have 30 minutes to write the proposal. You should write at least且Q words but no more than垃Q words.",
+      "writingPrompt": "Suppose your university student union is planning to hold a speech contest. You are now to write a proposal for organizing the contest. The proposal may include the topic, aim , procedure and selection of contestants. You will have 30 minutes to write the proposal. You should write at least且Q words but no more than垃Q words.",
+      "questions": []
+    },
+    {
+      "id": "cet4-2021-12-02-listening-a",
+      "sectionType": "listening",
+      "sectionLabel": "Section A",
+      "directions": "Directions: In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked AJ, BJ, CJ and DJ. Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q1",
+          "number": 1,
+          "questionType": "choice",
+          "title": "Question 1",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She was pierced by a chicken bone."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She was coughing all the time."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She suffered from lung cancer."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She suffered from shock."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q2",
+          "number": 2,
+          "questionType": "choice",
+          "title": "Question 2",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "By eating chicken soup daily."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Through regular exercising"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Through a surgical operation."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "By using traditional Chinese medicine."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 1 and 2 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q3",
+          "number": 3,
+          "questionType": "choice",
+          "title": "Question 3",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It was born 13 years ago."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It was Alice Gray's lovely pet."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It got injured in a big bushfire."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It ran away into a nearby forest."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q4",
+          "number": 4,
+          "questionType": "choice",
+          "title": "Question 4",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They rebuilt the fencing around their farm."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They spent seven years replanting their farm."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They claimed damages for their heavy losses."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They installed a camera to monitor sheep activity."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 3 and 4 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q5",
+          "number": 5,
+          "questionType": "choice",
+          "title": "Question 5",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The disappearance of some gold and diamonds."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The transfer of tons of precious metal by a兀"
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The crash of a Russian cargo airplane."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The loss of gold from an airplane."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q6",
+          "number": 6,
+          "questionType": "choice",
+          "title": "Question 6",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It made an emergency landing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It inforn记d the local police at once."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It contacted the goldmine company."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It had a crew member fix the problem."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q7",
+          "number": 7,
+          "questionType": "choice",
+          "title": "Question 7",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They will cooperate with the police"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They had checked the plane carefully."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They will be questioned by the police."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They took some gold bars and diamonds. 2021 年 12 月英语四级真题第 2 套 第1 页共 10 页"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 5 to 7 are based on the news report you have just heard."
+        }
+      ],
+      "heading": "Part II",
+      "subheading": "Listening Comprehension",
+      "tag": "(25 minutes)"
+    },
+    {
+      "id": "cet4-2021-12-02-listening-b",
+      "sectionType": "listening",
+      "sectionLabel": "Section B",
+      "directions": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q8",
+          "number": 8,
+          "questionType": "choice",
+          "title": "Question 8",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "For the company's records."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "For future training purposes."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To follow the company's rule."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To ensure information security."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q9",
+          "number": 9,
+          "questionType": "choice",
+          "title": "Question 9",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "To check her customer reference number."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "To inquire about the price of office chairs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "To get her money back for the returned chair."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "To make complaints about its customer service."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q10",
+          "number": 10,
+          "questionType": "choice",
+          "title": "Question 10",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She had to update its information."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She forgot where she had left it."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She lost it about three days ago."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She was issued a new card."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q11",
+          "number": 11,
+          "questionType": "choice",
+          "title": "Question 11",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Reconsider her options for payment methods."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Make a specific note on the company's system."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Update her bank card details on the company's website."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Upload her personal information to the company's website."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 8 to 11 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q12",
+          "number": 12,
+          "questionType": "choice",
+          "title": "Question 12",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is feeling exhausted."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is tired of cooking."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He has to work late."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He wants to try Asian foods."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q13",
+          "number": 13,
+          "questionType": "choice",
+          "title": "Question 13",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Book a table."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Order a delivery."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Download a menu."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Locate a restaurant."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q14",
+          "number": 14,
+          "questionType": "choice",
+          "title": "Question 14",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is not tasty."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is not healthy."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is too oily."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It is too spicy."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q15",
+          "number": 15,
+          "questionType": "choice",
+          "title": "Question 15",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "She is too concerned about money."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "She is too weight-conscious."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "She is too picky about food."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "She is too eager to please."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 12 to 15 are based on the conversation you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2021-12-02-listening-c",
+      "sectionType": "listening",
+      "sectionLabel": "Section C",
+      "directions": "Directions: In this section, you will hear three passages. At the end of each passage,you will hear three or four questions. Both the passage and the questions will be spoken only once After you hear a question,you must choose the best answer from the four choices marked A), BJ, CJ and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q16",
+          "number": 16,
+          "questionType": "choice",
+          "title": "Question 16",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Owners' personalities affect their cats' behaviour and wellbeing."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Parents' personalities can affect the personalities of their children."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Parents and cat owners alike experience high levels of anxiety. 2021 年 12 月英语四级真题第 2 套 第2 页共 10 页"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "More and more people are treating pet cats like their children."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q17",
+          "number": 17,
+          "questionType": "choice",
+          "title": "Question 17",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Give their pets behavioural training."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Provide their pets with the best care."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Know their pets' feelings and desires."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Interact with their pets in novel ways."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q18",
+          "number": 18,
+          "questionType": "choice",
+          "title": "Question 18",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "More convincing explanation."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "More extensive sampling."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Collection of more data."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Fmther investigation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 16 to 18 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q19",
+          "number": 19,
+          "questionType": "choice",
+          "title": "Question 19",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "People should do more rwming than mere walking."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Running is the best exercise for extending one's life."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "People should exercise at least 60 minutes every day."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Running is the easiest form of exercise for most people."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q20",
+          "number": 20,
+          "questionType": "choice",
+          "title": "Question 20",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Improving their brain function."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Regulating their breathing rate."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Slowing down their ageing process."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Accelerating their blood circulation."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q21",
+          "number": 21,
+          "questionType": "choice",
+          "title": "Question 21",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They found it easy to control their emotions."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They struggled to handle negative emotions."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were more eager to enjoy a movie."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were less affected by sad movies."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 19 to 21 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q22",
+          "number": 22,
+          "questionType": "choice",
+          "title": "Question 22",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He is a tour guide."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He is a famous architect."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He is a local entrepreneur."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He is the owner of the Hill House."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q23",
+          "number": 23,
+          "questionType": "choice",
+          "title": "Question 23",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "He studied the blueprints of other famous buildings."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "He inquired about his client's family background."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "He observed his client's life and habits."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "He took a tour of his client's old home."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q24",
+          "number": 24,
+          "questionType": "choice",
+          "title": "Question 24",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "A house made of timber and brick."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "A house with a lot of free space."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "A house of the current fashion."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "A house of a unique design."
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        },
+        {
+          "id": "cet4-2021-12-02-q25",
+          "number": 25,
+          "questionType": "choice",
+          "title": "Question 25",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "They are well preserved and in pretty good shape."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They are copies built to the architect's designs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They were designed by another architect."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "They were badly damaged but restored. 2021年12月英语四级真题第2套 第3页共10页by:"
+            }
+          ],
+          "collectible": true,
+          "groupLabel": "Questions 22 to 25 are based on the passage you have just heard."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2021-12-02-reading-a",
+      "sectionType": "cloze",
+      "sectionLabel": "Section A（选词填空 · Questions 26–35）",
+      "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single",
+      "passages": [
+        {
+          "paragraphs": [
+            "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.",
+            "Church records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.",
+            "Although few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.",
+            "Shakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and Judith. Nothing is known of the period between the birth of the twins and Shakespeare's ___J_.1_ as a dramatist in London in the early 1590s. In a million words written over 20 years, he ____l±_ the full range of human emotions and conflicts with a ___J_L that remains sharp today. As his great contemporary the poet and dramatist Ben Jonson said, \"He was not of an age, but for all time."
+          ]
+        }
+      ],
+      "wordBank": [
+        {
+          "label": "A",
+          "word": "captured"
+        },
+        {
+          "label": "B",
+          "word": "classical"
+        },
+        {
+          "label": "C",
+          "word": "conclusively"
+        },
+        {
+          "label": "D",
+          "word": "emergence"
+        },
+        {
+          "label": "E",
+          "word": "exact"
+        },
+        {
+          "label": "F",
+          "word": "generated"
+        },
+        {
+          "label": "G",
+          "word": "particular"
+        },
+        {
+          "label": "H",
+          "word": "position"
+        },
+        {
+          "label": "I",
+          "word": "precision"
+        },
+        {
+          "label": "J",
+          "word": "probably"
+        },
+        {
+          "label": "K",
+          "word": "quality"
+        },
+        {
+          "label": "L",
+          "word": "scarcity"
+        },
+        {
+          "label": "M",
+          "word": "senior"
+        },
+        {
+          "label": "N",
+          "word": "separated"
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q26",
+          "number": 26,
+          "questionType": "cloze",
+          "title": "第 26 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q27",
+          "number": 27,
+          "questionType": "cloze",
+          "title": "第 27 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q28",
+          "number": 28,
+          "questionType": "cloze",
+          "title": "第 28 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q29",
+          "number": 29,
+          "questionType": "cloze",
+          "title": "第 29 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q30",
+          "number": 30,
+          "questionType": "cloze",
+          "title": "第 30 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q31",
+          "number": 31,
+          "questionType": "cloze",
+          "title": "第 31 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q32",
+          "number": 32,
+          "questionType": "cloze",
+          "title": "第 32 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q33",
+          "number": 33,
+          "questionType": "cloze",
+          "title": "第 33 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q34",
+          "number": 34,
+          "questionType": "cloze",
+          "title": "第 34 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q35",
+          "number": 35,
+          "questionType": "cloze",
+          "title": "第 35 空",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "sharedPassage": "line through the centre. You may not use any of the words in the bank more than once. Questions ___26___ to ___35___ are based on the following passage. It is commonly believed that the great English dramatist and poet William Shakespeare was born in Stratford-on-Avon on April 23, 1564. But it is impossible to know the_1_Lday on which he was born.\n\nChurch records show he was baptized (施洗礼）on April 26, and three days was a customary amount of time to wait before baptizing a newly born baby. Shakespeare's date of death is ____IJ__ known, however: it was April 23, 1616. He was 52 and had retired to Stratford three years before.\n\nAlthough few plays have been performed or analyzed as extensively as the 38 plays Shakespeare wrote, there are few surviving details about his life. This ---2.L_ of biographical information is due primarily to his social ____2_2__; he was not a noble, but the son of a leather trader.\n\nShakespeare ___JQ__ attended the grammar school in Stratford, where he would have studied Latin and read ___J_l__ literature. He did not go to university and at age 18 married Anne Hathaway, who was eight years his ____l_L. They had four children, including the twins, Hamnet and ",
+          "collectible": true
+        }
+      ],
+      "heading": "Part III",
+      "subheading": "Reading Comprehension",
+      "tag": "(40 minutes)"
+    },
+    {
+      "id": "cet4-2021-12-02-reading-b",
+      "sectionType": "matching",
+      "sectionLabel": "Section B（长篇阅读 · Questions 36–45）",
+      "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "passageTitle": "How to not be boring",
+      "passages": [
+        {
+          "label": "A",
+          "paragraphs": [
+            "Humans are creatures of habit. We love to establish a routine and stick with it. Then we often put ourselves on auto-pilot. Routines can be incredibly use血in helping you get things done. However, too much of a routine can also make you incredibly boring. Nevertheless, many people live lives that are boringly predictable, or live a life where everything is outlined or planned."
+          ]
+        },
+        {
+          "label": "B",
+          "paragraphs": [
+            "To tell the truth, interesting people are more popular among their friends. If you don't arouse someone's curiosity or brighten someone's day, you probably come across as being a little bit dull. But that doesn't mean your life has ended and you can't do anything to change it. If you find yourself searching for something to say beyond small talk, try these tactics to find more interesting approaches to conversation."
+          ]
+        },
+        {
+          "label": "C",
+          "paragraphs": [
+            "Recently, I was at a gathering of colleagues when someone turned to me and asked, \"So, what's new with you?\" Ordinarily, I think I'm a good conversationalist. After all, it's literally my job to talk to people and tell their stories or share their advice. And that's not exactly an unexpected question. Still, the only \"new-to-me\" topics that came to mind were my daughter's basketball tournament （锦标赛）and my feelings about that morning's political headlines- neither amusing nor appropriate topics at that moment."
+          ]
+        },
+        {
+          "label": "D",
+          "paragraphs": [
+            "Oh, no, I thought. Have I become boring? But sharing our experiences in an authentic way to connect with other people is what makes us interesting, says associate professor Michael Pirson. The hesitation I felt in not sharing the ordinary things that were happening in my life, and the wild mental search for something more interesting, may have backfired and made me seem less interesting."
+          ]
+        },
+        {
+          "label": "E",
+          "paragraphs": [
+            "\"If someone is making up some conversation that might be interesting, it's probably not going to land well,\" says Pirson, whose expertise includes trust and well-being, mindfulness, and humanistic management. \"It's going to feel like a made-up conversation that people don't necessarily want to皿e in to .\""
+          ]
+        },
+        {
+          "label": "F",
+          "paragraphs": [
+            "The most interesting people aren't those who've gone on some Eat, Pray, Love journey to find themselves. Instead, Pirson says, they're those who examine the ordinary. \"Often, the 'boring things' may not be boring at all. Maybe they are actually little miracles,\" he says. Share your observations about the world around you — interesting stories you heard or things you noticed —and you may be surprised by the universal connection they inspire. 2021 年 12 月英语四级真题第 2 套 第5 页共 10 页"
+          ]
+        },
+        {
+          "label": "G",
+          "paragraphs": [
+            "This is essentially how Jessica Hagy starts her day. The author of How to Be Interesting: An Instruction Manual, Hagy spends a lot of time thinking about what's interesting to her. People who are interesting are persistently curious, she says."
+          ]
+        },
+        {
+          "label": "H",
+          "paragraphs": [
+            "Think about the everyday things around you and ask questions about them. What is that roadside monument I see on my way to work every day? Who built that interesting building in my city? What nearby attractions haven't I visited? Why do people do things that way? Use what you find to ask more questions and learn more about the world arolllld you. \"Having that sort of curiosity is almost like a protective gear from getting into boredom,\" she says. And when you find things that are truly interesting to you, share them."
+          ]
+        },
+        {
+          "label": "I",
+          "paragraphs": [
+            "Television veteran Audrey Morrissey, executive producer of NBC's The Voice, is always looking for what will make a person or story interesting to viewers: It's usually a matter of individuality. \"Having a strong point of view, signature style, or being a super-enthusiast in a particular field makes someone interesting,\" she says. That means embracing what is truly interesting or llllique about yourself. \"Many people are'not boring' in the way that they c叩carry a conversation or can be good at a social gathering, etc. To be interesting means that you have lived life, taken risks, traveled, sought out experience to learn for yourself and share with others,\" she says."
+          ]
+        },
+        {
+          "label": "J",
+          "paragraphs": [
+            "Of course, it's possible to be a folllltain of knowledge and a boring person, says public relations consultant 知drea Pass. Paying a甘ention to the listener is an important part of having a conversation that's interesting to both parties. Talking on and on about what's interesting to you isn't going to make you an interesting person, she says."
+          ]
+        },
+        {
+          "label": "K",
+          "paragraphs": [
+            "\"If the listener is not paying attention, it's your sign to shorten the story or change direction. Make sure to bring the audience into the conversation so that it is not one-sided,\" Pass says. Be a better listener yourself, and give others opportunities to participate in the conversation by inviting them with questions or requests to share the订 own experiences or thoughts. (e. g., \"Now, tell me about your favorite book,\" or \"Have you ever been to that attraction?\") Questions are a powerful tool, especially when they encourage others to disclose information about themselves. A 2012 study from the University of California, Santa Barbara, fom1d that roughly 40% of the time we are talking, we're disclosing subjective information about our experience.知d when we're doing so, our brains are more engaged. So one strategy to leave others with the impression that you're a sparkling conversation partner is to get others to talk about themselves."
+          ]
+        },
+        {
+          "label": "L",
+          "paragraphs": [
+            "Being relatable is also essential, Morrissey says. \"The best entertainment and storytelling comes from people who are relatable- those who don't shy away from opening up but freely share who they are and what they care about. These are the people viewers most relate to and find interesting. Being authentic, honest, and vulnerable is always interesting.\" 2021年12月英语四级真题第2套 第6页共10页by:"
+          ]
+        },
+        {
+          "label": "M",
+          "paragraphs": [
+            "I have now come to realize that being boring, in actuality, is not only about who you are as a person, but also how you present yourself. No matter what, make sure you are having fun in life. Because when you are enjoying, people around you will begin to enjoy as well. Show some interest in them and they will definitely show some in you. If you are a very reserved person, this could be a little difficult at first. But with a little effort, you can definitely improve."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q36",
+          "number": 36,
+          "questionType": "matching",
+          "title": "36. Pirson claims that some ordinary things may often prove to be miraculously interesting.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q37",
+          "number": 37,
+          "questionType": "matching",
+          "title": "37. To make a conversation interesting, it is important that you listen to the other party attentively.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q38",
+          "number": 38,
+          "questionType": "matching",
+          "title": "38. A person who is unable to stimulate others' curiosity or make their life enjoyable may appear somewhat boring.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q39",
+          "number": 39,
+          "questionType": "matching",
+          "title": "39. Interesting people usually possess certain unique qualities, according to a TV program producer.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q40",
+          "number": 40,
+          "questionType": "matching",
+          "title": "40. Be interested in others and they are sure to be interested in you.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q41",
+          "number": 41,
+          "questionType": "matching",
+          "title": "41. The author considers himself usually good at conducting conversations.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q42",
+          "number": 42,
+          "questionType": "matching",
+          "title": "42. Interesting people are always full of curiosity.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q43",
+          "number": 43,
+          "questionType": "matching",
+          "title": "43. Falling into a routine can ttm1 a person into an utter bore.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q44",
+          "number": 44,
+          "questionType": "matching",
+          "title": "44. One strategy to be a good conversationalist is to motivate your partner to tell their own stories.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        },
+        {
+          "id": "cet4-2021-12-02-q45",
+          "number": 45,
+          "questionType": "matching",
+          "title": "45. Interesting as it might appear, a made-up conversation will probably turn out to be dull.",
+          "paragraphs": [],
+          "optionLetters": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "collectible": true
+        }
+      ]
+    },
+    {
+      "id": "cet4-2021-12-02-reading-c-1",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage One（仔细阅读 · Questions 46–50）",
+      "directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), BJ, C) and D) You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "label": "Passage One",
+          "paragraphs": [
+            "With obesity now affecting 29% of the population in England, and expected to rise to 35% by 2030, should we now recognise it as a disease? Obesity, in which excess body fat has accumulated to such an extent that health may be adversely affected, meets the dictionary definition of disease, argues Professor John Wilding. He points out that more than 200 genes influence weight. \"Thus body weight is strongly influenced by biology- it is not an individual's fault if they develop obesity.\" Yet the widespread view is that obesity is self-induced and that it is entirely the individual's responsibility to do something about it. Recognising obesity as a chronic disease with severe complications rather than a lifestyle choice \"should help reduce the stigma（耻辱）and discrimination experienced by many people with obesity,\" he adds.",
+            "Professor Wilding disagrees that labelling a high proportion of the population as 2021 年 12 月英语四级真题第 2 套 第7 页共 10 页 having a disease removes personal responsibility or may overwhelm health services, pointing out that other common diseases, such as high blood pressure and diabetes, require people to take action to manage their condition. He suggests that most people with obesity will eventually develop complications. \"But unless we accept that obesity is a disease, we are not going to be able to tackle it,\" he concludes.",
+            "But Dr. Richard Pile, a physician with a special interest in diabetes, argues that adopting this approach \"could actually result in worse outcomes for individuals and society.\" He believes that the dictionary definition of disease \"is so vague that we can classify almost anything as a disease\" and says the question is not whether we can, but whether we should, and to what end.",
+            "If labelling obesity as a disease was harmless then it wouldn't really matter, he writes. But labelling obesity as a disease \"risks reducing autonomy, disempowering and robbing people of the intrinsic (内在的）motivation that is such an important enabler of change.\" What's more, making obesity a disease \"may not benefit patients, but it will benefit healthcare providers and the pharmaceutical （制药的）industry when health insurance and clinical guidelines promote treatment with drugs and surgery,\" he warns."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q46",
+          "number": 46,
+          "questionType": "choice",
+          "title": "46. What does Professor John Wilding argue about obesity?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Its impact on society is expected to rise. It is difficult to define."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is now too widespread to be neglected. It is a modem disease."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It should be regarded as a genetic小sease. It has much to do with one's genes."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Its dictionary definition should be updated. 4 7. What is the popular view of obesity? It results from a lack of self-control."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With obesity now affecting 29% of the population in England, and expected to rise to 35% by 2030, should we now recognise it as a disease? Obesity, in which excess body fat has accumulated to such an extent that health may be adversely affected, meets the dictionary definition of disease, argues Professor John Wilding. He points out that more than 200 genes influence weight. \"Thus body weight is strongly influenced by biology- it is not an individual's fault if they develop obesity.\" Yet the widespread view is that obesity is self-induced and that it is entirely the individual's responsibility to do something about it. Recognising obesity as a chronic disease with severe complications rather than a lifestyle choice \"should help reduce the stigma（耻辱）and discrimination experienced by many people with obesity,\" he adds.\n\nProfessor Wilding disagrees that labelling a high proportion of the population as 2021 年 12 月英语四级真题第 2 套 第7 页共 10 页 having a disease removes personal responsibility or may overwhelm health services, pointing out that other common diseases, such as high blood pressure and diabetes, require people to take action to manage their condition. He suggests that most people with obesity will eventually develop complications. \"But unless we accept that obesity is a disease, we are not going to be able to tackle it,\" he concludes.\n\nBut Dr. Richard Pile, a physician with a special interest in diabetes, argues that adopting this approach \"could actually result in worse outcomes for individuals and society.\" He believes that the dictionary definition of disease \"is so vague that we can classify almost anything as a disease\" and says the question is not whether we can, but whether we should, and to what end.\n\nIf labelling obesity as a disease was harmless then it wouldn't really matter, he writes. But labelling obesity as a disease \"risks reducing autonomy, disempowering and robbing people of the intrinsic (内在的）motivation that is such an important enabler of change.\" What's more, making obesity a disease \"may not benefit patients, but it will benefit healthcare providers and the pharmaceutical （制药的）industry when health insurance and clinical guidelines promote treatment with drugs and surgery,\" he warns."
+        },
+        {
+          "id": "cet4-2021-12-02-q48",
+          "number": 48,
+          "questionType": "choice",
+          "title": "48. Why are some people opposed to labelling obesity as a disease?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Obese people would not feel responsible to take any action"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Obese people would not be able to afford the medical costs."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Obese people would be overwhelmed with anxiety."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Obese people would be discriminated against."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With obesity now affecting 29% of the population in England, and expected to rise to 35% by 2030, should we now recognise it as a disease? Obesity, in which excess body fat has accumulated to such an extent that health may be adversely affected, meets the dictionary definition of disease, argues Professor John Wilding. He points out that more than 200 genes influence weight. \"Thus body weight is strongly influenced by biology- it is not an individual's fault if they develop obesity.\" Yet the widespread view is that obesity is self-induced and that it is entirely the individual's responsibility to do something about it. Recognising obesity as a chronic disease with severe complications rather than a lifestyle choice \"should help reduce the stigma（耻辱）and discrimination experienced by many people with obesity,\" he adds.\n\nProfessor Wilding disagrees that labelling a high proportion of the population as 2021 年 12 月英语四级真题第 2 套 第7 页共 10 页 having a disease removes personal responsibility or may overwhelm health services, pointing out that other common diseases, such as high blood pressure and diabetes, require people to take action to manage their condition. He suggests that most people with obesity will eventually develop complications. \"But unless we accept that obesity is a disease, we are not going to be able to tackle it,\" he concludes.\n\nBut Dr. Richard Pile, a physician with a special interest in diabetes, argues that adopting this approach \"could actually result in worse outcomes for individuals and society.\" He believes that the dictionary definition of disease \"is so vague that we can classify almost anything as a disease\" and says the question is not whether we can, but whether we should, and to what end.\n\nIf labelling obesity as a disease was harmless then it wouldn't really matter, he writes. But labelling obesity as a disease \"risks reducing autonomy, disempowering and robbing people of the intrinsic (内在的）motivation that is such an important enabler of change.\" What's more, making obesity a disease \"may not benefit patients, but it will benefit healthcare providers and the pharmaceutical （制药的）industry when health insurance and clinical guidelines promote treatment with drugs and surgery,\" he warns."
+        },
+        {
+          "id": "cet4-2021-12-02-q49",
+          "number": 49,
+          "questionType": "choice",
+          "title": "49. What does Dr. Richard Pile think of the dictionary definition of disease?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It is of no use in understanding obesity."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It is too inclusive and thus lacks clarity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It helps little to solve patients' problems."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It matters little to the debate over obesity."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With obesity now affecting 29% of the population in England, and expected to rise to 35% by 2030, should we now recognise it as a disease? Obesity, in which excess body fat has accumulated to such an extent that health may be adversely affected, meets the dictionary definition of disease, argues Professor John Wilding. He points out that more than 200 genes influence weight. \"Thus body weight is strongly influenced by biology- it is not an individual's fault if they develop obesity.\" Yet the widespread view is that obesity is self-induced and that it is entirely the individual's responsibility to do something about it. Recognising obesity as a chronic disease with severe complications rather than a lifestyle choice \"should help reduce the stigma（耻辱）and discrimination experienced by many people with obesity,\" he adds.\n\nProfessor Wilding disagrees that labelling a high proportion of the population as 2021 年 12 月英语四级真题第 2 套 第7 页共 10 页 having a disease removes personal responsibility or may overwhelm health services, pointing out that other common diseases, such as high blood pressure and diabetes, require people to take action to manage their condition. He suggests that most people with obesity will eventually develop complications. \"But unless we accept that obesity is a disease, we are not going to be able to tackle it,\" he concludes.\n\nBut Dr. Richard Pile, a physician with a special interest in diabetes, argues that adopting this approach \"could actually result in worse outcomes for individuals and society.\" He believes that the dictionary definition of disease \"is so vague that we can classify almost anything as a disease\" and says the question is not whether we can, but whether we should, and to what end.\n\nIf labelling obesity as a disease was harmless then it wouldn't really matter, he writes. But labelling obesity as a disease \"risks reducing autonomy, disempowering and robbing people of the intrinsic (内在的）motivation that is such an important enabler of change.\" What's more, making obesity a disease \"may not benefit patients, but it will benefit healthcare providers and the pharmaceutical （制药的）industry when health insurance and clinical guidelines promote treatment with drugs and surgery,\" he warns."
+        },
+        {
+          "id": "cet4-2021-12-02-q50",
+          "number": 50,
+          "questionType": "choice",
+          "title": "50. What is Dr. Richard Pile's concern about classifying obesity as a disease?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It may affect obese people's quality of life. 2021年12月英语四级真题第2套 第8页共10页by:"
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It may accelerate the spread of obesity."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It may cause a shortage of doctors."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It may do little good to patients."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "With obesity now affecting 29% of the population in England, and expected to rise to 35% by 2030, should we now recognise it as a disease? Obesity, in which excess body fat has accumulated to such an extent that health may be adversely affected, meets the dictionary definition of disease, argues Professor John Wilding. He points out that more than 200 genes influence weight. \"Thus body weight is strongly influenced by biology- it is not an individual's fault if they develop obesity.\" Yet the widespread view is that obesity is self-induced and that it is entirely the individual's responsibility to do something about it. Recognising obesity as a chronic disease with severe complications rather than a lifestyle choice \"should help reduce the stigma（耻辱）and discrimination experienced by many people with obesity,\" he adds.\n\nProfessor Wilding disagrees that labelling a high proportion of the population as 2021 年 12 月英语四级真题第 2 套 第7 页共 10 页 having a disease removes personal responsibility or may overwhelm health services, pointing out that other common diseases, such as high blood pressure and diabetes, require people to take action to manage their condition. He suggests that most people with obesity will eventually develop complications. \"But unless we accept that obesity is a disease, we are not going to be able to tackle it,\" he concludes.\n\nBut Dr. Richard Pile, a physician with a special interest in diabetes, argues that adopting this approach \"could actually result in worse outcomes for individuals and society.\" He believes that the dictionary definition of disease \"is so vague that we can classify almost anything as a disease\" and says the question is not whether we can, but whether we should, and to what end.\n\nIf labelling obesity as a disease was harmless then it wouldn't really matter, he writes. But labelling obesity as a disease \"risks reducing autonomy, disempowering and robbing people of the intrinsic (内在的）motivation that is such an important enabler of change.\" What's more, making obesity a disease \"may not benefit patients, but it will benefit healthcare providers and the pharmaceutical （制药的）industry when health insurance and clinical guidelines promote treatment with drugs and surgery,\" he warns."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2021-12-02-reading-c-2",
+      "sectionType": "reading",
+      "sectionLabel": "Section C · Passage Two（仔细阅读 · Questions 51–55）",
+      "directions": "",
+      "passages": [
+        {
+          "label": "Passage Two",
+          "paragraphs": [
+            "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.",
+            "\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"",
+            "Despite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.",
+            "Reich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.",
+            "The authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "cet4-2021-12-02-q51",
+          "number": 51,
+          "questionType": "choice",
+          "title": "51. What do we learn from the first paragraph about early childhood education in the U. S. ?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "It helps raise children's awareness of gender roles."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "It exposes children to different ways of interaction."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "It is negatively impacted by a lack of male teachers. 2021年12月英语四级真题第2套 第9页共10页by:"
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "It clearly aims to form children's identity through play."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.\n\n\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"\n\nDespite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.\n\nReich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.\n\nThe authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+        },
+        {
+          "id": "cet4-2021-12-02-q52",
+          "number": 52,
+          "questionType": "choice",
+          "title": "52. What does Mindi Reich-Shapiro emphasize in her comment on childhood education?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "The importance of broadening children's horizons."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "The responsibilities of fathers for children's growth."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "The urgency of creating teacher education programs."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "The role of teachers in motivating children to learn."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.\n\n\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"\n\nDespite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.\n\nReich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.\n\nThe authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+        },
+        {
+          "id": "cet4-2021-12-02-q53",
+          "number": 53,
+          "questionType": "choice",
+          "title": "53. What do we learn about male teachers from their responses in the study?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Some of them find it awkward when hugging children."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "They feel pressured to keep up with female colleagues."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "They find it hard to meet the expectations of kids' parents."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Many of them feel prejudiced against socially and culturally."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.\n\n\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"\n\nDespite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.\n\nReich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.\n\nThe authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+        },
+        {
+          "id": "cet4-2021-12-02-q54",
+          "number": 54,
+          "questionType": "choice",
+          "title": "54. What is needed for men to commit to early childhood education?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Higher pay."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Job security."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Social recognition."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Better working conditions."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.\n\n\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"\n\nDespite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.\n\nReich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.\n\nThe authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+        },
+        {
+          "id": "cet4-2021-12-02-q55",
+          "number": 55,
+          "questionType": "choice",
+          "title": "55. What do the authors of the study recommend to bridge the gender gap in early childhood education?",
+          "paragraphs": [],
+          "choices": [
+            {
+              "id": "A",
+              "label": "A",
+              "text": "Recruiting young men who have a passion for education young children."
+            },
+            {
+              "id": "B",
+              "label": "B",
+              "text": "Taking measures to attract prospective male teachers to work in the field."
+            },
+            {
+              "id": "C",
+              "label": "C",
+              "text": "Persuading prospective fathers to consider a change in their career."
+            },
+            {
+              "id": "D",
+              "label": "D",
+              "text": "Providing male teachers with more opportunities for advancement."
+            }
+          ],
+          "collectible": true,
+          "sharedPassage": "Nationwide, only about three percent of early childhood teachers are male in the U. S. Experts say this can have an impact on young children whose 皿derstanding of gender roles and identity are rapidly forming. Research has fo皿d that having access to diverse teachers is beneficial for children. For the youngest learners, it means they are more likely to get exposed to different varieties of play and communication. It also helps them develop healthy ideas aro皿d gender.\n\n\"In our world and our society, we have very specific stereotypes （模式化形象）of gender roles,\" said Mindi Reich-Shapiro, an assistant professor in the teacher education department of the Borough of Ma汕attan Commtmity College, and one of the authors of a recent study. \"It's important for children to see other poss伽lities and other paths they can take.\"\n\nDespite mostly feeling supported by colleagues and family members, many of the male educators surveyed in the study reported facing social or cultural resistance in their careers as early education teachers. Some also reported that there were parents surprised or concerned that their child had a male teacher. And they had been advised by colleagues or other staff not to hug children.\n\nReich-Shapiro and fellow researchers made several recommendations to increase male representation in the field. Low pay has long been acknowledged as a major issue in the early childhood field. Over 70% of male educators who said they intended to stay in the early education workforce noted an increased salary was a major motivating factor for them to commit to the career long-term. The report suggests paying all early childhood educators the way elementary school teachers are paid C巾es and programs should establish support groups for male early childhood educators and provide mentoring and professional development advice for male educators and their program leaders.\n\nThe authors also suggest that traditional recruitment approaches for early childhood educators \"do not address the gender gap in the field.\" They recommend providing yotmg men opporttmities to work with children through training and volunteer programs, targeting groups of men who are considering a career change, such as fathers."
+        }
+      ]
+    },
+    {
+      "id": "cet4-2021-12-02-translation",
+      "sectionType": "translation",
+      "heading": "Part IV",
+      "subheading": "Translation",
+      "tag": "(30 minutes)",
+      "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+      "translationSource": "坎儿井(Karez)是新疆干旱地区的一种水利系统， 由地下渠道将水井连接而成。该系统将春夏季节登!:::c_ (seep into) 地下的大量币水及积雪融水收集起来，通过山体的自然坡度引到地面，用于灌溉农田和满足人们的日常用水需求。坎儿井减少了水在地面的思}1,,,_ (evaporation),对地表破坏很小， 因而有效地保护了自然资源与生态环境。坎儿井体现了我国人民与自然和谐共存的智慧，是对人类文明的一大贡献。2021年12月英语四级真题第2套 第10页共10页by:",
+      "questions": []
+    }
+  ],
+  "analysisImages": [
+    {
+      "page": 1,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p01.jpg",
+      "label": "解析第 1 页"
+    },
+    {
+      "page": 2,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p02.jpg",
+      "label": "解析第 2 页"
+    },
+    {
+      "page": 3,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p03.jpg",
+      "label": "解析第 3 页"
+    },
+    {
+      "page": 4,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p04.jpg",
+      "label": "解析第 4 页"
+    },
+    {
+      "page": 5,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p05.jpg",
+      "label": "解析第 5 页"
+    },
+    {
+      "page": 6,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p06.jpg",
+      "label": "解析第 6 页"
+    },
+    {
+      "page": 7,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p07.jpg",
+      "label": "解析第 7 页"
+    },
+    {
+      "page": 8,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p08.jpg",
+      "label": "解析第 8 页"
+    },
+    {
+      "page": 9,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p09.jpg",
+      "label": "解析第 9 页"
+    },
+    {
+      "page": 10,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p10.jpg",
+      "label": "解析第 10 页"
+    },
+    {
+      "page": 11,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p11.jpg",
+      "label": "解析第 11 页"
+    },
+    {
+      "page": 12,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p12.jpg",
+      "label": "解析第 12 页"
+    },
+    {
+      "page": 13,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p13.jpg",
+      "label": "解析第 13 页"
+    },
+    {
+      "page": 14,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p14.jpg",
+      "label": "解析第 14 页"
+    },
+    {
+      "page": 15,
+      "image": "/data/papers/cet4/2021-12/02/assets/ans-p15.jpg",
+      "label": "解析第 15 页"
+    }
+  ]
+}

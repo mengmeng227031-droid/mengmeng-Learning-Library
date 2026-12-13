@@ -1,0 +1,1085 @@
+{
+  "schemaVersion": "1.0",
+  "id": "primary-english/g3a-unit-4",
+  "moduleId": "primary-english",
+  "kind": "subject",
+  "title": "三年级上册 · Unit 4 Plants around us（对话与匹配精选）",
+  "source": "5·3天天练 三年级上册(RP) · Unit 4 Plants around us",
+  "backPath": "/primary-english-library",
+  "backLabel": "小学英语目录",
+  "sections": [
+    {
+      "id": "primary-english-g3a-unit-4-p44",
+      "heading": "原书 P44",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-4-p44-q1",
+          "title": "[P44] 一、李佳一家周末计划去哪里呢？看图，匹配他们的喜好并勾选目的地。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p44-q1.jpg",
+                "label": "一、李佳一家周末计划去哪里呢？看图，匹配他们的喜好并勾选目的地。",
+                "words": [
+                  {
+                    "text": "I",
+                    "x": 15.05,
+                    "y": 24.65,
+                    "w": 0.8,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "like",
+                    "x": 16.6,
+                    "y": 24.65,
+                    "w": 4.36,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "apples",
+                    "x": 21.74,
+                    "y": 24.65,
+                    "w": 7.81,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "I",
+                    "x": 34.06,
+                    "y": 24.65,
+                    "w": 0.8,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "like",
+                    "x": 35.61,
+                    "y": 24.65,
+                    "w": 4.36,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "fresh",
+                    "x": 40.75,
+                    "y": 24.65,
+                    "w": 7.04,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "air",
+                    "x": 48.56,
+                    "y": 24.65,
+                    "w": 3.59,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "like",
+                    "x": 58.2,
+                    "y": 24.65,
+                    "w": 4.36,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "rabbits",
+                    "x": 63.34,
+                    "y": 24.65,
+                    "w": 9.22,
+                    "h": 9.72
+                  },
+                  {
+                    "text": "They",
+                    "x": 74.88,
+                    "y": 51.39,
+                    "w": 6.29,
+                    "h": 8.85
+                  },
+                  {
+                    "text": "go",
+                    "x": 74.75,
+                    "y": 67.88,
+                    "w": 2.36,
+                    "h": 9.9
+                  },
+                  {
+                    "text": "to",
+                    "x": 77.76,
+                    "y": 67.88,
+                    "w": 2.36,
+                    "h": 9.9
+                  },
+                  {
+                    "text": "the",
+                    "x": 80.78,
+                    "y": 67.88,
+                    "w": 3.55,
+                    "h": 9.9
+                  },
+                  {
+                    "text": "farm",
+                    "x": 85.64,
+                    "y": 84.55,
+                    "w": 5.8,
+                    "h": 8.68
+                  },
+                  {
+                    "text": "ZOO",
+                    "x": 76.11,
+                    "y": 86.63,
+                    "w": 4.13,
+                    "h": 5.73
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "I like apples I like fresh air like rabbits They go to the farm ZOO",
+          "answer": "官方《答案全解全析》P24（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p24.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-4-p44-q2",
+          "title": "[P44] 二、李佳要为六一派对采购水果。根据对话内容，画“”或“”完成调查表。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p44-q2.jpg",
+                "label": "二、李佳要为六一派对采购水果。根据对话内容，画“”或“”完成调查表。",
+                "words": [
+                  {
+                    "text": "Do",
+                    "x": 19.43,
+                    "y": 29.3,
+                    "w": 2.68,
+                    "h": 9.38
+                  },
+                  {
+                    "text": "you",
+                    "x": 22.84,
+                    "y": 29.3,
+                    "w": 4.01,
+                    "h": 9.38
+                  },
+                  {
+                    "text": "like",
+                    "x": 27.59,
+                    "y": 29.3,
+                    "w": 4.15,
+                    "h": 9.38
+                  },
+                  {
+                    "text": "apples",
+                    "x": 32.48,
+                    "y": 29.3,
+                    "w": 7.43,
+                    "h": 9.38
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 19.65,
+                    "y": 45.9,
+                    "w": 3.92,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "I",
+                    "x": 25.01,
+                    "y": 45.9,
+                    "w": 0.8,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "do",
+                    "x": 26.45,
+                    "y": 45.9,
+                    "w": 2.61,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "I",
+                    "x": 30.5,
+                    "y": 45.9,
+                    "w": 0.8,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "like",
+                    "x": 31.94,
+                    "y": 45.9,
+                    "w": 4.05,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "bananas",
+                    "x": 36.71,
+                    "y": 45.9,
+                    "w": 9.15,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "too",
+                    "x": 46.57,
+                    "y": 45.9,
+                    "w": 3.92,
+                    "h": 10.16
+                  },
+                  {
+                    "text": "Do",
+                    "x": 18.29,
+                    "y": 67.19,
+                    "w": 2.71,
+                    "h": 9.57
+                  },
+                  {
+                    "text": "you",
+                    "x": 21.74,
+                    "y": 67.19,
+                    "w": 4.06,
+                    "h": 9.57
+                  },
+                  {
+                    "text": "like",
+                    "x": 26.55,
+                    "y": 67.19,
+                    "w": 4.2,
+                    "h": 9.57
+                  },
+                  {
+                    "text": "apples",
+                    "x": 31.49,
+                    "y": 67.19,
+                    "w": 7.52,
+                    "h": 9.57
+                  },
+                  {
+                    "text": "No",
+                    "x": 18.34,
+                    "y": 83.98,
+                    "w": 2.7,
+                    "h": 9.96
+                  },
+                  {
+                    "text": "I",
+                    "x": 22.52,
+                    "y": 83.98,
+                    "w": 0.8,
+                    "h": 9.96
+                  },
+                  {
+                    "text": "don't",
+                    "x": 24.01,
+                    "y": 83.98,
+                    "w": 6.14,
+                    "h": 9.96
+                  },
+                  {
+                    "text": "I",
+                    "x": 31.63,
+                    "y": 83.98,
+                    "w": 0.8,
+                    "h": 9.96
+                  },
+                  {
+                    "text": "like",
+                    "x": 33.12,
+                    "y": 83.98,
+                    "w": 4.18,
+                    "h": 9.96
+                  },
+                  {
+                    "text": "bananas",
+                    "x": 38.04,
+                    "y": 83.98,
+                    "w": 9.45,
+                    "h": 9.96
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Do you like apples Yes I do I like bananas too Do you like apples No I don't I like bananas",
+          "answer": "官方《答案全解全析》P24（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p24.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-4-p44-q4",
+          "title": "[P44] 四、农场主 Miss Zhao带领李佳参观农场。选择恰当的选项补全她们的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p44-q4.jpg",
+                "label": "四、农场主 Miss Zhao带领李佳参观农场。选择恰当的选项补全她们的对话。",
+                "words": [
+                  {
+                    "text": "Miss",
+                    "x": 18.16,
+                    "y": 4.5,
+                    "w": 5.87,
+                    "h": 6.87
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.53,
+                    "y": 15.37,
+                    "w": 5.69,
+                    "h": 7.5
+                  },
+                  {
+                    "text": "Good",
+                    "x": 23.46,
+                    "y": 15.37,
+                    "w": 5.84,
+                    "h": 7.5
+                  },
+                  {
+                    "text": "morning",
+                    "x": 30.1,
+                    "y": 15.37,
+                    "w": 10.07,
+                    "h": 7.5
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.48,
+                    "y": 39.5,
+                    "w": 5.55,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "Welcome",
+                    "x": 23.08,
+                    "y": 39.5,
+                    "w": 10.33,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "to",
+                    "x": 34.18,
+                    "y": 39.5,
+                    "w": 2.85,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "my",
+                    "x": 37.82,
+                    "y": 39.5,
+                    "w": 3.35,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "farm",
+                    "x": 41.95,
+                    "y": 39.5,
+                    "w": 6.2,
+                    "h": 7.0
+                  },
+                  {
+                    "text": "I",
+                    "x": 68.39,
+                    "y": 49.37,
+                    "w": 0.8,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "like",
+                    "x": 69.9,
+                    "y": 49.37,
+                    "w": 4.24,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "apples",
+                    "x": 74.88,
+                    "y": 49.37,
+                    "w": 7.58,
+                    "h": 6.62
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 18.08,
+                    "y": 51.75,
+                    "w": 4.44,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "I",
+                    "x": 24.15,
+                    "y": 51.75,
+                    "w": 0.81,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "do",
+                    "x": 25.78,
+                    "y": 51.75,
+                    "w": 2.96,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "I",
+                    "x": 30.36,
+                    "y": 51.75,
+                    "w": 0.81,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "like",
+                    "x": 31.99,
+                    "y": 51.75,
+                    "w": 4.59,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "trees",
+                    "x": 37.39,
+                    "y": 51.75,
+                    "w": 7.4,
+                    "h": 6.0
+                  },
+                  {
+                    "text": "Good",
+                    "x": 68.51,
+                    "y": 59.75,
+                    "w": 5.69,
+                    "h": 7.5
+                  },
+                  {
+                    "text": "morning",
+                    "x": 74.99,
+                    "y": 59.75,
+                    "w": 9.82,
+                    "h": 7.5
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.43,
+                    "y": 63.37,
+                    "w": 5.38,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 22.61,
+                    "y": 63.37,
+                    "w": 4.14,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "it",
+                    "x": 28.27,
+                    "y": 63.37,
+                    "w": 2.14,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "is",
+                    "x": 31.17,
+                    "y": 63.37,
+                    "w": 2.14,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "Let's",
+                    "x": 34.82,
+                    "y": 63.37,
+                    "w": 6.28,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "eat",
+                    "x": 41.86,
+                    "y": 63.37,
+                    "w": 4.14,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "some",
+                    "x": 46.76,
+                    "y": 63.37,
+                    "w": 6.0,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "apples",
+                    "x": 53.53,
+                    "y": 63.37,
+                    "w": 7.66,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "Is",
+                    "x": 68.15,
+                    "y": 70.87,
+                    "w": 1.98,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "this",
+                    "x": 70.83,
+                    "y": 70.87,
+                    "w": 4.53,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "an",
+                    "x": 76.06,
+                    "y": 70.87,
+                    "w": 2.55,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "apple",
+                    "x": 79.31,
+                    "y": 70.87,
+                    "w": 5.8,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "tree",
+                    "x": 85.81,
+                    "y": 70.87,
+                    "w": 5.1,
+                    "h": 7.25
+                  },
+                  {
+                    "text": "Thank",
+                    "x": 18.21,
+                    "y": 75.25,
+                    "w": 7.6,
+                    "h": 6.5
+                  },
+                  {
+                    "text": "you",
+                    "x": 26.65,
+                    "y": 75.25,
+                    "w": 4.56,
+                    "h": 6.5
+                  },
+                  {
+                    "text": "Do",
+                    "x": 68.49,
+                    "y": 82.25,
+                    "w": 2.73,
+                    "h": 5.75
+                  },
+                  {
+                    "text": "you",
+                    "x": 71.97,
+                    "y": 82.25,
+                    "w": 4.1,
+                    "h": 5.75
+                  },
+                  {
+                    "text": "like",
+                    "x": 76.82,
+                    "y": 82.25,
+                    "w": 4.23,
+                    "h": 5.75
+                  },
+                  {
+                    "text": "it",
+                    "x": 81.8,
+                    "y": 82.25,
+                    "w": 2.12,
+                    "h": 5.75
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.48,
+                    "y": 87.12,
+                    "w": 5.56,
+                    "h": 6.37
+                  },
+                  {
+                    "text": "That's",
+                    "x": 23.1,
+                    "y": 87.12,
+                    "w": 7.92,
+                    "h": 6.37
+                  },
+                  {
+                    "text": "nice",
+                    "x": 31.8,
+                    "y": 87.12,
+                    "w": 5.06,
+                    "h": 6.37
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Miss Miss Good morning Miss Welcome to my farm I like apples Yes I do I like trees Good morning Miss Yes it is Let's eat some apples Is this an apple tree Thank you Do you like it Miss That's nice",
+          "answer": "官方《答案全解全析》P24（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p24.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-4-p46",
+      "heading": "原书 P46",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-4-p46-q2",
+          "title": "[P46] 三、将大小写字母匹配连线,并按字母表顺序将其规范书写在四线三格中。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p46-q2.jpg",
+                "label": "三、将大小写字母匹配连线,并按字母表顺序将其规范书写在四线三格中。",
+                "words": []
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "",
+          "answer": "官方《答案全解全析》P25（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p25.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-4-p47",
+      "heading": "原书 P47",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-4-p47-q1",
+          "title": "[P47] 一、美丽的学校花园里有什么呢？看图，为事物匹配正确的词汇。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p47-q1.jpg",
+                "label": "一、美丽的学校花园里有什么呢？看图，为事物匹配正确的词汇。",
+                "words": [
+                  {
+                    "text": "an",
+                    "x": 73.5,
+                    "y": 36.04,
+                    "w": 2.81,
+                    "h": 11.04
+                  },
+                  {
+                    "text": "apple",
+                    "x": 77.08,
+                    "y": 36.04,
+                    "w": 6.39,
+                    "h": 11.04
+                  },
+                  {
+                    "text": "tree",
+                    "x": 84.25,
+                    "y": 36.04,
+                    "w": 5.62,
+                    "h": 11.04
+                  },
+                  {
+                    "text": "grass",
+                    "x": 73.28,
+                    "y": 55.0,
+                    "w": 7.46,
+                    "h": 13.12
+                  },
+                  {
+                    "text": "flowers",
+                    "x": 73.62,
+                    "y": 75.62,
+                    "w": 9.34,
+                    "h": 9.38
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "an apple tree grass flowers",
+          "answer": "官方《答案全解全析》P26（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p26.jpg"
+        },
+        {
+          "id": "primary-english-g3a-unit-4-p47-q4",
+          "title": "[P47] 四、琳琳来到学校花园当 Miss Sun 的小助手。选择恰当的选项补全她们的对话。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p47-q4.jpg",
+                "label": "四、琳琳来到学校花园当 Miss Sun 的小助手。选择恰当的选项补全她们的对话。",
+                "words": [
+                  {
+                    "text": "Miss",
+                    "x": 32.87,
+                    "y": 3.91,
+                    "w": 5.7,
+                    "h": 4.49
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.38,
+                    "y": 13.18,
+                    "w": 5.64,
+                    "h": 5.66
+                  },
+                  {
+                    "text": "Good",
+                    "x": 21.75,
+                    "y": 13.18,
+                    "w": 5.79,
+                    "h": 5.66
+                  },
+                  {
+                    "text": "morning",
+                    "x": 28.33,
+                    "y": 13.18,
+                    "w": 9.98,
+                    "h": 5.66
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.38,
+                    "y": 32.52,
+                    "w": 5.38,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "Do",
+                    "x": 21.16,
+                    "y": 32.52,
+                    "w": 2.76,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "you",
+                    "x": 24.68,
+                    "y": 32.52,
+                    "w": 4.14,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "like",
+                    "x": 29.57,
+                    "y": 32.52,
+                    "w": 4.27,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "the",
+                    "x": 34.61,
+                    "y": 32.52,
+                    "w": 4.14,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "school",
+                    "x": 39.5,
+                    "y": 32.52,
+                    "w": 7.65,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "garden",
+                    "x": 47.91,
+                    "y": 32.52,
+                    "w": 8.27,
+                    "h": 4.98
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 18.32,
+                    "y": 42.29,
+                    "w": 4.61,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "I",
+                    "x": 24.62,
+                    "y": 42.29,
+                    "w": 0.85,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "do",
+                    "x": 26.32,
+                    "y": 42.29,
+                    "w": 3.08,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.48,
+                    "y": 51.86,
+                    "w": 5.64,
+                    "h": 4.49
+                  },
+                  {
+                    "text": "Nice",
+                    "x": 21.84,
+                    "y": 51.86,
+                    "w": 5.13,
+                    "h": 4.49
+                  },
+                  {
+                    "text": "Yes",
+                    "x": 67.85,
+                    "y": 56.84,
+                    "w": 4.19,
+                    "h": 4.3
+                  },
+                  {
+                    "text": "it",
+                    "x": 73.57,
+                    "y": 56.84,
+                    "w": 2.16,
+                    "h": 4.3
+                  },
+                  {
+                    "text": "is",
+                    "x": 76.5,
+                    "y": 56.84,
+                    "w": 2.16,
+                    "h": 4.3
+                  },
+                  {
+                    "text": "Is",
+                    "x": 17.17,
+                    "y": 61.04,
+                    "w": 2.1,
+                    "h": 5.57
+                  },
+                  {
+                    "text": "this",
+                    "x": 20.02,
+                    "y": 61.04,
+                    "w": 4.82,
+                    "h": 5.57
+                  },
+                  {
+                    "text": "an",
+                    "x": 25.58,
+                    "y": 61.04,
+                    "w": 2.71,
+                    "h": 5.57
+                  },
+                  {
+                    "text": "orange",
+                    "x": 29.04,
+                    "y": 61.04,
+                    "w": 8.14,
+                    "h": 5.57
+                  },
+                  {
+                    "text": "tree",
+                    "x": 37.93,
+                    "y": 61.04,
+                    "w": 5.43,
+                    "h": 5.57
+                  },
+                  {
+                    "text": "Good",
+                    "x": 67.61,
+                    "y": 65.23,
+                    "w": 5.89,
+                    "h": 5.86
+                  },
+                  {
+                    "text": "morning",
+                    "x": 74.31,
+                    "y": 65.23,
+                    "w": 10.16,
+                    "h": 5.86
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.38,
+                    "y": 70.7,
+                    "w": 5.64,
+                    "h": 4.79
+                  },
+                  {
+                    "text": "But",
+                    "x": 33.37,
+                    "y": 70.9,
+                    "w": 3.84,
+                    "h": 4.59
+                  },
+                  {
+                    "text": "it",
+                    "x": 37.91,
+                    "y": 70.9,
+                    "w": 1.98,
+                    "h": 4.59
+                  },
+                  {
+                    "text": "needs",
+                    "x": 40.59,
+                    "y": 70.9,
+                    "w": 6.4,
+                    "h": 4.59
+                  },
+                  {
+                    "text": "water",
+                    "x": 47.69,
+                    "y": 70.9,
+                    "w": 6.84,
+                    "h": 4.59
+                  },
+                  {
+                    "text": "I",
+                    "x": 67.41,
+                    "y": 75.0,
+                    "w": 0.8,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "can",
+                    "x": 68.81,
+                    "y": 75.0,
+                    "w": 3.84,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "water",
+                    "x": 73.36,
+                    "y": 75.0,
+                    "w": 6.85,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "the",
+                    "x": 80.91,
+                    "y": 75.0,
+                    "w": 3.84,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "tree",
+                    "x": 85.46,
+                    "y": 75.0,
+                    "w": 5.12,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "I",
+                    "x": 17.82,
+                    "y": 80.27,
+                    "w": 0.8,
+                    "h": 4.88
+                  },
+                  {
+                    "text": "can",
+                    "x": 19.43,
+                    "y": 80.27,
+                    "w": 4.38,
+                    "h": 4.88
+                  },
+                  {
+                    "text": "help",
+                    "x": 24.61,
+                    "y": 80.27,
+                    "w": 5.18,
+                    "h": 4.88
+                  },
+                  {
+                    "text": "I",
+                    "x": 67.37,
+                    "y": 83.98,
+                    "w": 0.8,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "like",
+                    "x": 68.82,
+                    "y": 83.98,
+                    "w": 4.07,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "the",
+                    "x": 73.61,
+                    "y": 83.98,
+                    "w": 3.94,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "fresh",
+                    "x": 78.27,
+                    "y": 83.98,
+                    "w": 6.56,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "air",
+                    "x": 85.55,
+                    "y": 83.98,
+                    "w": 3.35,
+                    "h": 4.39
+                  },
+                  {
+                    "text": "Miss",
+                    "x": 9.32,
+                    "y": 89.55,
+                    "w": 5.69,
+                    "h": 5.47
+                  },
+                  {
+                    "text": "Thank",
+                    "x": 21.8,
+                    "y": 89.55,
+                    "w": 7.3,
+                    "h": 5.47
+                  },
+                  {
+                    "text": "you",
+                    "x": 29.9,
+                    "y": 89.55,
+                    "w": 4.38,
+                    "h": 5.47
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "Miss Miss Good morning Miss Do you like the school garden Yes I do Miss Nice Yes it is Is this an orange tree Good morning Miss But it needs water I can water the tree I can help I like the fresh air Miss Thank you",
+          "answer": "官方《答案全解全析》P26（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p26.jpg"
+        }
+      ]
+    },
+    {
+      "id": "primary-english-g3a-unit-4-p48",
+      "heading": "原书 P48",
+      "questions": [
+        {
+          "id": "primary-english-g3a-unit-4-p48-q1",
+          "title": "[P48] 一、看图，为植物光合作用的主要参与者匹配正确的名称。",
+          "paragraphs": [
+            [
+              {
+                "image": "/data/papers/primary-english/g3a-unit-4/assets/p48-q1.jpg",
+                "label": "一、看图，为植物光合作用的主要参与者匹配正确的名称。",
+                "words": [
+                  {
+                    "text": "air",
+                    "x": 79.56,
+                    "y": 36.61,
+                    "w": 4.26,
+                    "h": 10.94
+                  },
+                  {
+                    "text": "water",
+                    "x": 79.39,
+                    "y": 80.58,
+                    "w": 7.16,
+                    "h": 7.81
+                  }
+                ]
+              }
+            ]
+          ],
+          "collectible": true,
+          "glossaryText": "air water",
+          "answer": "官方《答案全解全析》P27（请按本题题号核对解析）",
+          "answerImage": "/data/papers/primary-english/g3a-unit-4/assets/ans-p27.jpg"
+        }
+      ]
+    }
+  ]
+}
