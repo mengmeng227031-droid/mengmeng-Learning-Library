@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <rect width="640" height="640" fill="#faf7f7"/>
+  <rect x="28" y="28" width="584" height="584" rx="44" fill="none" stroke="#2b303a" stroke-width="3" stroke-opacity="0.12" stroke-dasharray="10 12"/>
+  <!-- Minimal corner doodle sparks -->
+  <g stroke="#2b303a" stroke-width="4" stroke-linecap="round" stroke-opacity="0.28" fill="none">
+    <path d="M96 112 L96 128 M88 120 L104 120"/>
+    <circle cx="536" cy="126" r="6"/>
+    <path d="M522 520 Q536 508 548 520"/>
+    <circle cx="110" cy="516" r="5"/>
+  </g>
+  <!-- Main hand-drawn line-art cartoon doodle -->
+  <g>
+    
+            <circle cx="320" cy="325" r="130" fill="#f5e3e3"/>
+            <path d="M200 325 L435 232 L380 412 L318 355 Z" fill="#fff" stroke="#2b303a" stroke-width="7" stroke-linejoin="round"/>
+            <line x1="435" y1="232" x2="318" y2="355" fill="none" stroke="#2b303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M205 405 Q250 432 292 395" fill="none" stroke="#2b303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 12"/>
+        
+  </g>
+  <!-- Subtle editorial track mark -->
+  <text x="320" y="546" text-anchor="middle" font-family="ui-rounded, 'PingFang SC', 'Segoe UI', sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#2b303a" fill-opacity="0.32">AI SONG · 091</text>
+</svg>

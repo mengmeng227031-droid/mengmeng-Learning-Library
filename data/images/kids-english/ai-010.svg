@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+  <rect width="640" height="640" fill="#fbf8f5"/>
+  <rect x="28" y="28" width="584" height="584" rx="44" fill="none" stroke="#2b303a" stroke-width="3" stroke-opacity="0.12" stroke-dasharray="10 12"/>
+  <!-- Minimal corner doodle sparks -->
+  <g stroke="#2b303a" stroke-width="4" stroke-linecap="round" stroke-opacity="0.28" fill="none">
+    <path d="M96 112 L96 128 M88 120 L104 120"/>
+    <circle cx="536" cy="126" r="6"/>
+    <path d="M522 520 Q536 508 548 520"/>
+    <circle cx="110" cy="516" r="5"/>
+  </g>
+  <!-- Main hand-drawn line-art cartoon doodle -->
+  <g>
+    
+            <ellipse cx="320" cy="335" rx="140" ry="105" fill="#f5e8da"/>
+            <path d="M190 365 Q230 280 270 355 Q310 420 350 335 Q388 265 425 320" fill="none" stroke="#2b303a" stroke-width="34" stroke-linecap="round"/>
+            <path d="M190 365 Q230 280 270 355 Q310 420 350 335 Q388 265 425 320" fill="none" stroke="#fff" stroke-width="20" stroke-linecap="round"/>
+            <circle cx="430" cy="312" r="28" fill="#fff" stroke="#2b303a" stroke-width="7"/>
+            <circle cx="424" cy="306" r="5" fill="#2b303a"/>
+            <circle cx="442" cy="306" r="5" fill="#2b303a"/>
+            <path d="M424 324 Q434 332 444 322" fill="none" stroke="#2b303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M420 286 L412 262 M440 286 L448 262" fill="none" stroke="#2b303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="175" y1="418" x2="465" y2="418" fill="none" stroke="#2b303a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 12"/>
+        
+  </g>
+  <!-- Subtle editorial track mark -->
+  <text x="320" y="546" text-anchor="middle" font-family="ui-rounded, 'PingFang SC', 'Segoe UI', sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#2b303a" fill-opacity="0.32">AI SONG · 010</text>
+</svg>
